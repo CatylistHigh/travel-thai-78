@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -139,7 +136,7 @@
 <p class="eyebrow"><a href="phase5.html">5단계 · 숙소·관광·문제 해결</a></p>
 <h1><span class="h-no">제61회</span>사이즈·색·교환</h1>
 <p><strong>목표</strong>: 옷과 신발을 살 때 다른 색·사이즈를 찾고, 교환과 환불을 묻는다.</p>
-<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 쇼핑 표현(13–15회)과 비교 <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 맛보기.</p>
+<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 쇼핑 표현(13–15회)과 비교 <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" data-t="กว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 맛보기.</p>
 <p><strong>② 입력 – 오늘의 장면: 옷 가게</strong></p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
@@ -151,28 +148,28 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">มีสีอื่นไหม⁠<button aria-label="발음 듣기: มีสีอื่นไหม" class="play" data-a="1f1e22289d60" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มีสีอื่นไหม⁠<button aria-label="발음 듣기: มีสีอื่นไหม" class="play" data-a="1f1e22289d60" data-t="มีสีอื่นไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>미 씨 은 마이(→ ↗ ↓ ↗)</td>
 <td>다른 색 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">มีไซส์ใหญ่กว่านี้ไหม⁠<button aria-label="발음 듣기: มีไซส์ใหญ่กว่านี้ไหม" class="play" data-a="37d3dfd11e3a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มีไซส์ใหญ่กว่านี้ไหม⁠<button aria-label="발음 듣기: มีไซส์ใหญ่กว่านี้ไหม" class="play" data-a="37d3dfd11e3a" data-t="มีไซส์ใหญ่กว่านี้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>미 싸이 야이 꽈 니 마이(→ → ↓ ↓ ↑ ↗)</td>
 <td>이것보다 큰 사이즈 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ลองได้ไหม⁠<button aria-label="발음 듣기: ลองได้ไหม" class="play" data-a="504d2fad9bf1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ลองได้ไหม⁠<button aria-label="발음 듣기: ลองได้ไหม" class="play" data-a="504d2fad9bf1" data-t="ลองได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>렁 다이 마이(→ ↘ ↗)</td>
 <td>입어 봐도 돼요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เปลี่ยนได้ไหม⁠<button aria-label="발음 듣기: เปลี่ยนได้ไหม" class="play" data-a="720255150ef0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">คืนได้ไหม⁠<button aria-label="발음 듣기: คืนได้ไหม" class="play" data-a="83c115b14482" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปลี่ยนได้ไหม⁠<button aria-label="발음 듣기: เปลี่ยนได้ไหม" class="play" data-a="720255150ef0" data-t="เปลี่ยนได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">คืนได้ไหม⁠<button aria-label="발음 듣기: คืนได้ไหม" class="play" data-a="83c115b14482" data-t="คืนได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쁠리안 다이 마이 / 큰 다이 마이(↓ ↘ ↗ / → ↘ ↗)</td>
 <td>교환돼요? / 환불돼요?</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – 색 낱말과 <span class="th" lang="th">กว่านี้⁠<button aria-label="발음 듣기: กว่านี้" class="play" data-a="1e17dbd49753" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
+<p><strong>③ 형태 – 색 낱말과 <span class="th" lang="th">กว่านี้⁠<button aria-label="발음 듣기: กว่านี้" class="play" data-a="1e17dbd49753" data-t="กว่านี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -183,44 +180,44 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">สีดำ⁠<button aria-label="발음 듣기: สีดำ" class="play" data-a="fd889680c060" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีขาว⁠<button aria-label="발음 듣기: สีขาว" class="play" data-a="e84ce625f0d3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สีดำ⁠<button aria-label="발음 듣기: สีดำ" class="play" data-a="fd889680c060" data-t="สีดํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีขาว⁠<button aria-label="발음 듣기: สีขาว" class="play" data-a="e84ce625f0d3" data-t="สีขาว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>씨 담 / 씨 카오(↗ → / ↗ ↗)</td>
 <td>검정 / 흰색</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สีแดง⁠<button aria-label="발음 듣기: สีแดง" class="play" data-a="7378a4e89ef5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีฟ้า⁠<button aria-label="발음 듣기: สีฟ้า" class="play" data-a="0ba4bed94f67" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สีแดง⁠<button aria-label="발음 듣기: สีแดง" class="play" data-a="7378a4e89ef5" data-t="สีแดง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีฟ้า⁠<button aria-label="발음 듣기: สีฟ้า" class="play" data-a="0ba4bed94f67" data-t="สีฟ้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>씨댕 / 씨 파(↗→ / ↗ ↑)</td>
 <td>빨강 / 하늘색</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สีเขียว⁠<button aria-label="발음 듣기: สีเขียว" class="play" data-a="eea5e2d3fbf8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีเหลือง⁠<button aria-label="발음 듣기: สีเหลือง" class="play" data-a="0f349402d687" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สีเขียว⁠<button aria-label="발음 듣기: สีเขียว" class="play" data-a="eea5e2d3fbf8" data-t="สีเขียว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีเหลือง⁠<button aria-label="발음 듣기: สีเหลือง" class="play" data-a="0f349402d687" data-t="สีเหลือง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>씨 키아우 / 씨르앙(↗ ↗ / ↗↗)</td>
 <td>초록 / 노랑</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ใหญ่กว่านี้⁠<button aria-label="발음 듣기: ใหญ่กว่านี้" class="play" data-a="f88369f737b5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เล็กกว่านี้⁠<button aria-label="발음 듣기: เล็กกว่านี้" class="play" data-a="9094fdef03df" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ใหญ่กว่านี้⁠<button aria-label="발음 듣기: ใหญ่กว่านี้" class="play" data-a="f88369f737b5" data-t="ใหญ่กว่านี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เล็กกว่านี้⁠<button aria-label="발음 듣기: เล็กกว่านี้" class="play" data-a="9094fdef03df" data-t="เล็กกว่านี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>야이 꽈 니 / 렉 꽈 니(↓ ↓ ↑ / ↑ ↓ ↑)</td>
 <td>이보다 크게 / 이보다 작게</td>
 </tr>
 </tbody>
 </table></div>
-<p>색은 <span class="th" lang="th">สี⁠<button aria-label="발음 듣기: สี" class="play" data-a="f39e5c0432d9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(씨) + 색 이름이다. 형용사 + <span class="th" lang="th">กว่านี้⁠<button aria-label="발음 듣기: กว่านี้" class="play" data-a="1e17dbd49753" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(꽈 니)는 '이것보다 더 ~한'이다. 할인 상품에는 <span class="th" lang="th">ไม่รับเปลี่ยนคืน⁠<button aria-label="발음 듣기: ไม่รับเปลี่ยนคืน" class="play" data-a="af1c2d7db0ed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(교환·환불 불가)이 붙어 있는 경우가 많으니 결제 전에 확인한다.</p>
+<p>색은 <span class="th" lang="th">สี⁠<button aria-label="발음 듣기: สี" class="play" data-a="f39e5c0432d9" data-t="สี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(씨) + 색 이름이다. 형용사 + <span class="th" lang="th">กว่านี้⁠<button aria-label="발음 듣기: กว่านี้" class="play" data-a="1e17dbd49753" data-t="กว่านี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(꽈 니)는 '이것보다 더 ~한'이다. 할인 상품에는 <span class="th" lang="th">ไม่รับเปลี่ยนคืน⁠<button aria-label="발음 듣기: ไม่รับเปลี่ยนคืน" class="play" data-a="af1c2d7db0ed" data-t="ไม่รับเปลี่ยนคืน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(교환·환불 불가)이 붙어 있는 경우가 많으니 결제 전에 확인한다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>바꿔 말하기: 색 4개 × '<span class="th" lang="th">มีสี⁠<button aria-label="발음 듣기: มีสี" class="play" data-a="5a432ae4bcf0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'로 묻고, <span class="th" lang="th">ใหญ่กว่านี้⁠<button aria-label="발음 듣기: ใหญ่กว่านี้" class="play" data-a="f88369f737b5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">เล็กกว่านี้⁠<button aria-label="발음 듣기: เล็กกว่านี้" class="play" data-a="9094fdef03df" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 사이즈를 바꿔 묻는다.</li>
+<li>바꿔 말하기: 색 4개 × '<span class="th" lang="th">มีสี⁠<button aria-label="발음 듣기: มีสี" class="play" data-a="5a432ae4bcf0" data-t="มีสี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'로 묻고, <span class="th" lang="th">ใหญ่กว่านี้⁠<button aria-label="발음 듣기: ใหญ่กว่านี้" class="play" data-a="f88369f737b5" data-t="ใหญ่กว่านี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">เล็กกว่านี้⁠<button aria-label="발음 듣기: เล็กกว่านี้" class="play" data-a="9094fdef03df" data-t="เล็กกว่านี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 사이즈를 바꿔 묻는다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>역할극: 티셔츠를 입어 보고 → 작아서(57회 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) → 큰 사이즈를 → 다른 색으로 산다.</li>
+<li>역할극: 티셔츠를 입어 보고 → 작아서(57회 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" data-t="เพราะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) → 큰 사이즈를 → 다른 색으로 산다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">ห้องลองเสื้อ⁠<button aria-label="발음 듣기: ห้องลองเสื้อ" class="play" data-a="0533ec224bd9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(탈의실) · <span class="th" lang="th">ไม่รับเปลี่ยนคืน⁠<button aria-label="발음 듣기: ไม่รับเปลี่ยนคืน" class="play" data-a="af1c2d7db0ed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p>읽기: <span class="th" lang="th">ห้องลองเสื้อ⁠<button aria-label="발음 듣기: ห้องลองเสื้อ" class="play" data-a="0533ec224bd9" data-t="ห้องลองเสื้อ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(탈의실) · <span class="th" lang="th">ไม่รับเปลี่ยนคืน⁠<button aria-label="발음 듣기: ไม่รับเปลี่ยนคืน" class="play" data-a="af1c2d7db0ed" data-t="ไม่รับเปลี่ยนคืน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <ol>
 <li>'다른 색 있어요?'를 태국어로?</li>
-<li><span class="th" lang="th">สีดำ⁠<button aria-label="발음 듣기: สีดำ" class="play" data-a="fd889680c060" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
-<li><span class="th" lang="th">ลองได้ไหม⁠<button aria-label="발음 듣기: ลองได้ไหม" class="play" data-a="504d2fad9bf1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ห้องลองเสื้อ⁠<button aria-label="발음 듣기: ห้องลองเสื้อ" class="play" data-a="0533ec224bd9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">ไม่รับเปลี่ยนคืน⁠<button aria-label="발음 듣기: ไม่รับเปลี่ยนคืน" class="play" data-a="af1c2d7db0ed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">สีดำ⁠<button aria-label="발음 듣기: สีดำ" class="play" data-a="fd889680c060" data-t="สีดํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
+<li><span class="th" lang="th">ลองได้ไหม⁠<button aria-label="발음 듣기: ลองได้ไหม" class="play" data-a="504d2fad9bf1" data-t="ลองได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ห้องลองเสื้อ⁠<button aria-label="발음 듣기: ห้องลองเสื้อ" class="play" data-a="0533ec224bd9" data-t="ห้องลองเสื้อ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">ไม่รับเปลี่ยนคืน⁠<button aria-label="발음 듣기: ไม่รับเปลี่ยนคืน" class="play" data-a="af1c2d7db0ed" data-t="ไม่รับเปลี่ยนคืน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">มีสีอื่นไหม⁠<button aria-label="발음 듣기: มีสีอื่นไหม" class="play" data-a="1f1e22289d60" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 검정 3. 입어 봐도 돼요? 4. 탈의실 5. 교환·환불 불가</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">มีสีอื่นไหม⁠<button aria-label="발음 듣기: มีสีอื่นไหม" class="play" data-a="1f1e22289d60" data-t="มีสีอื่นไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 검정 3. 입어 봐도 돼요? 4. 탈의실 5. 교환·환불 불가</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="61">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s60.html"><small>이전</small>제60회 · 몸 상태와 약국 + 20주차 통합</a><a class="next" href="s62.html"><small>다음</small>제62회 · 문제 해결 역할극</a></nav>
 </article>

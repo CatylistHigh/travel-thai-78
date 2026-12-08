@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,29 +148,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เคยมาเมืองไทยไหม⁠<button aria-label="발음 듣기: เคยมาเมืองไทยไหม" class="play" data-a="c395e7404735" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยมาเมืองไทยไหม⁠<button aria-label="발음 듣기: เคยมาเมืองไทยไหม" class="play" data-a="c395e7404735" data-t="เคยมาเมืองไทยไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>커이 마 므앙타이 마이(→ → →→ ↗)</td>
 <td>태국에 와 본 적 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เคยมาครั้งหนึ่ง⁠<button aria-label="발음 듣기: เคยมาครั้งหนึ่ง" class="play" data-a="dfea92b55082" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยมาครั้งหนึ่ง⁠<button aria-label="발음 듣기: เคยมาครั้งหนึ่ง" class="play" data-a="dfea92b55082" data-t="เคยมาครั้งหนึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>커이 마 크랑능(→ → ↑↓)</td>
 <td>한 번 와 봤어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่เคยไปเชียงใหม่⁠<button aria-label="발음 듣기: ไม่เคยไปเชียงใหม่" class="play" data-a="e3deed49ed54" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่เคยไปเชียงใหม่⁠<button aria-label="발음 듣기: ไม่เคยไปเชียงใหม่" class="play" data-a="e3deed49ed54" data-t="ไม่เคยไปเชียงใหม่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 커이 빠이 치앙마이(↘ → → →↓)</td>
 <td>치앙마이에는 가 본 적 없어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ครั้งแรกครับ/ค่ะ⁠<button aria-label="발음 듣기: ครั้งแรกครับ/ค่ะ" class="play" data-a="1d927e32eb29" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ครั้งแรกครับ/ค่ะ⁠<button aria-label="발음 듣기: ครั้งแรกครับ/ค่ะ" class="play" data-a="1d927e32eb29" data-t="ครั้งแรกครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>크랑랙(↑↘)</td>
 <td>처음이에요</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – <span class="th" lang="th">เคย⁠<button aria-label="발음 듣기: เคย" class="play" data-a="2c2032098443" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
-<p><span class="th" lang="th">เคย⁠<button aria-label="발음 듣기: เคย" class="play" data-a="2c2032098443" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(커이 →) + 동사는 '~해 본 적 있다', <span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '~해 본 적 없다'다. 대답은 <span class="th" lang="th">เคย⁠<button aria-label="발음 듣기: เคย" class="play" data-a="2c2032098443" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 또는 <span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 한 낱말로 충분하다. 횟수는 숫자 + <span class="th" lang="th">ครั้ง⁠<button aria-label="발음 듣기: ครั้ง" class="play" data-a="e39c722e7b06" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(크랑)이다(<span class="th" lang="th">ครั้งหนึ่ง⁠<button aria-label="발음 듣기: ครั้งหนึ่ง" class="play" data-a="3a4d8e31ea37" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 한 번, <span class="th" lang="th">สองครั้ง⁠<button aria-label="발음 듣기: สองครั้ง" class="play" data-a="490fcbf82a52" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 두 번).</p>
+<p><strong>③ 형태 – <span class="th" lang="th">เคย⁠<button aria-label="발음 듣기: เคย" class="play" data-a="2c2032098443" data-t="เคย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" data-t="ไม่เคย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
+<p><span class="th" lang="th">เคย⁠<button aria-label="발음 듣기: เคย" class="play" data-a="2c2032098443" data-t="เคย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(커이 →) + 동사는 '~해 본 적 있다', <span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" data-t="ไม่เคย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '~해 본 적 없다'다. 대답은 <span class="th" lang="th">เคย⁠<button aria-label="발음 듣기: เคย" class="play" data-a="2c2032098443" data-t="เคย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 또는 <span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" data-t="ไม่เคย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 한 낱말로 충분하다. 횟수는 숫자 + <span class="th" lang="th">ครั้ง⁠<button aria-label="발음 듣기: ครั้ง" class="play" data-a="e39c722e7b06" data-t="ครั้ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(크랑)이다(<span class="th" lang="th">ครั้งหนึ่ง⁠<button aria-label="발음 듣기: ครั้งหนึ่ง" class="play" data-a="3a4d8e31ea37" data-t="ครั้งหนึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 한 번, <span class="th" lang="th">สองครั้ง⁠<button aria-label="발음 듣기: สองครั้ง" class="play" data-a="490fcbf82a52" data-t="สองครั้ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 두 번).</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -184,33 +181,33 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เคยกิน⁠<button aria-label="발음 듣기: เคยกิน" class="play" data-a="d69494dc44e3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">เคยกินทุเรียนไหม⁠<button aria-label="발음 듣기: เคยกินทุเรียนไหม" class="play" data-a="a99615002c6c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยกิน⁠<button aria-label="발음 듣기: เคยกิน" class="play" data-a="d69494dc44e3" data-t="เคยกิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยกินทุเรียนไหม⁠<button aria-label="발음 듣기: เคยกินทุเรียนไหม" class="play" data-a="a99615002c6c" data-t="เคยกินทุเรียนไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>두리안 먹어 봤어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เคยไป⁠<button aria-label="발음 듣기: เคยไป" class="play" data-a="4a59d34d1245" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">เคยไปภูเก็ตไหม⁠<button aria-label="발음 듣기: เคยไปภูเก็ตไหม" class="play" data-a="2b7b5df718e6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยไป⁠<button aria-label="발음 듣기: เคยไป" class="play" data-a="4a59d34d1245" data-t="เคยไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยไปภูเก็ตไหม⁠<button aria-label="발음 듣기: เคยไปภูเก็ตไหม" class="play" data-a="2b7b5df718e6" data-t="เคยไปภูเก็ตไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>푸껫 가 봤어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เคยลอง⁠<button aria-label="발음 듣기: เคยลอง" class="play" data-a="93d410737248" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">เคยลองนวดไทยไหม⁠<button aria-label="발음 듣기: เคยลองนวดไทยไหม" class="play" data-a="7575bf3d3eb9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยลอง⁠<button aria-label="발음 듣기: เคยลอง" class="play" data-a="93d410737248" data-t="เคยลอง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เคยลองนวดไทยไหม⁠<button aria-label="발음 듣기: เคยลองนวดไทยไหม" class="play" data-a="7575bf3d3eb9" data-t="เคยลองนวดไทยไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>타이 마사지 받아 봤어요?</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>④ 출력 – 22주차 통합</strong>: 자기소개(64회) → 좋아하는 것(65회) → 경험(66회)을 이어 2분 잡담을 한다. 상대에게도 같은 질문을 되돌린다. 녹음하고 끊긴 곳을 적는다.</p>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 투어 안내문 <span class="th" lang="th">ไม่เคยมาก่อนก็สนุกได้⁠<button aria-label="발음 듣기: ไม่เคยมาก่อนก็สนุกได้" class="play" data-a="2fd564fbfd9a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(처음 와도 즐길 수 있어요)</p>
+<p>읽기: 투어 안내문 <span class="th" lang="th">ไม่เคยมาก่อนก็สนุกได้⁠<button aria-label="발음 듣기: ไม่เคยมาก่อนก็สนุกได้" class="play" data-a="2fd564fbfd9a" data-t="ไม่เคยมาก่อนก็สนุกได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(처음 와도 즐길 수 있어요)</p>
 <ol>
 <li>'태국에 와 본 적 있어요?'를 태국어로?</li>
-<li><span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ครั้งแรก⁠<button aria-label="발음 듣기: ครั้งแรก" class="play" data-a="74f0a91b586a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
+<li><span class="th" lang="th">ไม่เคย⁠<button aria-label="발음 듣기: ไม่เคย" class="play" data-a="0ea7d7816154" data-t="ไม่เคย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ครั้งแรก⁠<button aria-label="발음 듣기: ครั้งแรก" class="play" data-a="74f0a91b586a" data-t="ครั้งแรก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
 <li>'두 번'은 태국어로?</li>
-<li><span class="th" lang="th">ลอง⁠<button aria-label="발음 듣기: ลอง" class="play" data-a="fd7f17bb1a00" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ลอง⁠<button aria-label="발음 듣기: ลอง" class="play" data-a="fd7f17bb1a00" data-t="ลอง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เคยมาเมืองไทยไหม⁠<button aria-label="발음 듣기: เคยมาเมืองไทยไหม" class="play" data-a="c395e7404735" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. ~해 본 적 없다 3. 처음 4. <span class="th" lang="th">สองครั้ง⁠<button aria-label="발음 듣기: สองครั้ง" class="play" data-a="490fcbf82a52" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 시도하다, 해 보다</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เคยมาเมืองไทยไหม⁠<button aria-label="발음 듣기: เคยมาเมืองไทยไหม" class="play" data-a="c395e7404735" data-t="เคยมาเมืองไทยไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. ~해 본 적 없다 3. 처음 4. <span class="th" lang="th">สองครั้ง⁠<button aria-label="발음 듣기: สองครั้ง" class="play" data-a="490fcbf82a52" data-t="สองครั้ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 시도하다, 해 보다</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="66">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s65.html"><small>이전</small>제65회 · 좋아하는 것: ชอบ</a><a class="next" href="s67.html"><small>다음</small>제67회 · 비교: กว่า / ที่สุด</a></nav>
 </article>

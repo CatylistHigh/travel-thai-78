@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,46 +148,46 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">นั่งตรงนี้ได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: นั่งตรงนี้ได้ไหมครับ/คะ" class="play" data-a="09aa07cdb772" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">นั่งตรงนี้ได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: นั่งตรงนี้ได้ไหมครับ/คะ" class="play" data-a="09aa07cdb772" data-t="นั่งตรงนี้ได้ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>낭 뜨롱니 다이 마이(↘ →↑ ↘ ↗)</td>
 <td>여기 앉아도 돼요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เข้าไปได้ไหม⁠<button aria-label="발음 듣기: เข้าไปได้ไหม" class="play" data-a="d6ff6a896fc4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เข้าไปได้ไหม⁠<button aria-label="발음 듣기: เข้าไปได้ไหม" class="play" data-a="d6ff6a896fc4" data-t="เข้าไปได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>카오 빠이 다이 마이(↘ → ↘ ↗)</td>
 <td>들어가도 돼요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ยืมปากกาหน่อยได้ไหม⁠<button aria-label="발음 듣기: ยืมปากกาหน่อยได้ไหม" class="play" data-a="9dab47279b77" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ยืมปากกาหน่อยได้ไหม⁠<button aria-label="발음 듣기: ยืมปากกาหน่อยได้ไหม" class="play" data-a="9dab47279b77" data-t="ยืมปากกาหน่อยได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>이음 빡까 너이 다이 마이(→ ↓→ ↓ ↘ ↗)</td>
 <td>펜 좀 빌려도 돼요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ได้เลย⁠<button aria-label="발음 듣기: ได้เลย" class="play" data-a="7476a54e59a7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ไม่ได้⁠<button aria-label="발음 듣기: ไม่ได้" class="play" data-a="7870ebb563b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ได้เลย⁠<button aria-label="발음 듣기: ได้เลย" class="play" data-a="7476a54e59a7" data-t="ได้เลย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ไม่ได้⁠<button aria-label="발음 듣기: ไม่ได้" class="play" data-a="7870ebb563b3" data-t="ไม่ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>다이 러이(↘ →) / 마이다이</td>
 <td>물론이죠 / 안 돼요</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>③ 형태 – 허가 틀 다시 보기</strong></p>
-<p>'동사 + <span class="th" lang="th">ได้ไหม⁠<button aria-label="발음 듣기: ได้ไหม" class="play" data-a="4acd8848ca39" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'(8회)을 장소 표현과 합친다. <span class="th" lang="th">นั่ง⁠<button aria-label="발음 듣기: นั่ง" class="play" data-a="271e2119d5c7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + <span class="th" lang="th">ตรงนี้⁠<button aria-label="발음 듣기: ตรงนี้" class="play" data-a="3c8e82267ff1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(여기에) + <span class="th" lang="th">ได้ไหม⁠<button aria-label="발음 듣기: ได้ไหม" class="play" data-a="4acd8848ca39" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. <span class="th" lang="th">ยืม⁠<button aria-label="발음 듣기: ยืม" class="play" data-a="8f87212f1256" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(빌리다)은 <span class="th" lang="th">หน่อย⁠<button aria-label="발음 듣기: หน่อย" class="play" data-a="690b0837ce72" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 함께 쓰면 부드럽다. 답의 <span class="th" lang="th">เลย⁠<button aria-label="발음 듣기: เลย" class="play" data-a="f280dff6b7e6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '얼마든지'라는 느낌을 더한다.</p>
-<p><strong>열차 예절</strong>: BTS·MRT에는 스님·노약자·임산부를 위한 자리(<span class="th" lang="th">ที่นั่งสำรอง⁠<button aria-label="발음 듣기: ที่นั่งสำรอง" class="play" data-a="65f727157477" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)가 있다. 스님이 타면 자리를 비켜 드리는 것이 예의다.</p>
+<p>'동사 + <span class="th" lang="th">ได้ไหม⁠<button aria-label="발음 듣기: ได้ไหม" class="play" data-a="4acd8848ca39" data-t="ได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'(8회)을 장소 표현과 합친다. <span class="th" lang="th">นั่ง⁠<button aria-label="발음 듣기: นั่ง" class="play" data-a="271e2119d5c7" data-t="นั่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + <span class="th" lang="th">ตรงนี้⁠<button aria-label="발음 듣기: ตรงนี้" class="play" data-a="3c8e82267ff1" data-t="ตรงนี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(여기에) + <span class="th" lang="th">ได้ไหม⁠<button aria-label="발음 듣기: ได้ไหม" class="play" data-a="4acd8848ca39" data-t="ได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. <span class="th" lang="th">ยืม⁠<button aria-label="발음 듣기: ยืม" class="play" data-a="8f87212f1256" data-t="ยืม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(빌리다)은 <span class="th" lang="th">หน่อย⁠<button aria-label="발음 듣기: หน่อย" class="play" data-a="690b0837ce72" data-t="หน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 함께 쓰면 부드럽다. 답의 <span class="th" lang="th">เลย⁠<button aria-label="발음 듣기: เลย" class="play" data-a="f280dff6b7e6" data-t="เลย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '얼마든지'라는 느낌을 더한다.</p>
+<p><strong>열차 예절</strong>: BTS·MRT에는 스님·노약자·임산부를 위한 자리(<span class="th" lang="th">ที่นั่งสำรอง⁠<button aria-label="발음 듣기: ที่นั่งสำรอง" class="play" data-a="65f727157477" data-t="ที่นั่งสํารอง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)가 있다. 스님이 타면 자리를 비켜 드리는 것이 예의다.</p>
 <p><strong>④ 출력 – 15주차 통합</strong></p>
 <ol>
-<li>바꿔 말하기: <span class="th" lang="th">นั่ง⁠<button aria-label="발음 듣기: นั่ง" class="play" data-a="271e2119d5c7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">เข้าไป⁠<button aria-label="발음 듣기: เข้าไป" class="play" data-a="b7e626ad4a0c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">ถ่ายรูป⁠<button aria-label="발음 듣기: ถ่ายรูป" class="play" data-a="3c2b34f9e8c7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">ใช้ห้องน้ำ⁠<button aria-label="발음 듣기: ใช้ห้องน้ำ" class="play" data-a="fc4174ce3190" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(화장실을 쓰다)으로 허가 문장을 만든다.</li>
+<li>바꿔 말하기: <span class="th" lang="th">นั่ง⁠<button aria-label="발음 듣기: นั่ง" class="play" data-a="271e2119d5c7" data-t="นั่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">เข้าไป⁠<button aria-label="발음 듣기: เข้าไป" class="play" data-a="b7e626ad4a0c" data-t="เข้าไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">ถ่ายรูป⁠<button aria-label="발음 듣기: ถ่ายรูป" class="play" data-a="3c2b34f9e8c7" data-t="ถ่ายรูป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">ใช้ห้องน้ำ⁠<button aria-label="발음 듣기: ใช้ห้องน้ำ" class="play" data-a="fc4174ce3190" data-t="ใช้ห้องน้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(화장실을 쓰다)으로 허가 문장을 만든다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
 <li>역할극(통합): 길 묻기(41·44회) → 가게 도착 → 화장실을 써도 되는지 묻기 → 감사 인사.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">ที่นั่งสำรอง⁠<button aria-label="발음 듣기: ที่นั่งสำรอง" class="play" data-a="65f727157477" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(티낭 쌈렁, 지정석) · <span class="th" lang="th">เฉพาะพนักงาน⁠<button aria-label="발음 듣기: เฉพาะพนักงาน" class="play" data-a="718f9a720c9c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(차퍼 파낙응안, 직원 전용)</p>
+<p>읽기: <span class="th" lang="th">ที่นั่งสำรอง⁠<button aria-label="발음 듣기: ที่นั่งสำรอง" class="play" data-a="65f727157477" data-t="ที่นั่งสํารอง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(티낭 쌈렁, 지정석) · <span class="th" lang="th">เฉพาะพนักงาน⁠<button aria-label="발음 듣기: เฉพาะพนักงาน" class="play" data-a="718f9a720c9c" data-t="เฉพาะพนักงาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(차퍼 파낙응안, 직원 전용)</p>
 <ol>
 <li>'여기 앉아도 돼요?'를 태국어로?</li>
-<li><span class="th" lang="th">ยืม⁠<button aria-label="발음 듣기: ยืม" class="play" data-a="8f87212f1256" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ได้เลย⁠<button aria-label="발음 듣기: ได้เลย" class="play" data-a="7476a54e59a7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 느낌은?</li>
-<li><span class="th" lang="th">เฉพาะพนักงาน⁠<button aria-label="발음 듣기: เฉพาะพนักงาน" class="play" data-a="718f9a720c9c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>이 붙은 문은?</li>
-<li><span class="th" lang="th">ที่นั่งสำรอง⁠<button aria-label="발음 듣기: ที่นั่งสำรอง" class="play" data-a="65f727157477" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 누구를 위한 자리인가?</li>
+<li><span class="th" lang="th">ยืม⁠<button aria-label="발음 듣기: ยืม" class="play" data-a="8f87212f1256" data-t="ยืม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ได้เลย⁠<button aria-label="발음 듣기: ได้เลย" class="play" data-a="7476a54e59a7" data-t="ได้เลย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 느낌은?</li>
+<li><span class="th" lang="th">เฉพาะพนักงาน⁠<button aria-label="발음 듣기: เฉพาะพนักงาน" class="play" data-a="718f9a720c9c" data-t="เฉพาะพนักงาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>이 붙은 문은?</li>
+<li><span class="th" lang="th">ที่นั่งสำรอง⁠<button aria-label="발음 듣기: ที่นั่งสำรอง" class="play" data-a="65f727157477" data-t="ที่นั่งสํารอง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 누구를 위한 자리인가?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">นั่งตรงนี้ได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: นั่งตรงนี้ได้ไหมครับ/คะ" class="play" data-a="09aa07cdb772" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 빌리다 3. 물론이죠(얼마든지) 4. 직원 전용 5. 스님·노약자·임산부 등</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">นั่งตรงนี้ได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: นั่งตรงนี้ได้ไหมครับ/คะ" class="play" data-a="09aa07cdb772" data-t="นั่งตรงนี้ได้ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 빌리다 3. 물론이죠(얼마든지) 4. 직원 전용 5. 스님·노약자·임산부 등</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="45">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s44.html"><small>이전</small>제44회 · 길 안내 알아듣기</a><a class="next" href="s46.html"><small>다음</small>제46회 · 금지 표지 ห้าม / อย่า</a></nav>
 </article>

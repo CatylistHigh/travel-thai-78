@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เซเว่นอยู่ที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: เซเว่นอยู่ที่ไหนครับ/คะ" class="play" data-a="81e416c6c20a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เซเว่นอยู่ที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: เซเว่นอยู่ที่ไหนครับ/คะ" class="play" data-a="81e416c6c20a" data-t="เซเว่นอยู่ที่ไหนครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쎄웬 유 티나이(→↘ ↓ ↘↗)</td>
 <td>세븐일레븐 어디 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตรงไป แล้วเลี้ยวซ้าย⁠<button aria-label="발음 듣기: ตรงไป แล้วเลี้ยวซ้าย" class="play" data-a="be81526e9a04" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตรงไป แล้วเลี้ยวซ้าย⁠<button aria-label="발음 듣기: ตรงไป แล้วเลี้ยวซ้าย" class="play" data-a="be81526e9a04" data-t="ตรงไป แล้วเลี้ยวซ้าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뜨롱 빠이, 래우 리아우싸이(→ →, ↑ ↑↑)</td>
 <td>직진하고 왼쪽으로 도세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">อยู่ตรงข้ามธนาคาร⁠<button aria-label="발음 듣기: อยู่ตรงข้ามธนาคาร" class="play" data-a="60e80fb1c500" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อยู่ตรงข้ามธนาคาร⁠<button aria-label="발음 듣기: อยู่ตรงข้ามธนาคาร" class="play" data-a="60e80fb1c500" data-t="อยู่ตรงข้ามธนาคาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>유 뜨롱캄 타나칸(↓ →↘ ↑→→)</td>
 <td>은행 맞은편에 있어요</td>
 </tr>
@@ -178,38 +175,38 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ซ้าย⁠<button aria-label="발음 듣기: ซ้าย" class="play" data-a="9bb0d0531bae" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ขวา⁠<button aria-label="발음 듣기: ขวา" class="play" data-a="4bd1fc4f3d39" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ซ้าย⁠<button aria-label="발음 듣기: ซ้าย" class="play" data-a="9bb0d0531bae" data-t="ซ้าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ขวา⁠<button aria-label="발음 듣기: ขวา" class="play" data-a="4bd1fc4f3d39" data-t="ขวา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>싸이(↑) / 콰(↗)</td>
 <td>왼쪽 / 오른쪽</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตรงไป⁠<button aria-label="발음 듣기: ตรงไป" class="play" data-a="a3d597704d22" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตรงไป⁠<button aria-label="발음 듣기: ตรงไป" class="play" data-a="a3d597704d22" data-t="ตรงไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뜨롱 빠이(→ →)</td>
 <td>직진</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ข้างหน้า⁠<button aria-label="발음 듣기: ข้างหน้า" class="play" data-a="847878c6743e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ข้างหลัง⁠<button aria-label="발음 듣기: ข้างหลัง" class="play" data-a="ef890a7b732b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ข้างหน้า⁠<button aria-label="발음 듣기: ข้างหน้า" class="play" data-a="847878c6743e" data-t="ข้างหน้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ข้างหลัง⁠<button aria-label="발음 듣기: ข้างหลัง" class="play" data-a="ef890a7b732b" data-t="ข้างหลัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>캉나 / 캉랑(↘↘ / ↘↗)</td>
 <td>앞 / 뒤</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ข้างๆ⁠<button aria-label="발음 듣기: ข้างๆ" class="play" data-a="b0cb1007c44e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ข้างๆ⁠<button aria-label="발음 듣기: ข้างๆ" class="play" data-a="b0cb1007c44e" data-t="ข้างข้าง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>캉캉(↘↘)</td>
 <td>옆</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตรงข้าม⁠<button aria-label="발음 듣기: ตรงข้าม" class="play" data-a="e74ba8dba5fb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตรงข้าม⁠<button aria-label="발음 듣기: ตรงข้าม" class="play" data-a="e74ba8dba5fb" data-t="ตรงข้าม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뜨롱캄(→↘)</td>
 <td>맞은편</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ซอย⁠<button aria-label="발음 듣기: ซอย" class="play" data-a="a68d10b257ab" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ถนน⁠<button aria-label="발음 듣기: ถนน" class="play" data-a="5f610ec86fbf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ซอย⁠<button aria-label="발음 듣기: ซอย" class="play" data-a="a68d10b257ab" data-t="ซอย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ถนน⁠<button aria-label="발음 듣기: ถนน" class="play" data-a="5f610ec86fbf" data-t="ถนน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>써이(→) / 타논(↓↗)</td>
 <td>골목 / 큰길</td>
 </tr>
 </tbody>
 </table></div>
-<p>방콕 주소는 '큰길 이름 + 골목 번호'로 말한다. <span class="th" lang="th">สุขุมวิท ซอย⁠<button aria-label="발음 듣기: สุขุมวิท ซอย" class="play" data-a="0e6371957e5a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 11 = 쑤쿰윗 로드 11번 골목. 기사에게 목적지를 말할 때 그대로 쓴다.</p>
+<p>방콕 주소는 '큰길 이름 + 골목 번호'로 말한다. <span class="th" lang="th">สุขุมวิท ซอย⁠<button aria-label="발음 듣기: สุขุมวิท ซอย" class="play" data-a="0e6371957e5a" data-t="สุขุมวิท ซอย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 11 = 쑤쿰윗 로드 11번 골목. 기사에게 목적지를 말할 때 그대로 쓴다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
 <li>지도 보며 말하기: 숙소에서 편의점까지 가는 길을 방향 표현으로 설명한다.</li>
@@ -217,15 +214,15 @@
 <li>역할극: 건물 위치를 묻고, 대답에 들어있는 방향 낱말만 손가락으로 따라가 본다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">ถนนสุขุมวิท⁠<button aria-label="발음 듣기: ถนนสุขุมวิท" class="play" data-a="328a81f91af2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ซอย ๕⁠<button aria-label="발음 듣기: ซอย ๕" class="play" data-a="bb88439ebf55" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ทางม้าลาย⁠<button aria-label="발음 듣기: ทางม้าลาย" class="play" data-a="9aedc1f6f43d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(탕마라이, 횡단보도)</p>
+<p>읽기: <span class="th" lang="th">ถนนสุขุมวิท⁠<button aria-label="발음 듣기: ถนนสุขุมวิท" class="play" data-a="328a81f91af2" data-t="ถนนสุขุมวิท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ซอย ๕⁠<button aria-label="발음 듣기: ซอย ๕" class="play" data-a="bb88439ebf55" data-t="ซอย ห้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ทางม้าลาย⁠<button aria-label="발음 듣기: ทางม้าลาย" class="play" data-a="9aedc1f6f43d" data-t="ทางม้าลาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(탕마라이, 횡단보도)</p>
 <ol>
-<li><span class="th" lang="th">ซ้าย⁠<button aria-label="발음 듣기: ซ้าย" class="play" data-a="9bb0d0531bae" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">ขวา⁠<button aria-label="발음 듣기: ขวา" class="play" data-a="4bd1fc4f3d39" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ซ้าย⁠<button aria-label="발음 듣기: ซ้าย" class="play" data-a="9bb0d0531bae" data-t="ซ้าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">ขวา⁠<button aria-label="발음 듣기: ขวา" class="play" data-a="4bd1fc4f3d39" data-t="ขวา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>'직진'을 태국어로?</li>
-<li><span class="th" lang="th">ตรงข้าม⁠<button aria-label="발음 듣기: ตรงข้าม" class="play" data-a="e74ba8dba5fb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ซอย⁠<button aria-label="발음 듣기: ซอย" class="play" data-a="a68d10b257ab" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">เลี้ยว⁠<button aria-label="발음 듣기: เลี้ยว" class="play" data-a="2e1ac5394ff0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ตรงข้าม⁠<button aria-label="발음 듣기: ตรงข้าม" class="play" data-a="e74ba8dba5fb" data-t="ตรงข้าม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ซอย⁠<button aria-label="발음 듣기: ซอย" class="play" data-a="a68d10b257ab" data-t="ซอย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">เลี้ยว⁠<button aria-label="발음 듣기: เลี้ยว" class="play" data-a="2e1ac5394ff0" data-t="เลี้ยว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 왼쪽 / 오른쪽 2. <span class="th" lang="th">ตรงไป⁠<button aria-label="발음 듣기: ตรงไป" class="play" data-a="a3d597704d22" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 맞은편 4. 골목 5. 돌다(방향을 틀다)</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 왼쪽 / 오른쪽 2. <span class="th" lang="th">ตรงไป⁠<button aria-label="발음 듣기: ตรงไป" class="play" data-a="a3d597704d22" data-t="ตรงไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 맞은편 4. 골목 5. 돌다(방향을 틀다)</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="41">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s40.html"><small>이전</small>제40회 · 요금 묻기</a><a class="next" href="s42.html"><small>다음</small>제42회 · 역 안내방송 듣기 + 14주차 통합</a></nav>
 </article>

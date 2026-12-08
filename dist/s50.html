@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ห้องยังไม่พร้อมค่ะ⁠<button aria-label="발음 듣기: ห้องยังไม่พร้อมค่ะ" class="play" data-a="c8e5ae069118" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ห้องยังไม่พร้อมค่ะ⁠<button aria-label="발음 듣기: ห้องยังไม่พร้อมค่ะ" class="play" data-a="c8e5ae069118" data-t="ห้องยังไม่พร้อมค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>헝 양 마이 프럼(↘ → ↘ ↑)</td>
 <td>방이 아직 준비 안 됐어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">กำลังทำความสะอาดอยู่⁠<button aria-label="발음 듣기: กำลังทำความสะอาดอยู่" class="play" data-a="3c40a6576a9d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">กำลังทำความสะอาดอยู่⁠<button aria-label="발음 듣기: กำลังทำความสะอาดอยู่" class="play" data-a="3c40a6576a9d" data-t="กําลังทําความสะอาดอยู่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>깜랑 탐쾀싸앗 유(→→ →→↓↓ ↓)</td>
 <td>지금 청소 중이에요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">อาหารเช้ากี่โมงครับ/คะ⁠<button aria-label="발음 듣기: อาหารเช้ากี่โมงครับ/คะ" class="play" data-a="3291e74cca29" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อาหารเช้ากี่โมงครับ/คะ⁠<button aria-label="발음 듣기: อาหารเช้ากี่โมงครับ/คะ" class="play" data-a="3291e74cca29" data-t="อาหารเช้ากี่โมงครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>아한 차오 끼 몽(→↗ ↑ ↓ →)</td>
 <td>아침 식사 몇 시예요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">หกโมงครึ่งถึงสิบโมง⁠<button aria-label="발음 듣기: หกโมงครึ่งถึงสิบโมง" class="play" data-a="8c4b5cf6ec08" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หกโมงครึ่งถึงสิบโมง⁠<button aria-label="발음 듣기: หกโมงครึ่งถึงสิบโมง" class="play" data-a="8c4b5cf6ec08" data-t="หกโมงครึ่งถึงสิบโมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>혹 몽 크릉 틍 씹 몽(↓ → ↘ ↗ ↓ →)</td>
 <td>6시 반부터 10시까지요</td>
 </tr>
@@ -183,39 +180,39 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">กำลัง⁠<button aria-label="발음 듣기: กำลัง" class="play" data-a="584c1d53783c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 동사 (+ <span class="th" lang="th">อยู่⁠<button aria-label="발음 듣기: อยู่" class="play" data-a="906ad03eb0ea" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</td>
+<td><span class="th" lang="th">กำลัง⁠<button aria-label="발음 듣기: กำลัง" class="play" data-a="584c1d53783c" data-t="กําลัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 동사 (+ <span class="th" lang="th">อยู่⁠<button aria-label="발음 듣기: อยู่" class="play" data-a="906ad03eb0ea" data-t="อยู่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</td>
 <td>지금 ~하는 중</td>
-<td><span class="th" lang="th">กำลังมา⁠<button aria-label="발음 듣기: กำลังมา" class="play" data-a="3965400ef500" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 지금 오는 중이에요</td>
+<td><span class="th" lang="th">กำลังมา⁠<button aria-label="발음 듣기: กำลังมา" class="play" data-a="3965400ef500" data-t="กําลังมา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 지금 오는 중이에요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ยังไม่⁠<button aria-label="발음 듣기: ยังไม่" class="play" data-a="baa0abaf838a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 동사/형용사</td>
+<td><span class="th" lang="th">ยังไม่⁠<button aria-label="발음 듣기: ยังไม่" class="play" data-a="baa0abaf838a" data-t="ยังไม่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 동사/형용사</td>
 <td>아직 ~아니다</td>
-<td><span class="th" lang="th">ยังไม่พร้อม⁠<button aria-label="발음 듣기: ยังไม่พร้อม" class="play" data-a="61b21ae94144" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 아직 준비 안 됐다</td>
+<td><span class="th" lang="th">ยังไม่พร้อม⁠<button aria-label="발음 듣기: ยังไม่พร้อม" class="play" data-a="61b21ae94144" data-t="ยังไม่พร้อม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 아직 준비 안 됐다</td>
 </tr>
 <tr>
-<td>숫자 + <span class="th" lang="th">โมงครึ่ง⁠<button aria-label="발음 듣기: โมงครึ่ง" class="play" data-a="08578dff84f2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>숫자 + <span class="th" lang="th">โมงครึ่ง⁠<button aria-label="발음 듣기: โมงครึ่ง" class="play" data-a="08578dff84f2" data-t="โมงครึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>~시 반</td>
-<td><span class="th" lang="th">เจ็ดโมงครึ่ง⁠<button aria-label="발음 듣기: เจ็ดโมงครึ่ง" class="play" data-a="ba1716a9e4cb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 7시 반</td>
+<td><span class="th" lang="th">เจ็ดโมงครึ่ง⁠<button aria-label="발음 듣기: เจ็ดโมงครึ่ง" class="play" data-a="ba1716a9e4cb" data-t="เจ็ดโมงครึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 7시 반</td>
 </tr>
 </tbody>
 </table></div>
-<p>숙소 시설: <span class="th" lang="th">สระว่ายน้ำ⁠<button aria-label="발음 듣기: สระว่ายน้ำ" class="play" data-a="9e160108775d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(싸 와이남, 수영장) · <span class="th" lang="th">ฟิตเนส⁠<button aria-label="발음 듣기: ฟิตเนส" class="play" data-a="7b3c9c7cc971" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(피트네스) · <span class="th" lang="th">ห้องอาหาร⁠<button aria-label="발음 듣기: ห้องอาหาร" class="play" data-a="b772f9825859" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(헝아한, 식당) · <span class="th" lang="th">ซักรีด⁠<button aria-label="발음 듣기: ซักรีด" class="play" data-a="c3954d4db812" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(싹릿, 세탁).</p>
+<p>숙소 시설: <span class="th" lang="th">สระว่ายน้ำ⁠<button aria-label="발음 듣기: สระว่ายน้ำ" class="play" data-a="9e160108775d" data-t="สระว่ายน้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(싸 와이남, 수영장) · <span class="th" lang="th">ฟิตเนส⁠<button aria-label="발음 듣기: ฟิตเนส" class="play" data-a="7b3c9c7cc971" data-t="ฟิตเนส" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(피트네스) · <span class="th" lang="th">ห้องอาหาร⁠<button aria-label="발음 듣기: ห้องอาหาร" class="play" data-a="b772f9825859" data-t="ห้องอาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(헝아한, 식당) · <span class="th" lang="th">ซักรีด⁠<button aria-label="발음 듣기: ซักรีด" class="play" data-a="c3954d4db812" data-t="ซักรีด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(싹릿, 세탁).</p>
 <p><strong>④ 출력</strong></p>
 <ol>
 <li>바꿔 말하기: 수영장·피트니스·아침 식사가 몇 시부터 몇 시까지인지 묻는다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>역할극: 이른 체크인에서 방이 아직 준비 안 됐다는 말을 듣고, 짐을 맡길 수 있는지 묻는다(<span class="th" lang="th">ฝากกระเป๋าได้ไหม⁠<button aria-label="발음 듣기: ฝากกระเป๋าได้ไหม" class="play" data-a="c7c8488c16e5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, 54회).</li>
+<li>역할극: 이른 체크인에서 방이 아직 준비 안 됐다는 말을 듣고, 짐을 맡길 수 있는지 묻는다(<span class="th" lang="th">ฝากกระเป๋าได้ไหม⁠<button aria-label="발음 듣기: ฝากกระเป๋าได้ไหม" class="play" data-a="c7c8488c16e5" data-t="ฝากกระเป๋าได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, 54회).</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">อาหารเช้า⁠<button aria-label="발음 듣기: อาหารเช้า" class="play" data-a="a529753f179e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 06.30–10.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. · <span class="th" lang="th">กำลังปรับปรุง⁠<button aria-label="발음 듣기: กำลังปรับปรุง" class="play" data-a="717010ff0ec7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(깜랑 쁘랍쁘룽, 공사 중)</p>
+<p>읽기: <span class="th" lang="th">อาหารเช้า⁠<button aria-label="발음 듣기: อาหารเช้า" class="play" data-a="a529753f179e" data-t="อาหารเช้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 06.30–10.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. · <span class="th" lang="th">กำลังปรับปรุง⁠<button aria-label="발음 듣기: กำลังปรับปรุง" class="play" data-a="717010ff0ec7" data-t="กําลังปรับปรุง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(깜랑 쁘랍쁘룽, 공사 중)</p>
 <ol>
 <li>'지금 ~하는 중'의 틀은?</li>
-<li><span class="th" lang="th">ยังไม่พร้อม⁠<button aria-label="발음 듣기: ยังไม่พร้อม" class="play" data-a="61b21ae94144" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ยังไม่พร้อม⁠<button aria-label="발음 듣기: ยังไม่พร้อม" class="play" data-a="61b21ae94144" data-t="ยังไม่พร้อม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>7시 반을 태국어로?</li>
-<li><span class="th" lang="th">สระว่ายน้ำ⁠<button aria-label="발음 듣기: สระว่ายน้ำ" class="play" data-a="9e160108775d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">กำลังปรับปรุง⁠<button aria-label="발음 듣기: กำลังปรับปรุง" class="play" data-a="717010ff0ec7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 표지의 뜻은?</li>
+<li><span class="th" lang="th">สระว่ายน้ำ⁠<button aria-label="발음 듣기: สระว่ายน้ำ" class="play" data-a="9e160108775d" data-t="สระว่ายน้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">กำลังปรับปรุง⁠<button aria-label="발음 듣기: กำลังปรับปรุง" class="play" data-a="717010ff0ec7" data-t="กําลังปรับปรุง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 표지의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">กำลัง⁠<button aria-label="발음 듣기: กำลัง" class="play" data-a="584c1d53783c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 동사 (+ <span class="th" lang="th">อยู่⁠<button aria-label="발음 듣기: อยู่" class="play" data-a="906ad03eb0ea" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) 2. 아직 준비 안 됐다 3. <span class="th" lang="th">เจ็ดโมงครึ่ง⁠<button aria-label="발음 듣기: เจ็ดโมงครึ่ง" class="play" data-a="ba1716a9e4cb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 수영장 5. 공사(수리) 중</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">กำลัง⁠<button aria-label="발음 듣기: กำลัง" class="play" data-a="584c1d53783c" data-t="กําลัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 동사 (+ <span class="th" lang="th">อยู่⁠<button aria-label="발음 듣기: อยู่" class="play" data-a="906ad03eb0ea" data-t="อยู่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) 2. 아직 준비 안 됐다 3. <span class="th" lang="th">เจ็ดโมงครึ่ง⁠<button aria-label="발음 듣기: เจ็ดโมงครึ่ง" class="play" data-a="ba1716a9e4cb" data-t="เจ็ดโมงครึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 수영장 5. 공사(수리) 중</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="50">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s49.html"><small>이전</small>제49회 · 체크인</a><a class="next" href="s51.html"><small>다음</small>제51회 · 요청과 고장 알리기 + 17주차 통합</a></nav>
 </article>

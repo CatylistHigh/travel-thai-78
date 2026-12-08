@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ใช้บัตรเครดิตแตะได้ไหม⁠<button aria-label="발음 듣기: ใช้บัตรเครดิตแตะได้ไหม" class="play" data-a="fd9a1f26b4ad" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ใช้บัตรเครดิตแตะได้ไหม⁠<button aria-label="발음 듣기: ใช้บัตรเครดิตแตะได้ไหม" class="play" data-a="fd9a1f26b4ad" data-t="ใช้บัตรเครดิตแตะได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>차이 밧크레딧 때 다이 마이(↑ ↓→↓ ↓ ↘ ↗)</td>
 <td>신용카드를 찍어도 되나요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เติมเงินบัตรแรบบิท⁠<button aria-label="발음 듣기: เติมเงินบัตรแรบบิท" class="play" data-a="b866a65b55c2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เติมเงินบัตรแรบบิท⁠<button aria-label="발음 듣기: เติมเงินบัตรแรบบิท" class="play" data-a="b866a65b55c2" data-t="เติมเงินบัตรแรบบิท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>떰 응언 밧 랩빗(→ → ↓ ↘↓)</td>
 <td>래빗 카드 충전(해 주세요)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไปสถานีสยามต้องเปลี่ยนที่ไหน⁠<button aria-label="발음 듣기: ไปสถานีสยามต้องเปลี่ยนที่ไหน" class="play" data-a="fa36835bce7a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไปสถานีสยามต้องเปลี่ยนที่ไหน⁠<button aria-label="발음 듣기: ไปสถานีสยามต้องเปลี่ยนที่ไหน" class="play" data-a="fa36835bce7a" data-t="ไปสถานีสยามต้องเปลี่ยนที่ไหน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 싸타니 싸얌 떵 쁠리안 티나이(→ ↓↗→ ↓↗ ↘ ↓ ↘↗)</td>
 <td>사얌역에 가려면 어디서 갈아타요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เปิดมิเตอร์ด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วยครับ/ค่ะ" class="play" data-a="6d929be381f2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปิดมิเตอร์ด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วยครับ/ค่ะ" class="play" data-a="6d929be381f2" data-t="เปิดมิเตอร์ด้วยครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뻣 미떠 두아이(↓ ↑↘ ↘)</td>
 <td>미터기 켜 주세요</td>
 </tr>
@@ -200,22 +197,22 @@
 <tr>
 <td>택시</td>
 <td>현금·앱 결제</td>
-<td>미터기(<span class="th" lang="th">มิเตอร์⁠<button aria-label="발음 듣기: มิเตอร์" class="play" data-a="aa57f4f540a2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) 요청</td>
+<td>미터기(<span class="th" lang="th">มิเตอร์⁠<button aria-label="발음 듣기: มิเตอร์" class="play" data-a="aa57f4f540a2" data-t="มิเตอร์" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) 요청</td>
 </tr>
 </tbody>
 </table></div>
 <p>해외 결제가 되는 비접촉(터치) 신용·체크카드를 MRT 개찰구에 바로 찍는다. 결제 정책은 바뀔 수 있으므로 출발 전에 운영사 공지를 확인한다.</p>
 <p><strong>④ 출력 – 24주차 통합</strong>: 체크인(54회) → 와이파이 비밀번호 묻기 → MRT로 이동(EMV) → BTS 갈아타기(래빗 충전) → 돌아올 때 택시 미터기 요청까지 이어서 연기하고 녹음한다.</p>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">เปลี่ยนสาย⁠<button aria-label="발음 듣기: เปลี่ยนสาย" class="play" data-a="c68e22504a2d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(환승) · <span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(승강장) · <span class="th" lang="th">แตะบัตร⁠<button aria-label="발음 듣기: แตะบัตร" class="play" data-a="bd0dd544285a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(카드를 대세요)</p>
+<p>읽기: <span class="th" lang="th">เปลี่ยนสาย⁠<button aria-label="발음 듣기: เปลี่ยนสาย" class="play" data-a="c68e22504a2d" data-t="เปลี่ยนสาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(환승) · <span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" data-t="ชานชาลา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(승강장) · <span class="th" lang="th">แตะบัตร⁠<button aria-label="발음 듣기: แตะบัตร" class="play" data-a="bd0dd544285a" data-t="แตะบัตร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(카드를 대세요)</p>
 <ol>
 <li>'신용카드를 찍어도 되나요?'를 태국어로?</li>
 <li>2026년 MRT는 무엇으로 결제하는가?</li>
-<li><span class="th" lang="th">เปลี่ยนสาย⁠<button aria-label="발음 듣기: เปลี่ยนสาย" class="play" data-a="c68e22504a2d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">เปลี่ยนสาย⁠<button aria-label="발음 듣기: เปลี่ยนสาย" class="play" data-a="c68e22504a2d" data-t="เปลี่ยนสาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
 <li>BTS에서 쓰는 교통카드는?</li>
 <li>'미터기 켜 주세요'를 태국어로?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ใช้บัตรเครดิตแตะได้ไหม⁠<button aria-label="발음 듣기: ใช้บัตรเครดิตแตะได้ไหม" class="play" data-a="fd9a1f26b4ad" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. EMV 비접촉 카드 3. 환승 4. 래빗 카드 5. <span class="th" lang="th">เปิดมิเตอร์ด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วยครับ/ค่ะ" class="play" data-a="6d929be381f2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ใช้บัตรเครดิตแตะได้ไหม⁠<button aria-label="발음 듣기: ใช้บัตรเครดิตแตะได้ไหม" class="play" data-a="fd9a1f26b4ad" data-t="ใช้บัตรเครดิตแตะได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. EMV 비접촉 카드 3. 환승 4. 래빗 카드 5. <span class="th" lang="th">เปิดมิเตอร์ด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วยครับ/ค่ะ" class="play" data-a="6d929be381f2" data-t="เปิดมิเตอร์ด้วยครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="72">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s71.html"><small>이전</small>제71회 · 리허설 1: 출국과 도착</a><a class="next" href="s73.html"><small>다음</small>제73회 · 리허설 3: 식당과 노점</a></nav>
 </article>

@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ซื้อตั๋วที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: ซื้อตั๋วที่ไหนครับ/คะ" class="play" data-a="55f9ab89ec2e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ซื้อตั๋วที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: ซื้อตั๋วที่ไหนครับ/คะ" class="play" data-a="55f9ab89ec2e" data-t="ซื้อตั๋วที่ไหนครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쓰 뚜아 티나이(↑ ↗ ↘↗)</td>
 <td>표는 어디서 사요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เติมเงินหนึ่งร้อยบาท⁠<button aria-label="발음 듣기: เติมเงินหนึ่งร้อยบาท" class="play" data-a="b558fc40825e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เติมเงินหนึ่งร้อยบาท⁠<button aria-label="발음 듣기: เติมเงินหนึ่งร้อยบาท" class="play" data-a="b558fc40825e" data-t="เติมเงินหนึ่งร้อยบาท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>떰 응언 능러이 밧(→ → ↓↑ ↓)</td>
 <td>100바트 충전해 주세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ใช้บัตรเครดิตแตะได้ไหม⁠<button aria-label="발음 듣기: ใช้บัตรเครดิตแตะได้ไหม" class="play" data-a="fd9a1f26b4ad" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ใช้บัตรเครดิตแตะได้ไหม⁠<button aria-label="발음 듣기: ใช้บัตรเครดิตแตะได้ไหม" class="play" data-a="fd9a1f26b4ad" data-t="ใช้บัตรเครดิตแตะได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>차이 밧 크레딧 때 다이 마이(↑ ↓ →↓ ↓ ↘ ↗)</td>
 <td>신용카드 찍어도 돼요?</td>
 </tr>
@@ -170,7 +167,7 @@
 <p><strong>③ 형태 – 노선별 결제(2026년 12월 기준)</strong></p>
 <ul>
 <li><strong>MRT(블루·퍼플 라인 등)</strong>: 2026년 6월 1일부터 기존 MRT 카드를 받지 않고, 비접촉 신용·체크카드(비자·마스터카드 등)를 개찰구에 바로 대는 방식으로 바뀌었다. 해외 카드는 수수료가 붙을 수 있다.</li>
-<li><strong>BTS</strong>: 래빗 카드(<span class="th" lang="th">บัตรแรบบิท⁠<button aria-label="발음 듣기: บัตรแรบบิท" class="play" data-a="5d0fc1981656" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)나 1회권을 쓴다. 2027년 1월 1일부터 은행카드 태그 결제도 받을 예정이다.</li>
+<li><strong>BTS</strong>: 래빗 카드(<span class="th" lang="th">บัตรแรบบิท⁠<button aria-label="발음 듣기: บัตรแรบบิท" class="play" data-a="5d0fc1981656" data-t="บัตรแรบบิท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)나 1회권을 쓴다. 2027년 1월 1일부터 은행카드 태그 결제도 받을 예정이다.</li>
 <li>제도가 바뀌는 중이므로 출국 직전에 운영사 안내를 다시 확인한다.</li>
 </ul>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
@@ -183,22 +180,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เลือกสถานี⁠<button aria-label="발음 듣기: เลือกสถานี" class="play" data-a="1043e41b1006" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เลือกสถานี⁠<button aria-label="발음 듣기: เลือกสถานี" class="play" data-a="1043e41b1006" data-t="เลือกสถานี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>르악 싸타니(↘ ↓↗→)</td>
 <td>역 선택</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">จำนวน⁠<button aria-label="발음 듣기: จำนวน" class="play" data-a="a1949edebd22" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">จำนวน⁠<button aria-label="발음 듣기: จำนวน" class="play" data-a="a1949edebd22" data-t="จํานวน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>짬누안(→→)</td>
 <td>수량</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ใส่เงิน⁠<button aria-label="발음 듣기: ใส่เงิน" class="play" data-a="e19f6e24b02e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ใส่เงิน⁠<button aria-label="발음 듣기: ใส่เงิน" class="play" data-a="e19f6e24b02e" data-t="ใส่เงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>싸이 응언(↓ →)</td>
 <td>돈을 넣으세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ยืนยัน⁠<button aria-label="발음 듣기: ยืนยัน" class="play" data-a="95a11f9bc401" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ยกเลิก⁠<button aria-label="발음 듣기: ยกเลิก" class="play" data-a="fba6ef31e51e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ยืนยัน⁠<button aria-label="발음 듣기: ยืนยัน" class="play" data-a="95a11f9bc401" data-t="ยืนยัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ยกเลิก⁠<button aria-label="발음 듣기: ยกเลิก" class="play" data-a="fba6ef31e51e" data-t="ยกเลิก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>이은얀 / 욕럭(→→ / ↑↘)</td>
 <td>확인 / 취소</td>
 </tr>
@@ -211,15 +208,15 @@
 <li>역할극: BTS 매표소에서 래빗 카드를 충전하고, MRT에서 신용카드를 써도 되는지 확인한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">เครื่องจำหน่ายตั๋ว⁠<button aria-label="발음 듣기: เครื่องจำหน่ายตั๋ว" class="play" data-a="c3bd9413bd83" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(크르앙 짬나이 뚜아, 발권기) · <span class="th" lang="th">ห้องจำหน่ายตั๋ว⁠<button aria-label="발음 듣기: ห้องจำหน่ายตั๋ว" class="play" data-a="1ea71b11d70c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(매표소)</p>
+<p>읽기: <span class="th" lang="th">เครื่องจำหน่ายตั๋ว⁠<button aria-label="발음 듣기: เครื่องจำหน่ายตั๋ว" class="play" data-a="c3bd9413bd83" data-t="เครื่องจําหน่ายตั๋ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(크르앙 짬나이 뚜아, 발권기) · <span class="th" lang="th">ห้องจำหน่ายตั๋ว⁠<button aria-label="발음 듣기: ห้องจำหน่ายตั๋ว" class="play" data-a="1ea71b11d70c" data-t="ห้องจําหน่ายตั๋ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(매표소)</p>
 <ol>
 <li>'표는 어디서 사요?'를 태국어로?</li>
-<li><span class="th" lang="th">เติมเงิน⁠<button aria-label="발음 듣기: เติมเงิน" class="play" data-a="b2b957412504" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ยกเลิก⁠<button aria-label="발음 듣기: ยกเลิก" class="play" data-a="fba6ef31e51e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เติมเงิน⁠<button aria-label="발음 듣기: เติมเงิน" class="play" data-a="b2b957412504" data-t="เติมเงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ยกเลิก⁠<button aria-label="발음 듣기: ยกเลิก" class="play" data-a="fba6ef31e51e" data-t="ยกเลิก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>2026년 12월 기준 MRT에서 쓸 수 있는 결제 수단은?</li>
 <li>BTS에서 쓰는 교통카드 이름은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ซื้อตั๋วที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: ซื้อตั๋วที่ไหนครับ/คะ" class="play" data-a="55f9ab89ec2e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 충전하다 3. 취소 4. 비접촉 신용·체크카드 5. 래빗 카드</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ซื้อตั๋วที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: ซื้อตั๋วที่ไหนครับ/คะ" class="play" data-a="55f9ab89ec2e" data-t="ซื้อตั๋วที่ไหนครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 충전하다 3. 취소 4. 비접촉 신용·체크카드 5. 래빗 카드</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="47">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s46.html"><small>이전</small>제46회 · 금지 표지 ห้าม / อย่า</a><a class="next" href="s48.html"><small>다음</small>제48회 · 공항→숙소 이동 + 4단계 평가</a></nav>
 </article>

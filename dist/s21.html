@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ขอน้ำสองขวดครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอน้ำสองขวดครับ/ค่ะ" class="play" data-a="9aa3ed8dafd8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ขอน้ำสองขวดครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอน้ำสองขวดครับ/ค่ะ" class="play" data-a="9aa3ed8dafd8" data-t="ขอน้ําสองขวดครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>커 남 썽 쿠앗(↗ ↑ ↗ ↓)</td>
 <td>물 두 병 주세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">กาแฟเย็นหนึ่งแก้ว⁠<button aria-label="발음 듣기: กาแฟเย็นหนึ่งแก้ว" class="play" data-a="46400184fda8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">กาแฟเย็นหนึ่งแก้ว⁠<button aria-label="발음 듣기: กาแฟเย็นหนึ่งแก้ว" class="play" data-a="46400184fda8" data-t="กาแฟเย็นหนึ่งแก้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>까패 옌 능 깨우(→→ → ↓ ↘)</td>
 <td>아이스커피 한 잔</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ทั้งหมดสามชิ้น⁠<button aria-label="발음 듣기: ทั้งหมดสามชิ้น" class="play" data-a="1867721f2097" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ทั้งหมดสามชิ้น⁠<button aria-label="발음 듣기: ทั้งหมดสามชิ้น" class="play" data-a="1867721f2097" data-t="ทั้งหมดสามชิ้น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>탕못 쌈 친(↑↓ ↗ ↑)</td>
 <td>전부 세 개</td>
 </tr>
@@ -179,56 +176,56 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">อัน⁠<button aria-label="발음 듣기: อัน" class="play" data-a="497940c1437d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อัน⁠<button aria-label="발음 듣기: อัน" class="play" data-a="497940c1437d" data-t="อัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>안(→)</td>
 <td>작은 물건 전반(모를 때 이것)</td>
-<td><span class="th" lang="th">ขนมสองอัน⁠<button aria-label="발음 듣기: ขนมสองอัน" class="play" data-a="183737d50cd9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 과자 두 개</td>
+<td><span class="th" lang="th">ขนมสองอัน⁠<button aria-label="발음 듣기: ขนมสองอัน" class="play" data-a="183737d50cd9" data-t="ขนมสองอัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 과자 두 개</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ขวด⁠<button aria-label="발음 듣기: ขวด" class="play" data-a="4403490c2d9b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ขวด⁠<button aria-label="발음 듣기: ขวด" class="play" data-a="4403490c2d9b" data-t="ขวด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쿠앗(↓)</td>
 <td>병</td>
-<td><span class="th" lang="th">เบียร์สามขวด⁠<button aria-label="발음 듣기: เบียร์สามขวด" class="play" data-a="1a225c85b85e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 맥주 세 병</td>
+<td><span class="th" lang="th">เบียร์สามขวด⁠<button aria-label="발음 듣기: เบียร์สามขวด" class="play" data-a="1a225c85b85e" data-t="เบียร์สามขวด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 맥주 세 병</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">แก้ว⁠<button aria-label="발음 듣기: แก้ว" class="play" data-a="9b621855aef8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แก้ว⁠<button aria-label="발음 듣기: แก้ว" class="play" data-a="9b621855aef8" data-t="แก้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>깨우(↘)</td>
 <td>잔, 컵</td>
-<td><span class="th" lang="th">ชาเย็นสองแก้ว⁠<button aria-label="발음 듣기: ชาเย็นสองแก้ว" class="play" data-a="9737282658f2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 타이 아이스티 두 잔</td>
+<td><span class="th" lang="th">ชาเย็นสองแก้ว⁠<button aria-label="발음 듣기: ชาเย็นสองแก้ว" class="play" data-a="9737282658f2" data-t="ชาเย็นสองแก้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 타이 아이스티 두 잔</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">จาน⁠<button aria-label="발음 듣기: จาน" class="play" data-a="22191ea096be" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">จาน⁠<button aria-label="발음 듣기: จาน" class="play" data-a="22191ea096be" data-t="จาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>짠(→)</td>
 <td>접시 요리</td>
-<td><span class="th" lang="th">ข้าวผัดหนึ่งจาน⁠<button aria-label="발음 듣기: ข้าวผัดหนึ่งจาน" class="play" data-a="720da597d011" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 볶음밥 한 접시</td>
+<td><span class="th" lang="th">ข้าวผัดหนึ่งจาน⁠<button aria-label="발음 듣기: ข้าวผัดหนึ่งจาน" class="play" data-a="720da597d011" data-t="ข้าวผัดหนึ่งจาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 볶음밥 한 접시</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ชิ้น⁠<button aria-label="발음 듣기: ชิ้น" class="play" data-a="408d45922e5d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ชิ้น⁠<button aria-label="발음 듣기: ชิ้น" class="play" data-a="408d45922e5d" data-t="ชิ้น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>친(↑)</td>
 <td>조각, 낱개</td>
-<td><span class="th" lang="th">เค้กหนึ่งชิ้น⁠<button aria-label="발음 듣기: เค้กหนึ่งชิ้น" class="play" data-a="5f79adaeb067" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 케이크 한 조각</td>
+<td><span class="th" lang="th">เค้กหนึ่งชิ้น⁠<button aria-label="발음 듣기: เค้กหนึ่งชิ้น" class="play" data-a="5f79adaeb067" data-t="เค้กหนึ่งชิ้น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 케이크 한 조각</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตัว⁠<button aria-label="발음 듣기: ตัว" class="play" data-a="9eb70cd0fc6f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตัว⁠<button aria-label="발음 듣기: ตัว" class="play" data-a="9eb70cd0fc6f" data-t="ตัว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뚜아(→)</td>
 <td>옷, 동물</td>
-<td><span class="th" lang="th">เสื้อสองตัว⁠<button aria-label="발음 듣기: เสื้อสองตัว" class="play" data-a="e7e35e55224c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 셔츠 두 벌</td>
+<td><span class="th" lang="th">เสื้อสองตัว⁠<button aria-label="발음 듣기: เสื้อสองตัว" class="play" data-a="e7e35e55224c" data-t="เสื้อสองตัว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 셔츠 두 벌</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ใบ⁠<button aria-label="발음 듣기: ใบ" class="play" data-a="a88807c8b588" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ใบ⁠<button aria-label="발음 듣기: ใบ" class="play" data-a="a88807c8b588" data-t="ใบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>바이(→)</td>
 <td>표, 가방, 과일</td>
-<td><span class="th" lang="th">ตั๋วสองใบ⁠<button aria-label="발음 듣기: ตั๋วสองใบ" class="play" data-a="0106083d7c0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 표 두 장</td>
+<td><span class="th" lang="th">ตั๋วสองใบ⁠<button aria-label="발음 듣기: ตั๋วสองใบ" class="play" data-a="0106083d7c0e" data-t="ตั๋วสองใบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 표 두 장</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">คน⁠<button aria-label="발음 듣기: คน" class="play" data-a="98ac1686cfa9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">คน⁠<button aria-label="발음 듣기: คน" class="play" data-a="98ac1686cfa9" data-t="คน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>콘(→)</td>
 <td>사람</td>
-<td><span class="th" lang="th">สองคน⁠<button aria-label="발음 듣기: สองคน" class="play" data-a="e1d50c2e5a3f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 두 명</td>
+<td><span class="th" lang="th">สองคน⁠<button aria-label="발음 듣기: สองคน" class="play" data-a="e1d50c2e5a3f" data-t="สองคน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 두 명</td>
 </tr>
 </tbody>
 </table></div>
-<p>순서는 '명사 + 숫자 + 분류사'다. 하나일 때는 <span class="th" lang="th">หนึ่ง⁠<button aria-label="발음 듣기: หนึ่ง" class="play" data-a="27ff8aebddfd" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 분류사 뒤에 두기도 한다(<span class="th" lang="th">กาแฟแก้วหนึ่ง⁠<button aria-label="발음 듣기: กาแฟแก้วหนึ่ง" class="play" data-a="6c31613038df" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>). 분류사가 생각나지 않으면 <span class="th" lang="th">อัน⁠<button aria-label="발음 듣기: อัน" class="play" data-a="497940c1437d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 쓰면 대부분 통한다.</p>
+<p>순서는 '명사 + 숫자 + 분류사'다. 하나일 때는 <span class="th" lang="th">หนึ่ง⁠<button aria-label="발음 듣기: หนึ่ง" class="play" data-a="27ff8aebddfd" data-t="หนึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 분류사 뒤에 두기도 한다(<span class="th" lang="th">กาแฟแก้วหนึ่ง⁠<button aria-label="발음 듣기: กาแฟแก้วหนึ่ง" class="play" data-a="6c31613038df" data-t="กาแฟแก้วหนึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>). 분류사가 생각나지 않으면 <span class="th" lang="th">อัน⁠<button aria-label="발음 듣기: อัน" class="play" data-a="497940c1437d" data-t="อัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 쓰면 대부분 통한다.</p>
 <p><strong>④ 출력 – 7주차 통합</strong></p>
 <ol>
 <li>바꿔 말하기: 물·맥주·커피·표를 1–4개씩 분류사와 함께 주문한다.</li>
@@ -236,15 +233,15 @@
 <li>역할극(통합): 가게 영업시간 묻기(19–20회) → 수량 주문 → 전부 얼마인지 묻기(14회) → 결제.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">๑ แถม ๑⁠<button aria-label="발음 듣기: ๑ แถม ๑" class="play" data-a="5abf93505cf9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> (능 탬 능 ↓ ↗ ↓, 하나 사면 하나 더) · <span class="th" lang="th">ซื้อ ๒ ชิ้น ลด ๑๐⁠<button aria-label="발음 듣기: ซื้อ ๒ ชิ้น ลด ๑๐" class="play" data-a="90324f32d31b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>% (두 개 사면 10% 할인)</p>
+<p>읽기: <span class="th" lang="th">๑ แถม ๑⁠<button aria-label="발음 듣기: ๑ แถม ๑" class="play" data-a="5abf93505cf9" data-t="หนึ่ง แถม หนึ่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> (능 탬 능 ↓ ↗ ↓, 하나 사면 하나 더) · <span class="th" lang="th">ซื้อ ๒ ชิ้น ลด ๑๐⁠<button aria-label="발음 듣기: ซื้อ ๒ ชิ้น ลด ๑๐" class="play" data-a="90324f32d31b" data-t="ซื้อ สอง ชิ้น ลด สิบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>% (두 개 사면 10% 할인)</p>
 <ol>
 <li>'물 두 병 주세요'를 태국어로?</li>
 <li>잔을 세는 분류사는?</li>
 <li>분류사를 모를 때 쓰는 말은?</li>
-<li><span class="th" lang="th">แถม⁠<button aria-label="발음 듣기: แถม" class="play" data-a="b6ac018a468c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">แถม⁠<button aria-label="발음 듣기: แถม" class="play" data-a="b6ac018a468c" data-t="แถม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>표 두 장은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ขอน้ำสองขวดครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอน้ำสองขวดครับ/ค่ะ" class="play" data-a="9aa3ed8dafd8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">แก้ว⁠<button aria-label="발음 듣기: แก้ว" class="play" data-a="9b621855aef8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. <span class="th" lang="th">อัน⁠<button aria-label="발음 듣기: อัน" class="play" data-a="497940c1437d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 덤으로 주다 5. <span class="th" lang="th">ตั๋วสองใบ⁠<button aria-label="발음 듣기: ตั๋วสองใบ" class="play" data-a="0106083d7c0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ขอน้ำสองขวดครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอน้ำสองขวดครับ/ค่ะ" class="play" data-a="9aa3ed8dafd8" data-t="ขอน้ําสองขวดครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">แก้ว⁠<button aria-label="발음 듣기: แก้ว" class="play" data-a="9b621855aef8" data-t="แก้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. <span class="th" lang="th">อัน⁠<button aria-label="발음 듣기: อัน" class="play" data-a="497940c1437d" data-t="อัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 덤으로 주다 5. <span class="th" lang="th">ตั๋วสองใบ⁠<button aria-label="발음 듣기: ตั๋วสองใบ" class="play" data-a="0106083d7c0e" data-t="ตั๋วสองใบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="21">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s20.html"><small>이전</small>제20회 · ~부터 ~까지 ตั้งแต่...ถึง..., 요일</a><a class="next" href="s22.html"><small>다음</small>제22회 · 부드러운 요청 ขอ...หน่อย / ลอง...ได้ไหม</a></nav>
 </article>

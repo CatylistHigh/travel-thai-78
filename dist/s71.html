@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">มาเที่ยวห้าวันครับ/ค่ะ⁠<button aria-label="발음 듣기: มาเที่ยวห้าวันครับ/ค่ะ" class="play" data-a="9474cd60710f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มาเที่ยวห้าวันครับ/ค่ะ⁠<button aria-label="발음 듣기: มาเที่ยวห้าวันครับ/ค่ะ" class="play" data-a="9474cd60710f" data-t="มาเที่ยวห้าวันครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마 티아우 하 완(→ ↘ ↘ →)</td>
 <td>5일 동안 여행 왔어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">พักที่โรงแรม⁠<button aria-label="발음 듣기: พักที่โรงแรม" class="play" data-a="8e39fbfeab25" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...</td>
+<td><span class="th" lang="th">พักที่โรงแรม⁠<button aria-label="발음 듣기: พักที่โรงแรม" class="play" data-a="8e39fbfeab25" data-t="พักที่โรงแรม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...</td>
 <td>팍 티 롱램 …(↑ ↘ →→)</td>
 <td>~호텔에 묵어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">แลกเงินได้ที่ไหน⁠<button aria-label="발음 듣기: แลกเงินได้ที่ไหน" class="play" data-a="9f2d3c2434f3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แลกเงินได้ที่ไหน⁠<button aria-label="발음 듣기: แลกเงินได้ที่ไหน" class="play" data-a="9f2d3c2434f3" data-t="แลกเงินได้ที่ไหน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>랙 응언다이 티나이(↘ →↘ ↘↗)</td>
 <td>어디서 환전할 수 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไปแอร์พอร์ตลิงก์ทางไหน⁠<button aria-label="발음 듣기: ไปแอร์พอร์ตลิงก์ทางไหน" class="play" data-a="55c455218427" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไปแอร์พอร์ตลิงก์ทางไหน⁠<button aria-label="발음 듣기: ไปแอร์พอร์ตลิงก์ทางไหน" class="play" data-a="55c455218427" data-t="ไปแอร์พอร์ตลิงก์ทางไหน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 애펏링 탕 나이(→ →↘→ → ↗)</td>
 <td>공항철도는 어느 쪽으로 가요?</td>
 </tr>
@@ -194,12 +191,12 @@
 </tr>
 <tr>
 <td>3</td>
-<td>짐 찾기(<span class="th" lang="th">สายพานรับกระเป๋า⁠<button aria-label="발음 듣기: สายพานรับกระเป๋า" class="play" data-a="7e1e562fe1db" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</td>
+<td>짐 찾기(<span class="th" lang="th">สายพานรับกระเป๋า⁠<button aria-label="발음 듣기: สายพานรับกระเป๋า" class="play" data-a="7e1e562fe1db" data-t="สายพานรับกระเป๋า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</td>
 <td>□</td>
 </tr>
 <tr>
 <td>4</td>
-<td>환전 또는 ATM(<span class="th" lang="th">ตู้เอทีเอ็ม⁠<button aria-label="발음 듣기: ตู้เอทีเอ็ม" class="play" data-a="b77298ffb16d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</td>
+<td>환전 또는 ATM(<span class="th" lang="th">ตู้เอทีเอ็ม⁠<button aria-label="발음 듣기: ตู้เอทีเอ็ม" class="play" data-a="b77298ffb16d" data-t="ตู้เอทีเอ็ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</td>
 <td>□</td>
 </tr>
 <tr>
@@ -212,15 +209,15 @@
 <p>TDAC는 2025년 5월 1일부터 종이 입국 카드를 대신해 의무화되었으며, 도착 전 3일 이내에 제출한다. 출발 직전에 공식 안내 페이지에서 요건이 바뀌지 않았는지 다시 확인한다.</p>
 <p><strong>④ 출력</strong>: 위 다섯 순서를 대본 없이 연기한다. 입국 심사관 역은 녹음 음원이나 동행자가 맡는다. 막힌 곳은 70회 대본에 추가한다.</p>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">ตรวจคนเข้าเมือง⁠<button aria-label="발음 듣기: ตรวจคนเข้าเมือง" class="play" data-a="8c21e7d3858e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(입국 심사) · <span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(세관) · <span class="th" lang="th">ทางออก⁠<button aria-label="발음 듣기: ทางออก" class="play" data-a="2c686b22d381" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(출구)</p>
+<p>읽기: <span class="th" lang="th">ตรวจคนเข้าเมือง⁠<button aria-label="발음 듣기: ตรวจคนเข้าเมือง" class="play" data-a="8c21e7d3858e" data-t="ตรวจคนเข้าเมือง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(입국 심사) · <span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" data-t="ศุลกากร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(세관) · <span class="th" lang="th">ทางออก⁠<button aria-label="발음 듣기: ทางออก" class="play" data-a="2c686b22d381" data-t="ทางออก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(출구)</p>
 <ol>
 <li>'5일 동안 여행 왔어요'를 태국어로?</li>
 <li>TDAC는 도착 몇 시간 이내에 제출하는가?</li>
-<li><span class="th" lang="th">ตรวจคนเข้าเมือง⁠<button aria-label="발음 듣기: ตรวจคนเข้าเมือง" class="play" data-a="8c21e7d3858e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
-<li><span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">ตรวจคนเข้าเมือง⁠<button aria-label="발음 듣기: ตรวจคนเข้าเมือง" class="play" data-a="8c21e7d3858e" data-t="ตรวจคนเข้าเมือง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
+<li><span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" data-t="ศุลกากร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
 <li>'어디서 환전할 수 있어요?'를 태국어로?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">มาเที่ยวห้าวันครับ/ค่ะ⁠<button aria-label="발음 듣기: มาเที่ยวห้าวันครับ/ค่ะ" class="play" data-a="9474cd60710f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 72시간 3. 입국 심사 4. 세관 5. <span class="th" lang="th">แลกเงินได้ที่ไหน⁠<button aria-label="발음 듣기: แลกเงินได้ที่ไหน" class="play" data-a="9f2d3c2434f3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">มาเที่ยวห้าวันครับ/ค่ะ⁠<button aria-label="발음 듣기: มาเที่ยวห้าวันครับ/ค่ะ" class="play" data-a="9474cd60710f" data-t="มาเที่ยวห้าวันครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 72시간 3. 입국 심사 4. 세관 5. <span class="th" lang="th">แลกเงินได้ที่ไหน⁠<button aria-label="발음 듣기: แลกเงินได้ที่ไหน" class="play" data-a="9f2d3c2434f3" data-t="แลกเงินได้ที่ไหน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="71">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s70.html"><small>이전</small>제70회 · 내 일정 템플릿 만들기</a><a class="next" href="s72.html"><small>다음</small>제72회 · 리허설 2: 숙소와 교통 + 24주차 통합</a></nav>
 </article>

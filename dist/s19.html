@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,29 +148,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เปิดกี่โมงครับ/คะ⁠<button aria-label="발음 듣기: เปิดกี่โมงครับ/คะ" class="play" data-a="b02b5c7042d8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปิดกี่โมงครับ/คะ⁠<button aria-label="발음 듣기: เปิดกี่โมงครับ/คะ" class="play" data-a="b02b5c7042d8" data-t="เปิดกี่โมงครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뻣 끼 몽(↓ ↓ →)</td>
 <td>몇 시에 열어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ปิดกี่โมงครับ/คะ⁠<button aria-label="발음 듣기: ปิดกี่โมงครับ/คะ" class="play" data-a="52c5868f3b8e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ปิดกี่โมงครับ/คะ⁠<button aria-label="발음 듣기: ปิดกี่โมงครับ/คะ" class="play" data-a="52c5868f3b8e" data-t="ปิดกี่โมงครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>삣 끼 몽(↓ ↓ →)</td>
 <td>몇 시에 닫아요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สิบโมงเช้าค่ะ⁠<button aria-label="발음 듣기: สิบโมงเช้าค่ะ" class="play" data-a="6846a11749d6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สิบโมงเช้าค่ะ⁠<button aria-label="발음 듣기: สิบโมงเช้าค่ะ" class="play" data-a="6846a11749d6" data-t="สิบโมงเช้าค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>씹 몽 차오(↓ → ↑)</td>
 <td>오전 10시예요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สี่ทุ่มค่ะ⁠<button aria-label="발음 듣기: สี่ทุ่มค่ะ" class="play" data-a="125e3625664f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สี่ทุ่มค่ะ⁠<button aria-label="발음 듣기: สี่ทุ่มค่ะ" class="play" data-a="125e3625664f" data-t="สี่ทุ่มค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>씨 툼(↓ ↘)</td>
 <td>밤 10시예요</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>③ 형태 – 표지판은 24시간, 말은 하루를 나눈다</strong></p>
-<p>표지판·영수증은 10.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.처럼 24시간제로 쓴다. <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은 <span class="th" lang="th">นาฬิกา⁠<button aria-label="발음 듣기: นาฬิกา" class="play" data-a="51d51094ebdc" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(나리까, 시)의 줄임이다. 말로 할 때는 하루를 구간으로 나눠 부른다.</p>
+<p>표지판·영수증은 10.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.처럼 24시간제로 쓴다. <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은 <span class="th" lang="th">นาฬิกา⁠<button aria-label="발음 듣기: นาฬิกา" class="play" data-a="51d51094ebdc" data-t="นาฬิกา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(나리까, 시)의 줄임이다. 말로 할 때는 하루를 구간으로 나눠 부른다.</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -186,59 +183,59 @@
 <tbody>
 <tr>
 <td>오전 7–11시</td>
-<td>숫자 + <span class="th" lang="th">โมงเช้า⁠<button aria-label="발음 듣기: โมงเช้า" class="play" data-a="d5c7e6b7804f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">เจ็ดโมงเช้า⁠<button aria-label="발음 듣기: เจ็ดโมงเช้า" class="play" data-a="855561637ca6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>숫자 + <span class="th" lang="th">โมงเช้า⁠<button aria-label="발음 듣기: โมงเช้า" class="play" data-a="d5c7e6b7804f" data-t="โมงเช้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เจ็ดโมงเช้า⁠<button aria-label="발음 듣기: เจ็ดโมงเช้า" class="play" data-a="855561637ca6" data-t="เจ็ดโมงเช้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>오전 7시</td>
 </tr>
 <tr>
 <td>정오</td>
-<td><span class="th" lang="th">เที่ยง⁠<button aria-label="발음 듣기: เที่ยง" class="play" data-a="3a195e34eb2a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 티앙(↘)</td>
-<td><span class="th" lang="th">เที่ยง⁠<button aria-label="발음 듣기: เที่ยง" class="play" data-a="3a195e34eb2a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เที่ยง⁠<button aria-label="발음 듣기: เที่ยง" class="play" data-a="3a195e34eb2a" data-t="เที่ยง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 티앙(↘)</td>
+<td><span class="th" lang="th">เที่ยง⁠<button aria-label="발음 듣기: เที่ยง" class="play" data-a="3a195e34eb2a" data-t="เที่ยง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>낮 12시</td>
 </tr>
 <tr>
 <td>오후 1–3시</td>
-<td><span class="th" lang="th">บ่าย⁠<button aria-label="발음 듣기: บ่าย" class="play" data-a="7ab1b40c4e40" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 숫자 + <span class="th" lang="th">โมง⁠<button aria-label="발음 듣기: โมง" class="play" data-a="a5e130a362e2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">บ่ายสองโมง⁠<button aria-label="발음 듣기: บ่ายสองโมง" class="play" data-a="d6612b5dfe91" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">บ่าย⁠<button aria-label="발음 듣기: บ่าย" class="play" data-a="7ab1b40c4e40" data-t="บ่าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 숫자 + <span class="th" lang="th">โมง⁠<button aria-label="발음 듣기: โมง" class="play" data-a="a5e130a362e2" data-t="โมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">บ่ายสองโมง⁠<button aria-label="발음 듣기: บ่ายสองโมง" class="play" data-a="d6612b5dfe91" data-t="บ่ายสองโมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>오후 2시</td>
 </tr>
 <tr>
 <td>오후 4–6시</td>
-<td>숫자 + <span class="th" lang="th">โมงเย็น⁠<button aria-label="발음 듣기: โมงเย็น" class="play" data-a="42b7d69e7c27" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">ห้าโมงเย็น⁠<button aria-label="발음 듣기: ห้าโมงเย็น" class="play" data-a="918abb92363d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>숫자 + <span class="th" lang="th">โมงเย็น⁠<button aria-label="발음 듣기: โมงเย็น" class="play" data-a="42b7d69e7c27" data-t="โมงเย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ห้าโมงเย็น⁠<button aria-label="발음 듣기: ห้าโมงเย็น" class="play" data-a="918abb92363d" data-t="ห้าโมงเย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>오후 5시</td>
 </tr>
 <tr>
 <td>밤 7–11시</td>
-<td>숫자(1–5) + <span class="th" lang="th">ทุ่ม⁠<button aria-label="발음 듣기: ทุ่ม" class="play" data-a="b5f0aa06fb48" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">สองทุ่ม⁠<button aria-label="발음 듣기: สองทุ่ม" class="play" data-a="486b71cb5511" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>숫자(1–5) + <span class="th" lang="th">ทุ่ม⁠<button aria-label="발음 듣기: ทุ่ม" class="play" data-a="b5f0aa06fb48" data-t="ทุ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สองทุ่ม⁠<button aria-label="발음 듣기: สองทุ่ม" class="play" data-a="486b71cb5511" data-t="สองทุ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>밤 8시</td>
 </tr>
 <tr>
 <td>자정</td>
-<td><span class="th" lang="th">เที่ยงคืน⁠<button aria-label="발음 듣기: เที่ยงคืน" class="play" data-a="01ba31e98a23" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">เที่ยงคืน⁠<button aria-label="발음 듣기: เที่ยงคืน" class="play" data-a="01ba31e98a23" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เที่ยงคืน⁠<button aria-label="발음 듣기: เที่ยงคืน" class="play" data-a="01ba31e98a23" data-t="เที่ยงคืน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เที่ยงคืน⁠<button aria-label="발음 듣기: เที่ยงคืน" class="play" data-a="01ba31e98a23" data-t="เที่ยงคืน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>밤 12시</td>
 </tr>
 </tbody>
 </table></div>
-<p>밤 시간은 7시를 '1<span class="th" lang="th">ทุ่ม⁠<button aria-label="발음 듣기: ทุ่ม" class="play" data-a="b5f0aa06fb48" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'으로 다시 센다. 처음에는 '숫자 + <span class="th" lang="th">ทุ่ม⁠<button aria-label="발음 듣기: ทุ่ม" class="play" data-a="b5f0aa06fb48" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> = 숫자 + 6시'로 기억한다(<span class="th" lang="th">สี่ทุ่ม⁠<button aria-label="발음 듣기: สี่ทุ่ม" class="play" data-a="70ec93e898e6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> = 10시). 헷갈리면 휴대전화 시계를 보여 주며 묻는다.</p>
+<p>밤 시간은 7시를 '1<span class="th" lang="th">ทุ่ม⁠<button aria-label="발음 듣기: ทุ่ม" class="play" data-a="b5f0aa06fb48" data-t="ทุ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'으로 다시 센다. 처음에는 '숫자 + <span class="th" lang="th">ทุ่ม⁠<button aria-label="발음 듣기: ทุ่ม" class="play" data-a="b5f0aa06fb48" data-t="ทุ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> = 숫자 + 6시'로 기억한다(<span class="th" lang="th">สี่ทุ่ม⁠<button aria-label="발음 듣기: สี่ทุ่ม" class="play" data-a="70ec93e898e6" data-t="สี่ทุ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> = 10시). 헷갈리면 휴대전화 시계를 보여 주며 묻는다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>변환 연습: 10.00 · 13.00 · 17.00 · 20.00 · 22.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.을 말로 바꿔 말한다.</li>
+<li>변환 연습: 10.00 · 13.00 · 17.00 · 20.00 · 22.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.을 말로 바꿔 말한다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
 <li>역할극: 마사지 가게·시장·사원의 여는 시간과 닫는 시간을 묻고 받아 적는다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">เวลาเปิด⁠<button aria-label="발음 듣기: เวลาเปิด" class="play" data-a="2775ba9c462e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 10.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. – 22.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. (웰라 쁘엇, 영업시간)</p>
+<p>읽기: <span class="th" lang="th">เวลาเปิด⁠<button aria-label="발음 듣기: เวลาเปิด" class="play" data-a="2775ba9c462e" data-t="เวลาเปิด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 10.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. – 22.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. (웰라 쁘엇, 영업시간)</p>
 <ol>
 <li>'몇 시에 닫아요?'를 태국어로?</li>
-<li><span class="th" lang="th">บ่ายสองโมง⁠<button aria-label="발음 듣기: บ่ายสองโมง" class="play" data-a="d6612b5dfe91" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 몇 시인가?</li>
-<li><span class="th" lang="th">สามทุ่ม⁠<button aria-label="발음 듣기: สามทุ่ม" class="play" data-a="3750038ff22f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 몇 시인가?</li>
-<li>표지판의 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은 무엇의 줄임인가?</li>
-<li><span class="th" lang="th">เที่ยง⁠<button aria-label="발음 듣기: เที่ยง" class="play" data-a="3a195e34eb2a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">บ่ายสองโมง⁠<button aria-label="발음 듣기: บ่ายสองโมง" class="play" data-a="d6612b5dfe91" data-t="บ่ายสองโมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 몇 시인가?</li>
+<li><span class="th" lang="th">สามทุ่ม⁠<button aria-label="발음 듣기: สามทุ่ม" class="play" data-a="3750038ff22f" data-t="สามทุ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 몇 시인가?</li>
+<li>표지판의 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은 무엇의 줄임인가?</li>
+<li><span class="th" lang="th">เที่ยง⁠<button aria-label="발음 듣기: เที่ยง" class="play" data-a="3a195e34eb2a" data-t="เที่ยง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ปิดกี่โมงครับ/คะ⁠<button aria-label="발음 듣기: ปิดกี่โมงครับ/คะ" class="play" data-a="52c5868f3b8e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 오후 2시 3. 밤 9시 4. <span class="th" lang="th">นาฬิกา⁠<button aria-label="발음 듣기: นาฬิกา" class="play" data-a="51d51094ebdc" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(시) 5. 낮 12시</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ปิดกี่โมงครับ/คะ⁠<button aria-label="발음 듣기: ปิดกี่โมงครับ/คะ" class="play" data-a="52c5868f3b8e" data-t="ปิดกี่โมงครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 오후 2시 3. 밤 9시 4. <span class="th" lang="th">นาฬิกา⁠<button aria-label="발음 듣기: นาฬิกา" class="play" data-a="51d51094ebdc" data-t="นาฬิกา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(시) 5. 낮 12시</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="19">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s18.html"><small>이전</small>제18회 · 편의점 계산대 응대 듣기 + 6주차 통합</a><a class="next" href="s20.html"><small>다음</small>제20회 · ~부터 ~까지 ตั้งแต่...ถึง..., 요일</a></nav>
 </article>

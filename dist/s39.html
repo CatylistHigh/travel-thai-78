@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เปลี่ยนสายที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: เปลี่ยนสายที่ไหนครับ/คะ" class="play" data-a="c567db57de8b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปลี่ยนสายที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: เปลี่ยนสายที่ไหนครับ/คะ" class="play" data-a="c567db57de8b" data-t="เปลี่ยนสายที่ไหนครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쁠리안 싸이 티나이(↓ ↗ ↘↗)</td>
 <td>어디서 갈아타요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เปลี่ยนที่สถานีอโศก⁠<button aria-label="발음 듣기: เปลี่ยนที่สถานีอโศก" class="play" data-a="b5a0c3753798" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปลี่ยนที่สถานีอโศก⁠<button aria-label="발음 듣기: เปลี่ยนที่สถานีอโศก" class="play" data-a="b5a0c3753798" data-t="เปลี่ยนที่สถานีอโศก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쁠리안 티 싸타니 아쏙(↓ ↘ ↓↗→ ↓↓)</td>
 <td>아쏙역에서 갈아타세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไปทางไหน⁠<button aria-label="발음 듣기: ไปทางไหน" class="play" data-a="c386c6fca144" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไปทางไหน⁠<button aria-label="발음 듣기: ไปทางไหน" class="play" data-a="c386c6fca144" data-t="ไปทางไหน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 탕 나이(→ → ↗)</td>
 <td>어느 방향으로 가요?</td>
 </tr>
@@ -178,33 +175,33 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">สาย⁠<button aria-label="발음 듣기: สาย" class="play" data-a="31d385cdb72c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สาย⁠<button aria-label="발음 듣기: สาย" class="play" data-a="31d385cdb72c" data-t="สาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>싸이(↗)</td>
 <td>노선</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สายสีเขียว⁠<button aria-label="발음 듣기: สายสีเขียว" class="play" data-a="4a1f2cd811e1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีน้ำเงิน⁠<button aria-label="발음 듣기: สีน้ำเงิน" class="play" data-a="3598dec78838" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สายสีเขียว⁠<button aria-label="발음 듣기: สายสีเขียว" class="play" data-a="4a1f2cd811e1" data-t="สายสีเขียว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">สีน้ำเงิน⁠<button aria-label="발음 듣기: สีน้ำเงิน" class="play" data-a="3598dec78838" data-t="สีน้ําเงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>싸이 씨 키아우 / 씨남응언(↗ ↗ ↗ / ↗↑→)</td>
 <td>초록선 / 파랑선</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" data-t="ชานชาลา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>찬차라(→→→)</td>
 <td>승강장</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" data-t="มุ่งหน้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뭉나(↘↘)</td>
 <td>~ 방면(행)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เปลี่ยนสาย⁠<button aria-label="발음 듣기: เปลี่ยนสาย" class="play" data-a="c68e22504a2d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปลี่ยนสาย⁠<button aria-label="발음 듣기: เปลี่ยนสาย" class="play" data-a="c68e22504a2d" data-t="เปลี่ยนสาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쁠리안 싸이(↓ ↗)</td>
 <td>환승</td>
 </tr>
 </tbody>
 </table></div>
-<p>방콕 도시철도는 노선을 색깔로 부른다. 승강장에서는 방향을 종점 역 이름 + <span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 표시하므로, 가려는 방향의 종점 이름을 미리 확인한다.</p>
+<p>방콕 도시철도는 노선을 색깔로 부른다. 승강장에서는 방향을 종점 역 이름 + <span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" data-t="มุ่งหน้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 표시하므로, 가려는 방향의 종점 이름을 미리 확인한다.</p>
 <p><strong>④ 출력 – 13주차 통합</strong></p>
 <ol>
 <li>노선도 읽기: 노선도에서 환승역 2곳을 찾아 태국어로 읽는다.</li>
@@ -212,15 +209,15 @@
 <li>역할극(통합): 목적지 말하기(37회) → 교통수단 묻기(38회) → 환승역과 방향 묻기.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 · <span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> ... · <span class="th" lang="th">ทางออก⁠<button aria-label="발음 듣기: ทางออก" class="play" data-a="2c686b22d381" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3</p>
+<p>읽기: <span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" data-t="ชานชาลา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 · <span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" data-t="มุ่งหน้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> ... · <span class="th" lang="th">ทางออก⁠<button aria-label="발음 듣기: ทางออก" class="play" data-a="2c686b22d381" data-t="ทางออก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3</p>
 <ol>
-<li><span class="th" lang="th">สาย⁠<button aria-label="발음 듣기: สาย" class="play" data-a="31d385cdb72c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">สาย⁠<button aria-label="발음 듣기: สาย" class="play" data-a="31d385cdb72c" data-t="สาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>'어디서 갈아타요?'를 태국어로?</li>
-<li><span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 다음에 오는 것은?</li>
+<li><span class="th" lang="th">ชานชาลา⁠<button aria-label="발음 듣기: ชานชาลา" class="play" data-a="c265c326b7f4" data-t="ชานชาลา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">มุ่งหน้า⁠<button aria-label="발음 듣기: มุ่งหน้า" class="play" data-a="405421f1ceed" data-t="มุ่งหน้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 다음에 오는 것은?</li>
 <li>파랑선은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 노선 2. <span class="th" lang="th">เปลี่ยนสายที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: เปลี่ยนสายที่ไหนครับ/คะ" class="play" data-a="c567db57de8b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 승강장 4. 종점 역 이름 5. <span class="th" lang="th">สายสีน้ำเงิน⁠<button aria-label="발음 듣기: สายสีน้ำเงิน" class="play" data-a="ad80339ecf59" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 노선 2. <span class="th" lang="th">เปลี่ยนสายที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: เปลี่ยนสายที่ไหนครับ/คะ" class="play" data-a="c567db57de8b" data-t="เปลี่ยนสายที่ไหนครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 승강장 4. 종점 역 이름 5. <span class="th" lang="th">สายสีน้ำเงิน⁠<button aria-label="발음 듣기: สายสีน้ำเงิน" class="play" data-a="ad80339ecf59" data-t="สายสีน้ําเงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="39">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s38.html"><small>이전</small>제38회 · 가는 방법 묻기 ...ยังไง</a><a class="next" href="s40.html"><small>다음</small>제40회 · 요금 묻기</a></nav>
 </article>

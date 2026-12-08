@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,29 +148,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">กระเป๋าสตางค์หาย⁠<button aria-label="발음 듣기: กระเป๋าสตางค์หาย" class="play" data-a="05ddd00a8413" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">กระเป๋าสตางค์หาย⁠<button aria-label="발음 듣기: กระเป๋าสตางค์หาย" class="play" data-a="05ddd00a8413" data-t="กระเป๋าสตางค์หาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>끄라빠오싸땅 하이(↓↗↓→ ↗)</td>
 <td>지갑을 잃어버렸어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ลืมโทรศัพท์ไว้ในแท็กซี่⁠<button aria-label="발음 듣기: ลืมโทรศัพท์ไว้ในแท็กซี่" class="play" data-a="d7c4ac95ed5b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ลืมโทรศัพท์ไว้ในแท็กซี่⁠<button aria-label="발음 듣기: ลืมโทรศัพท์ไว้ในแท็กซี่" class="play" data-a="d7c4ac95ed5b" data-t="ลืมโทรศัพท์ไว้ในแท็กซี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>름 토라쌉 와이 나이 택씨(→ →↑↓ ↑ → ↑↘)</td>
 <td>휴대폰을 택시에 두고 내렸어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ช่วยด้วย⁠<button aria-label="발음 듣기: ช่วยด้วย" class="play" data-a="a1d4cce0fd3d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ช่วยด้วย⁠<button aria-label="발음 듣기: ช่วยด้วย" class="play" data-a="a1d4cce0fd3d" data-t="ช่วยด้วย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>추아이 두아이(↘ ↘)</td>
 <td>도와주세요!</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สถานีตำรวจอยู่ที่ไหน⁠<button aria-label="발음 듣기: สถานีตำรวจอยู่ที่ไหน" class="play" data-a="f1e32b73abc7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สถานีตำรวจอยู่ที่ไหน⁠<button aria-label="발음 듣기: สถานีตำรวจอยู่ที่ไหน" class="play" data-a="f1e32b73abc7" data-t="สถานีตํารวจอยู่ที่ไหน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>싸타니땀루앗 유 티나이(↓↗→→↓ ↓ ↘↗)</td>
 <td>경찰서가 어디예요?</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – ...<span class="th" lang="th">หาย⁠<button aria-label="발음 듣기: หาย" class="play" data-a="96f3cd272d6b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 긴급 번호</strong></p>
-<p>물건 + <span class="th" lang="th">หาย⁠<button aria-label="발음 듣기: หาย" class="play" data-a="96f3cd272d6b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(하이 ↗)는 '~을 잃어버렸다'다. <span class="th" lang="th">ลืม⁠<button aria-label="발음 듣기: ลืม" class="play" data-a="3f540ef93e78" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไว้⁠<button aria-label="발음 듣기: ไว้" class="play" data-a="59f2ed4182cf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(름 ... 와이)는 '~을 (어디에) 두고 왔다'다.</p>
+<p><strong>③ 형태 – ...<span class="th" lang="th">หาย⁠<button aria-label="발음 듣기: หาย" class="play" data-a="96f3cd272d6b" data-t="หาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 긴급 번호</strong></p>
+<p>물건 + <span class="th" lang="th">หาย⁠<button aria-label="발음 듣기: หาย" class="play" data-a="96f3cd272d6b" data-t="หาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(하이 ↗)는 '~을 잃어버렸다'다. <span class="th" lang="th">ลืม⁠<button aria-label="발음 듣기: ลืม" class="play" data-a="3f540ef93e78" data-t="ลืม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไว้⁠<button aria-label="발음 듣기: ไว้" class="play" data-a="59f2ed4182cf" data-t="ไว้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(름 ... 와이)는 '~을 (어디에) 두고 왔다'다.</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -186,37 +183,37 @@
 <tr>
 <td>1155</td>
 <td>관광경찰(영어 가능)</td>
-<td><span class="th" lang="th">ตำรวจท่องเที่ยว⁠<button aria-label="발음 듣기: ตำรวจท่องเที่ยว" class="play" data-a="ecd4458facc2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตำรวจท่องเที่ยว⁠<button aria-label="발음 듣기: ตำรวจท่องเที่ยว" class="play" data-a="ecd4458facc2" data-t="ตํารวจท่องเที่ยว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>191</td>
 <td>경찰</td>
-<td><span class="th" lang="th">ตำรวจ⁠<button aria-label="발음 듣기: ตำรวจ" class="play" data-a="508f90bafce4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตำรวจ⁠<button aria-label="발음 듣기: ตำรวจ" class="play" data-a="508f90bafce4" data-t="ตํารวจ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>1669</td>
 <td>응급 의료</td>
-<td><span class="th" lang="th">การแพทย์ฉุกเฉิน⁠<button aria-label="발음 듣기: การแพทย์ฉุกเฉิน" class="play" data-a="9f6793329b71" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">การแพทย์ฉุกเฉิน⁠<button aria-label="발음 듣기: การแพทย์ฉุกเฉิน" class="play" data-a="9f6793329b71" data-t="การแพทย์ฉุกเฉิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 </tbody>
 </table></div>
-<p>여권을 잃어버렸다면 관광경찰이나 경찰서에서 분실 신고서(<span class="th" lang="th">ใบแจ้งความ⁠<button aria-label="발음 듣기: ใบแจ้งความ" class="play" data-a="f50f2ddec1cb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)를 받은 뒤 주태국 대한민국 대사관에 연락한다. 그랩·볼트로 탄 택시라면 앱의 이동 기록에서 기사에게 연락할 수 있다.</p>
+<p>여권을 잃어버렸다면 관광경찰이나 경찰서에서 분실 신고서(<span class="th" lang="th">ใบแจ้งความ⁠<button aria-label="발음 듣기: ใบแจ้งความ" class="play" data-a="f50f2ddec1cb" data-t="ใบแจ้งความ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)를 받은 뒤 주태국 대한민국 대사관에 연락한다. 그랩·볼트로 탄 택시라면 앱의 이동 기록에서 기사에게 연락할 수 있다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>바꿔 말하기: <span class="th" lang="th">กระเป๋าสตางค์⁠<button aria-label="발음 듣기: กระเป๋าสตางค์" class="play" data-a="763536b43ce0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">พาสปอร์ต⁠<button aria-label="발음 듣기: พาสปอร์ต" class="play" data-a="b245eae60638" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">โทรศัพท์⁠<button aria-label="발음 듣기: โทรศัพท์" class="play" data-a="35b4d30553e1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + <span class="th" lang="th">หาย⁠<button aria-label="발음 듣기: หาย" class="play" data-a="96f3cd272d6b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 세 문장을 만든다.</li>
+<li>바꿔 말하기: <span class="th" lang="th">กระเป๋าสตางค์⁠<button aria-label="발음 듣기: กระเป๋าสตางค์" class="play" data-a="763536b43ce0" data-t="กระเป๋าสตางค์" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">พาสปอร์ต⁠<button aria-label="발음 듣기: พาสปอร์ต" class="play" data-a="b245eae60638" data-t="พาสปอร์ต" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">โทรศัพท์⁠<button aria-label="발음 듣기: โทรศัพท์" class="play" data-a="35b4d30553e1" data-t="โทรศัพท์" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + <span class="th" lang="th">หาย⁠<button aria-label="발음 듣기: หาย" class="play" data-a="96f3cd272d6b" data-t="หาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 세 문장을 만든다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
 <li>역할극: 관광경찰에게 언제(시간), 어디서(장소), 무엇을 잃어버렸는지 세 문장으로 설명한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">ตำรวจท่องเที่ยว⁠<button aria-label="발음 듣기: ตำรวจท่องเที่ยว" class="play" data-a="ecd4458facc2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1155 · <span class="th" lang="th">ทางออกฉุกเฉิน⁠<button aria-label="발음 듣기: ทางออกฉุกเฉิน" class="play" data-a="42ba354dbff3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(비상구)</p>
+<p>읽기: <span class="th" lang="th">ตำรวจท่องเที่ยว⁠<button aria-label="발음 듣기: ตำรวจท่องเที่ยว" class="play" data-a="ecd4458facc2" data-t="ตํารวจท่องเที่ยว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1155 · <span class="th" lang="th">ทางออกฉุกเฉิน⁠<button aria-label="발음 듣기: ทางออกฉุกเฉิน" class="play" data-a="42ba354dbff3" data-t="ทางออกฉุกเฉิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(비상구)</p>
 <ol>
 <li>'지갑을 잃어버렸어요'를 태국어로?</li>
 <li>관광경찰 번호는?</li>
-<li><span class="th" lang="th">ช่วยด้วย⁠<button aria-label="발음 듣기: ช่วยด้วย" class="play" data-a="a1d4cce0fd3d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ลืม⁠<button aria-label="발음 듣기: ลืม" class="play" data-a="3f540ef93e78" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไว้⁠<button aria-label="발음 듣기: ไว้" class="play" data-a="59f2ed4182cf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ช่วยด้วย⁠<button aria-label="발음 듣기: ช่วยด้วย" class="play" data-a="a1d4cce0fd3d" data-t="ช่วยด้วย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ลืม⁠<button aria-label="발음 듣기: ลืม" class="play" data-a="3f540ef93e78" data-t="ลืม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไว้⁠<button aria-label="발음 듣기: ไว้" class="play" data-a="59f2ed4182cf" data-t="ไว้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>응급 의료 번호는?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">กระเป๋าสตางค์หาย⁠<button aria-label="발음 듣기: กระเป๋าสตางค์หาย" class="play" data-a="05ddd00a8413" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 1155 3. 도와주세요 4. ~을 두고 오다 5. 1669</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">กระเป๋าสตางค์หาย⁠<button aria-label="발음 듣기: กระเป๋าสตางค์หาย" class="play" data-a="05ddd00a8413" data-t="กระเป๋าสตางค์หาย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 1155 3. 도와주세요 4. ~을 두고 오다 5. 1669</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="59">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s58.html"><small>이전</small>제58회 · 날씨</a><a class="next" href="s60.html"><small>다음</small>제60회 · 몸 상태와 약국 + 20주차 통합</a></nav>
 </article>

@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ทั้งหมดเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ทั้งหมดเท่าไหร่ครับ/คะ" class="play" data-a="2bc348ae62b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ทั้งหมดเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ทั้งหมดเท่าไหร่ครับ/คะ" class="play" data-a="2bc348ae62b3" data-t="ทั้งหมดเท่าไหร่ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>탕못 타오라이(↑↓ ↘↓)</td>
 <td>전부 얼마예요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สามร้อยห้าสิบบาทค่ะ⁠<button aria-label="발음 듣기: สามร้อยห้าสิบบาทค่ะ" class="play" data-a="500acd2705f3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สามร้อยห้าสิบบาทค่ะ⁠<button aria-label="발음 듣기: สามร้อยห้าสิบบาทค่ะ" class="play" data-a="500acd2705f3" data-t="สามร้อยห้าสิบบาทค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쌈 러이 하 씹 밧(↗ ↑ ↘ ↓ ↓)</td>
 <td>350바트예요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เขียนให้หน่อยได้ไหม⁠<button aria-label="발음 듣기: เขียนให้หน่อยได้ไหม" class="play" data-a="65f3d226c19e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เขียนให้หน่อยได้ไหม⁠<button aria-label="발음 듣기: เขียนให้หน่อยได้ไหม" class="play" data-a="65f3d226c19e" data-t="เขียนให้หน่อยได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>키안 하이 너이 다이 마이(↗ ↘ ↓ ↘ ↗)</td>
 <td>좀 적어 주실래요?</td>
 </tr>
@@ -180,43 +177,43 @@
 <tbody>
 <tr>
 <td>11</td>
-<td><span class="th" lang="th">สิบเอ็ด⁠<button aria-label="발음 듣기: สิบเอ็ด" class="play" data-a="73ad399d4f64" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สิบเอ็ด⁠<button aria-label="발음 듣기: สิบเอ็ด" class="play" data-a="73ad399d4f64" data-t="สิบเอ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>씹엣(↓↓)</td>
-<td>끝자리 1은 <span class="th" lang="th">เอ็ด⁠<button aria-label="발음 듣기: เอ็ด" class="play" data-a="763e566cf75f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>끝자리 1은 <span class="th" lang="th">เอ็ด⁠<button aria-label="발음 듣기: เอ็ด" class="play" data-a="763e566cf75f" data-t="เอ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>20</td>
-<td><span class="th" lang="th">ยี่สิบ⁠<button aria-label="발음 듣기: ยี่สิบ" class="play" data-a="62beb0e4ae38" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ยี่สิบ⁠<button aria-label="발음 듣기: ยี่สิบ" class="play" data-a="62beb0e4ae38" data-t="ยี่สิบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>이씹(↘↓)</td>
-<td>20만 <span class="th" lang="th">ยี่⁠<button aria-label="발음 듣기: ยี่" class="play" data-a="b4528a145f9b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>20만 <span class="th" lang="th">ยี่⁠<button aria-label="발음 듣기: ยี่" class="play" data-a="b4528a145f9b" data-t="ยี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>21</td>
-<td><span class="th" lang="th">ยี่สิบเอ็ด⁠<button aria-label="발음 듣기: ยี่สิบเอ็ด" class="play" data-a="0e39666c89cf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ยี่สิบเอ็ด⁠<button aria-label="발음 듣기: ยี่สิบเอ็ด" class="play" data-a="0e39666c89cf" data-t="ยี่สิบเอ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>이씹엣(↘↓↓)</td>
-<td>20 + <span class="th" lang="th">เอ็ด⁠<button aria-label="발음 듣기: เอ็ด" class="play" data-a="763e566cf75f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>20 + <span class="th" lang="th">เอ็ด⁠<button aria-label="발음 듣기: เอ็ด" class="play" data-a="763e566cf75f" data-t="เอ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>100</td>
-<td><span class="th" lang="th">ร้อย⁠<button aria-label="발음 듣기: ร้อย" class="play" data-a="f570d4ce2288" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ร้อย⁠<button aria-label="발음 듣기: ร้อย" class="play" data-a="f570d4ce2288" data-t="ร้อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>러이(↑)</td>
-<td><span class="th" lang="th">หนึ่งร้อย⁠<button aria-label="발음 듣기: หนึ่งร้อย" class="play" data-a="d6631f6ead97" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>라고도 함</td>
+<td><span class="th" lang="th">หนึ่งร้อย⁠<button aria-label="발음 듣기: หนึ่งร้อย" class="play" data-a="d6631f6ead97" data-t="หนึ่งร้อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>라고도 함</td>
 </tr>
 <tr>
 <td>1,000</td>
-<td><span class="th" lang="th">พัน⁠<button aria-label="발음 듣기: พัน" class="play" data-a="1cff8b0fe181" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">พัน⁠<button aria-label="발음 듣기: พัน" class="play" data-a="1cff8b0fe181" data-t="พัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>판(→)</td>
 <td></td>
 </tr>
 <tr>
 <td>10,000</td>
-<td><span class="th" lang="th">หมื่น⁠<button aria-label="발음 듣기: หมื่น" class="play" data-a="7a8ad9549f98" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หมื่น⁠<button aria-label="발음 듣기: หมื่น" class="play" data-a="7a8ad9549f98" data-t="หมื่น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>믄(↓)</td>
 <td>만 단위가 따로 있음</td>
 </tr>
 </tbody>
 </table></div>
-<p>한국어처럼 큰 단위부터 차례로 말한다. 350 = <span class="th" lang="th">สาม⁠<button aria-label="발음 듣기: สาม" class="play" data-a="4a988146cba0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(3) <span class="th" lang="th">ร้อย⁠<button aria-label="발음 듣기: ร้อย" class="play" data-a="f570d4ce2288" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(100) <span class="th" lang="th">ห้า⁠<button aria-label="발음 듣기: ห้า" class="play" data-a="8af79cb3e9c1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(5) <span class="th" lang="th">สิบ⁠<button aria-label="발음 듣기: สิบ" class="play" data-a="e58a65066c5d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(10). 가격을 놓치면 <span class="th" lang="th">เขียนให้หน่อยได้ไหม⁠<button aria-label="발음 듣기: เขียนให้หน่อยได้ไหม" class="play" data-a="65f3d226c19e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 적어 달라고 하거나 계산기 화면을 보여 달라고 한다.</p>
+<p>한국어처럼 큰 단위부터 차례로 말한다. 350 = <span class="th" lang="th">สาม⁠<button aria-label="발음 듣기: สาม" class="play" data-a="4a988146cba0" data-t="สาม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(3) <span class="th" lang="th">ร้อย⁠<button aria-label="발음 듣기: ร้อย" class="play" data-a="f570d4ce2288" data-t="ร้อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(100) <span class="th" lang="th">ห้า⁠<button aria-label="발음 듣기: ห้า" class="play" data-a="8af79cb3e9c1" data-t="ห้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(5) <span class="th" lang="th">สิบ⁠<button aria-label="발음 듣기: สิบ" class="play" data-a="e58a65066c5d" data-t="สิบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(10). 가격을 놓치면 <span class="th" lang="th">เขียนให้หน่อยได้ไหม⁠<button aria-label="발음 듣기: เขียนให้หน่อยได้ไหม" class="play" data-a="65f3d226c19e" data-t="เขียนให้หน่อยได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 적어 달라고 하거나 계산기 화면을 보여 달라고 한다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
 <li>듣고 적기: 20–999 사이 가격 10개를 듣고 적는다.</li>
@@ -224,15 +221,15 @@
 <li>역할극: 계산대에서 전부 얼마인지 묻고, 대답을 받아 적어 확인한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 가격표 <span class="th" lang="th">ราคา ๑๒๐ บาท⁠<button aria-label="발음 듣기: ราคา ๑๒๐ บาท" class="play" data-a="afccbf0efe0d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">๔๙๙ บาท⁠<button aria-label="발음 듣기: ๔๙๙ บาท" class="play" data-a="1e57560e4227" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 읽는다. <span class="th" lang="th">ราคา⁠<button aria-label="발음 듣기: ราคา" class="play" data-a="90f8318d4f9e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(라카 →→)는 '가격'이다.</p>
+<p>읽기: 가격표 <span class="th" lang="th">ราคา ๑๒๐ บาท⁠<button aria-label="발음 듣기: ราคา ๑๒๐ บาท" class="play" data-a="afccbf0efe0d" data-t="ราคา หนึ่งร้อยยี่สิบ บาท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">๔๙๙ บาท⁠<button aria-label="발음 듣기: ๔๙๙ บาท" class="play" data-a="1e57560e4227" data-t="สี่ร้อยเก้าสิบเก้า บาท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 읽는다. <span class="th" lang="th">ราคา⁠<button aria-label="발음 듣기: ราคา" class="play" data-a="90f8318d4f9e" data-t="ราคา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(라카 →→)는 '가격'이다.</p>
 <ol>
 <li>21을 태국어로?</li>
 <li>20만 특별하게 부르는 말은?</li>
-<li><span class="th" lang="th">หมื่น⁠<button aria-label="발음 듣기: หมื่น" class="play" data-a="7a8ad9549f98" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 얼마인가?</li>
+<li><span class="th" lang="th">หมื่น⁠<button aria-label="발음 듣기: หมื่น" class="play" data-a="7a8ad9549f98" data-t="หมื่น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 얼마인가?</li>
 <li>'전부 얼마예요?'를 태국어로?</li>
-<li><span class="th" lang="th">ราคา⁠<button aria-label="발음 듣기: ราคา" class="play" data-a="90f8318d4f9e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ราคา⁠<button aria-label="발음 듣기: ราคา" class="play" data-a="90f8318d4f9e" data-t="ราคา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ยี่สิบเอ็ด⁠<button aria-label="발음 듣기: ยี่สิบเอ็ด" class="play" data-a="0e39666c89cf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">ยี่⁠<button aria-label="발음 듣기: ยี่" class="play" data-a="b4528a145f9b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 10,000 4. <span class="th" lang="th">ทั้งหมดเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ทั้งหมดเท่าไหร่ครับ/คะ" class="play" data-a="2bc348ae62b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 가격</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ยี่สิบเอ็ด⁠<button aria-label="발음 듣기: ยี่สิบเอ็ด" class="play" data-a="0e39666c89cf" data-t="ยี่สิบเอ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">ยี่⁠<button aria-label="발음 듣기: ยี่" class="play" data-a="b4528a145f9b" data-t="ยี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 10,000 4. <span class="th" lang="th">ทั้งหมดเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ทั้งหมดเท่าไหร่ครับ/คะ" class="play" data-a="2bc348ae62b3" data-t="ทั้งหมดเท่าไหร่ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 가격</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="14">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s13.html"><small>이전</small>제13회 · 숫자 0–10, 태국 숫자</a><a class="next" href="s15.html"><small>다음</small>제15회 · 이것·그것·저것 + 5주차 통합</a></nav>
 </article>

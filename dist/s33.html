@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">กินข้าวหรือยัง⁠<button aria-label="발음 듣기: กินข้าวหรือยัง" class="play" data-a="057458988ab8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">กินข้าวหรือยัง⁠<button aria-label="발음 듣기: กินข้าวหรือยัง" class="play" data-a="057458988ab8" data-t="กินข้าวหรือยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>낀카오 르양(→↘ ↗→)</td>
 <td>밥 먹었어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">กินแล้วครับ/ค่ะ⁠<button aria-label="발음 듣기: กินแล้วครับ/ค่ะ" class="play" data-a="aafda3e8ef52" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">กินแล้วครับ/ค่ะ⁠<button aria-label="발음 듣기: กินแล้วครับ/ค่ะ" class="play" data-a="aafda3e8ef52" data-t="กินแล้วครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>낀 래우(→ ↑)</td>
 <td>먹었어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ยังไม่ได้กิน⁠<button aria-label="발음 듣기: ยังไม่ได้กิน" class="play" data-a="e090f195f75a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ยังไม่ได้กิน⁠<button aria-label="발음 듣기: ยังไม่ได้กิน" class="play" data-a="e090f195f75a" data-t="ยังไม่ได้กิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>양 마이 다이 낀(→ ↘ ↘ →)</td>
 <td>아직 안 먹었어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">อิ่มแล้ว⁠<button aria-label="발음 듣기: อิ่มแล้ว" class="play" data-a="ccda7c2c6d0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อิ่มแล้ว⁠<button aria-label="발음 듣기: อิ่มแล้ว" class="play" data-a="ccda7c2c6d0e" data-t="อิ่มแล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>임 래우(↓ ↑)</td>
 <td>배불러요</td>
 </tr>
@@ -185,48 +182,48 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 래우(↑)</td>
+<td><span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" data-t="แล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 래우(↑)</td>
 <td>동사 뒤</td>
 <td>이미 ~했다</td>
-<td><span class="th" lang="th">เสร็จแล้ว⁠<button aria-label="발음 듣기: เสร็จแล้ว" class="play" data-a="415badc878bc" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 다 됐어요</td>
+<td><span class="th" lang="th">เสร็จแล้ว⁠<button aria-label="발음 듣기: เสร็จแล้ว" class="play" data-a="415badc878bc" data-t="เสร็จแล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 다 됐어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ยังไม่ได้⁠<button aria-label="발음 듣기: ยังไม่ได้" class="play" data-a="f76934c454c7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ยังไม่ได้⁠<button aria-label="발음 듣기: ยังไม่ได้" class="play" data-a="f76934c454c7" data-t="ยังไม่ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>동사 앞</td>
 <td>아직 안 ~했다</td>
-<td><span class="th" lang="th">ยังไม่ได้จ่าย⁠<button aria-label="발음 듣기: ยังไม่ได้จ่าย" class="play" data-a="a3e9e2fbaed2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 아직 안 냈어요</td>
+<td><span class="th" lang="th">ยังไม่ได้จ่าย⁠<button aria-label="발음 듣기: ยังไม่ได้จ่าย" class="play" data-a="a3e9e2fbaed2" data-t="ยังไม่ได้จ่าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 아직 안 냈어요</td>
 </tr>
 <tr>
-<td>...<span class="th" lang="th">หรือยัง⁠<button aria-label="발음 듣기: หรือยัง" class="play" data-a="7138a5767e27" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>...<span class="th" lang="th">หรือยัง⁠<button aria-label="발음 듣기: หรือยัง" class="play" data-a="7138a5767e27" data-t="หรือยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>문장 끝</td>
 <td>~했어요, 아직이에요?</td>
-<td><span class="th" lang="th">จ่ายหรือยัง⁠<button aria-label="발음 듣기: จ่ายหรือยัง" class="play" data-a="96134d0a7dbe" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 냈어요?</td>
+<td><span class="th" lang="th">จ่ายหรือยัง⁠<button aria-label="발음 듣기: จ่ายหรือยัง" class="play" data-a="96134d0a7dbe" data-t="จ่ายหรือยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 냈어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">จะ⁠<button aria-label="발음 듣기: จะ" class="play" data-a="cc634c1a7cea" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 짜(↓)</td>
+<td><span class="th" lang="th">จะ⁠<button aria-label="발음 듣기: จะ" class="play" data-a="cc634c1a7cea" data-t="จะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 짜(↓)</td>
 <td>동사 앞</td>
 <td>~할 것이다</td>
-<td><span class="th" lang="th">จะไป⁠<button aria-label="발음 듣기: จะไป" class="play" data-a="d43a8ffba45b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 갈 거예요</td>
+<td><span class="th" lang="th">จะไป⁠<button aria-label="발음 듣기: จะไป" class="play" data-a="d43a8ffba45b" data-t="จะไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 갈 거예요</td>
 </tr>
 </tbody>
 </table></div>
-<p><span class="th" lang="th">กินข้าวหรือยัง⁠<button aria-label="발음 듣기: กินข้าวหรือยัง" class="play" data-a="057458988ab8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 한국어 '식사하셨어요?'처럼 안부 인사로도 쓴다.</p>
+<p><span class="th" lang="th">กินข้าวหรือยัง⁠<button aria-label="발음 듣기: กินข้าวหรือยัง" class="play" data-a="057458988ab8" data-t="กินข้าวหรือยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 한국어 '식사하셨어요?'처럼 안부 인사로도 쓴다.</p>
 <p><strong>④ 출력 – 11주차 통합</strong></p>
 <ol>
-<li>바꿔 말하기: <span class="th" lang="th">กิน⁠<button aria-label="발음 듣기: กิน" class="play" data-a="f75afbf51fc1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">จ่าย⁠<button aria-label="발음 듣기: จ่าย" class="play" data-a="88a767d659e0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(내다)·<span class="th" lang="th">สั่ง⁠<button aria-label="발음 듣기: สั่ง" class="play" data-a="651afe4a446d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(주문하다)으로 <span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ยังไม่ได้⁠<button aria-label="발음 듣기: ยังไม่ได้" class="play" data-a="f76934c454c7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">หรือยัง⁠<button aria-label="발음 듣기: หรือยัง" class="play" data-a="7138a5767e27" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 문장을 만든다.</li>
+<li>바꿔 말하기: <span class="th" lang="th">กิน⁠<button aria-label="발음 듣기: กิน" class="play" data-a="f75afbf51fc1" data-t="กิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">จ่าย⁠<button aria-label="발음 듣기: จ่าย" class="play" data-a="88a767d659e0" data-t="จ่าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(내다)·<span class="th" lang="th">สั่ง⁠<button aria-label="발음 듣기: สั่ง" class="play" data-a="651afe4a446d" data-t="สั่ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(주문하다)으로 <span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" data-t="แล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ยังไม่ได้⁠<button aria-label="발음 듣기: ยังไม่ได้" class="play" data-a="f76934c454c7" data-t="ยังไม่ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">หรือยัง⁠<button aria-label="발음 듣기: หรือยัง" class="play" data-a="7138a5767e27" data-t="หรือยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 문장을 만든다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>역할극(통합): 점원이 <span class="th" lang="th">สั่งหรือยัง⁠<button aria-label="발음 듣기: สั่งหรือยัง" class="play" data-a="2f74c9f5d887" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(주문하셨어요?)이라고 물으면 <span class="th" lang="th">ยังครับ⁠<button aria-label="발음 듣기: ยังครับ" class="play" data-a="50d030078318" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> → 주문(26–31회) → 식사 후 <span class="th" lang="th">อิ่มแล้ว⁠<button aria-label="발음 듣기: อิ่มแล้ว" class="play" data-a="ccda7c2c6d0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.</li>
+<li>역할극(통합): 점원이 <span class="th" lang="th">สั่งหรือยัง⁠<button aria-label="발음 듣기: สั่งหรือยัง" class="play" data-a="2f74c9f5d887" data-t="สั่งหรือยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(주문하셨어요?)이라고 물으면 <span class="th" lang="th">ยังครับ⁠<button aria-label="발음 듣기: ยังครับ" class="play" data-a="50d030078318" data-t="ยังครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> → 주문(26–31회) → 식사 후 <span class="th" lang="th">อิ่มแล้ว⁠<button aria-label="발음 듣기: อิ่มแล้ว" class="play" data-a="ccda7c2c6d0e" data-t="อิ่มแล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">บุฟเฟ่ต์⁠<button aria-label="발음 듣기: บุฟเฟ่ต์" class="play" data-a="bf716788b5c2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(붑페, 뷔페) · <span class="th" lang="th">จำกัดเวลา⁠<button aria-label="발음 듣기: จำกัดเวลา" class="play" data-a="cc353507a8c3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 90 <span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(짐깟 웰라 … 나티, 90분 제한)</p>
+<p>읽기: <span class="th" lang="th">บุฟเฟ่ต์⁠<button aria-label="발음 듣기: บุฟเฟ่ต์" class="play" data-a="bf716788b5c2" data-t="บุฟเฟ่ต์" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(붑페, 뷔페) · <span class="th" lang="th">จำกัดเวลา⁠<button aria-label="발음 듣기: จำกัดเวลา" class="play" data-a="cc353507a8c3" data-t="จํากัดเวลา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 90 <span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" data-t="นาที" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(짐깟 웰라 … 나티, 90분 제한)</p>
 <ol>
-<li><span class="th" lang="th">กินข้าวหรือยัง⁠<button aria-label="발음 듣기: กินข้าวหรือยัง" class="play" data-a="057458988ab8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">กินข้าวหรือยัง⁠<button aria-label="발음 듣기: กินข้าวหรือยัง" class="play" data-a="057458988ab8" data-t="กินข้าวหรือยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>'아직 안 먹었어요'를 태국어로?</li>
-<li><span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 동사의 어디에 오는가?</li>
-<li><span class="th" lang="th">อิ่มแล้ว⁠<button aria-label="발음 듣기: อิ่มแล้ว" class="play" data-a="ccda7c2c6d0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" data-t="แล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 동사의 어디에 오는가?</li>
+<li><span class="th" lang="th">อิ่มแล้ว⁠<button aria-label="발음 듣기: อิ่มแล้ว" class="play" data-a="ccda7c2c6d0e" data-t="อิ่มแล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" data-t="นาที" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 밥 먹었어요? 2. <span class="th" lang="th">ยังไม่ได้กิน⁠<button aria-label="발음 듣기: ยังไม่ได้กิน" class="play" data-a="e090f195f75a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 뒤 4. 배불러요 5. 분(分)</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 밥 먹었어요? 2. <span class="th" lang="th">ยังไม่ได้กิน⁠<button aria-label="발음 듣기: ยังไม่ได้กิน" class="play" data-a="e090f195f75a" data-t="ยังไม่ได้กิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 뒤 4. 배불러요 5. 분(分)</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="33">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s32.html"><small>이전</small>제32회 · 제안하기 ...กันไหม</a><a class="next" href="s34.html"><small>다음</small>제34회 · 계산하기</a></nav>
 </article>

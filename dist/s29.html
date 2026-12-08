@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เผ็ดไหมคะ⁠<button aria-label="발음 듣기: เผ็ดไหมคะ" class="play" data-a="14b1832923e7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เผ็ดไหมคะ⁠<button aria-label="발음 듣기: เผ็ดไหมคะ" class="play" data-a="14b1832923e7" data-t="เผ็ดไหมคะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>펫 마이(↓ ↗)</td>
 <td>맵게 해 드릴까요? (점원)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่เผ็ดครับ/ค่ะ⁠<button aria-label="발음 듣기: ไม่เผ็ดครับ/ค่ะ" class="play" data-a="25077bf17253" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่เผ็ดครับ/ค่ะ⁠<button aria-label="발음 듣기: ไม่เผ็ดครับ/ค่ะ" class="play" data-a="25077bf17253" data-t="ไม่เผ็ดครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 펫(↘ ↓)</td>
 <td>안 맵게요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เผ็ดนิดหน่อย⁠<button aria-label="발음 듣기: เผ็ดนิดหน่อย" class="play" data-a="22338f4daa4b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เผ็ดนิดหน่อย⁠<button aria-label="발음 듣기: เผ็ดนิดหน่อย" class="play" data-a="22338f4daa4b" data-t="เผ็ดนิดหน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>펫 닛너이(↓ ↑↓)</td>
 <td>조금만 맵게요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">อร่อยมาก⁠<button aria-label="발음 듣기: อร่อยมาก" class="play" data-a="562146cbfc1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อร่อยมาก⁠<button aria-label="발음 듣기: อร่อยมาก" class="play" data-a="562146cbfc1b" data-t="อร่อยมาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>아러이 막(↓↓ ↘)</td>
 <td>아주 맛있어요</td>
 </tr>
@@ -184,48 +181,48 @@
 <tbody>
 <tr>
 <td>맵다</td>
-<td><span class="th" lang="th">เผ็ด⁠<button aria-label="발음 듣기: เผ็ด" class="play" data-a="f29312f51251" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เผ็ด⁠<button aria-label="발음 듣기: เผ็ด" class="play" data-a="f29312f51251" data-t="เผ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>펫(↓)</td>
 </tr>
 <tr>
 <td>달다</td>
-<td><span class="th" lang="th">หวาน⁠<button aria-label="발음 듣기: หวาน" class="play" data-a="96571c9aebb5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หวาน⁠<button aria-label="발음 듣기: หวาน" class="play" data-a="96571c9aebb5" data-t="หวาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>완(↗)</td>
 </tr>
 <tr>
 <td>짜다</td>
-<td><span class="th" lang="th">เค็ม⁠<button aria-label="발음 듣기: เค็ม" class="play" data-a="dd205dac226f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เค็ม⁠<button aria-label="발음 듣기: เค็ม" class="play" data-a="dd205dac226f" data-t="เค็ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>켐(→)</td>
 </tr>
 <tr>
 <td>시다</td>
-<td><span class="th" lang="th">เปรี้ยว⁠<button aria-label="발음 듣기: เปรี้ยว" class="play" data-a="7b2898e8c8b2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปรี้ยว⁠<button aria-label="발음 듣기: เปรี้ยว" class="play" data-a="7b2898e8c8b2" data-t="เปรี้ยว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쁘리아우(↘)</td>
 </tr>
 <tr>
 <td>맛있다</td>
-<td><span class="th" lang="th">อร่อย⁠<button aria-label="발음 듣기: อร่อย" class="play" data-a="b0aa12723eb1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อร่อย⁠<button aria-label="발음 듣기: อร่อย" class="play" data-a="b0aa12723eb1" data-t="อร่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>아러이(↓↓)</td>
 </tr>
 </tbody>
 </table></div>
-<p>'태국 사람의 조금'은 우리에게 매울 수 있다. 매운 것을 잘 못 먹는다면 처음에는 <span class="th" lang="th">ไม่เผ็ด⁠<button aria-label="발음 듣기: ไม่เผ็ด" class="play" data-a="16398bb5508e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 주문하고, 테이블의 고추 양념으로 맵기를 더한다.</p>
+<p>'태국 사람의 조금'은 우리에게 매울 수 있다. 매운 것을 잘 못 먹는다면 처음에는 <span class="th" lang="th">ไม่เผ็ด⁠<button aria-label="발음 듣기: ไม่เผ็ด" class="play" data-a="16398bb5508e" data-t="ไม่เผ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 주문하고, 테이블의 고추 양념으로 맵기를 더한다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>바꿔 말하기: 맛 5개에 <span class="th" lang="th">มาก⁠<button aria-label="발음 듣기: มาก" class="play" data-a="8d2b538d3c4a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">นิดหน่อย⁠<button aria-label="발음 듣기: นิดหน่อย" class="play" data-a="a7aef1949488" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 붙인다(23회).</li>
+<li>바꿔 말하기: 맛 5개에 <span class="th" lang="th">มาก⁠<button aria-label="발음 듣기: มาก" class="play" data-a="8d2b538d3c4a" data-t="มาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">นิดหน่อย⁠<button aria-label="발음 듣기: นิดหน่อย" class="play" data-a="a7aef1949488" data-t="นิดหน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" data-t="ไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 붙인다(23회).</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
 <li>역할극: 솜땀을 주문하며 맵기를 조절하고, 먹은 뒤 맛 느낌을 말한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 메뉴의 고추 표시와 <span class="th" lang="th">เผ็ดมาก⁠<button aria-label="발음 듣기: เผ็ดมาก" class="play" data-a="326b00f5710c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(매우 맵게) · <span class="th" lang="th">เผ็ดกลาง⁠<button aria-label="발음 듣기: เผ็ดกลาง" class="play" data-a="f636430e71df" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(펫 끌랑, 보통 맵게)</p>
+<p>읽기: 메뉴의 고추 표시와 <span class="th" lang="th">เผ็ดมาก⁠<button aria-label="발음 듣기: เผ็ดมาก" class="play" data-a="326b00f5710c" data-t="เผ็ดมาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(매우 맵게) · <span class="th" lang="th">เผ็ดกลาง⁠<button aria-label="발음 듣기: เผ็ดกลาง" class="play" data-a="f636430e71df" data-t="เผ็ดกลาง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(펫 끌랑, 보통 맵게)</p>
 <ol>
 <li>'안 맵게요'를 태국어로?</li>
-<li><span class="th" lang="th">หวาน⁠<button aria-label="발음 듣기: หวาน" class="play" data-a="96571c9aebb5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">หวาน⁠<button aria-label="발음 듣기: หวาน" class="play" data-a="96571c9aebb5" data-t="หวาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>'아주 맛있어요'를 태국어로?</li>
-<li><span class="th" lang="th">เปรี้ยว⁠<button aria-label="발음 듣기: เปรี้ยว" class="play" data-a="7b2898e8c8b2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เปรี้ยว⁠<button aria-label="발음 듣기: เปรี้ยว" class="play" data-a="7b2898e8c8b2" data-t="เปรี้ยว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>매운 것을 못 먹을 때 처음 주문법은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ไม่เผ็ดครับ/ค่ะ⁠<button aria-label="발음 듣기: ไม่เผ็ดครับ/ค่ะ" class="play" data-a="25077bf17253" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 달다 3. <span class="th" lang="th">อร่อยมาก⁠<button aria-label="발음 듣기: อร่อยมาก" class="play" data-a="562146cbfc1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 시다 5. <span class="th" lang="th">ไม่เผ็ด⁠<button aria-label="발음 듣기: ไม่เผ็ด" class="play" data-a="16398bb5508e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 주문하고 양념으로 더한다</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ไม่เผ็ดครับ/ค่ะ⁠<button aria-label="발음 듣기: ไม่เผ็ดครับ/ค่ะ" class="play" data-a="25077bf17253" data-t="ไม่เผ็ดครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 달다 3. <span class="th" lang="th">อร่อยมาก⁠<button aria-label="발음 듣기: อร่อยมาก" class="play" data-a="562146cbfc1b" data-t="อร่อยมาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 시다 5. <span class="th" lang="th">ไม่เผ็ด⁠<button aria-label="발음 듣기: ไม่เผ็ด" class="play" data-a="16398bb5508e" data-t="ไม่เผ็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 주문하고 양념으로 더한다</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="29">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s28.html"><small>이전</small>제28회 · 못 먹는 것·알레르기</a><a class="next" href="s30.html"><small>다음</small>제30회 · 노점·푸드코트 + 10주차 통합</a></nav>
 </article>

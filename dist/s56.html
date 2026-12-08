@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">นวดไทยหนึ่งชั่วโมงเท่าไหร่⁠<button aria-label="발음 듣기: นวดไทยหนึ่งชั่วโมงเท่าไหร่" class="play" data-a="67eb7880553c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">นวดไทยหนึ่งชั่วโมงเท่าไหร่⁠<button aria-label="발음 듣기: นวดไทยหนึ่งชั่วโมงเท่าไหร่" class="play" data-a="67eb7880553c" data-t="นวดไทยหนึ่งชั่วโมงเท่าไหร่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>누앗 타이 능 추아몽 타오라이(↘ → ↓ ↘→ ↘↓)</td>
 <td>타이 마사지 1시간에 얼마예요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เบาๆ หน่อย⁠<button aria-label="발음 듣기: เบาๆ หน่อย" class="play" data-a="b41783557495" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เบาๆ หน่อย⁠<button aria-label="발음 듣기: เบาๆ หน่อย" class="play" data-a="b41783557495" data-t="เบาเบา หน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>바오바오 너이(→→ ↓)</td>
 <td>좀 약하게요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">แรงๆ หน่อย⁠<button aria-label="발음 듣기: แรงๆ หน่อย" class="play" data-a="2d71da7b1f4c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แรงๆ หน่อย⁠<button aria-label="발음 듣기: แรงๆ หน่อย" class="play" data-a="2d71da7b1f4c" data-t="แรงแรง หน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>랭랭 너이(→→ ↓)</td>
 <td>좀 세게요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เจ็บตรงนี้⁠<button aria-label="발음 듣기: เจ็บตรงนี้" class="play" data-a="81a59f84ce6d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เจ็บตรงนี้⁠<button aria-label="발음 듣기: เจ็บตรงนี้" class="play" data-a="81a59f84ce6d" data-t="เจ็บตรงนี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쩹 뜨롱니(↓ →↑)</td>
 <td>여기가 아파요</td>
 </tr>
@@ -183,28 +180,28 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">นวดไทย⁠<button aria-label="발음 듣기: นวดไทย" class="play" data-a="b5897143b226" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">นวดไทย⁠<button aria-label="발음 듣기: นวดไทย" class="play" data-a="b5897143b226" data-t="นวดไทย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>누앗 타이(↘ →)</td>
 <td>타이 마사지</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">นวดเท้า⁠<button aria-label="발음 듣기: นวดเท้า" class="play" data-a="ec68a265f48e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">นวดเท้า⁠<button aria-label="발음 듣기: นวดเท้า" class="play" data-a="ec68a265f48e" data-t="นวดเท้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>누앗 타오(↘ ↑)</td>
 <td>발 마사지</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">นวดน้ำมัน⁠<button aria-label="발음 듣기: นวดน้ำมัน" class="play" data-a="83a8868471ef" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">นวดน้ำมัน⁠<button aria-label="발음 듣기: นวดน้ำมัน" class="play" data-a="83a8868471ef" data-t="นวดน้ํามัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>누앗 남만(↘ ↑→)</td>
 <td>오일 마사지</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">คอ บ่า หลัง⁠<button aria-label="발음 듣기: คอ บ่า หลัง" class="play" data-a="b3c7e5252f4a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">คอ บ่า หลัง⁠<button aria-label="발음 듣기: คอ บ่า หลัง" class="play" data-a="b3c7e5252f4a" data-t="คอ บ่า หลัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>커 바 랑(→ ↓ ↗)</td>
 <td>목 / 어깨 / 등</td>
 </tr>
 </tbody>
 </table></div>
-<p>형용사를 ๆ로 두 번 반복하면 뜻이 부드러워지거나 강조된다. <span class="th" lang="th">เบาๆ⁠<button aria-label="발음 듣기: เบาๆ" class="play" data-a="c31585688ce0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(살살), <span class="th" lang="th">แรงๆ⁠<button aria-label="발음 듣기: แรงๆ" class="play" data-a="7cf125c95f48" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(세게세게), <span class="th" lang="th">ช้าๆ⁠<button aria-label="발음 듣기: ช้าๆ" class="play" data-a="ca18eae3a2c5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(천천히). 마사지 중간에 <span class="th" lang="th">เจ็บ⁠<button aria-label="발음 듣기: เจ็บ" class="play" data-a="0d7ff26fb3df" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(아프다)을 말하면 바로 조절해 준다.</p>
+<p>형용사를 ๆ로 두 번 반복하면 뜻이 부드러워지거나 강조된다. <span class="th" lang="th">เบาๆ⁠<button aria-label="발음 듣기: เบาๆ" class="play" data-a="c31585688ce0" data-t="เบาเบา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(살살), <span class="th" lang="th">แรงๆ⁠<button aria-label="발음 듣기: แรงๆ" class="play" data-a="7cf125c95f48" data-t="แรงแรง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(세게세게), <span class="th" lang="th">ช้าๆ⁠<button aria-label="발음 듣기: ช้าๆ" class="play" data-a="ca18eae3a2c5" data-t="ช้าช้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(천천히). 마사지 중간에 <span class="th" lang="th">เจ็บ⁠<button aria-label="발음 듣기: เจ็บ" class="play" data-a="0d7ff26fb3df" data-t="เจ็บ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(아프다)을 말하면 바로 조절해 준다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
 <li>바꿔 말하기: 마사지 종류 3개 × 시간(1시간, 2시간)으로 가격을 묻는다.</li>
@@ -212,15 +209,15 @@
 <li>역할극: 예약 → 종류와 시간 고르기 → 강도 조절 → 계산(34회)까지 연기한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 가격표 <span class="th" lang="th">นวดไทย⁠<button aria-label="발음 듣기: นวดไทย" class="play" data-a="b5897143b226" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 <span class="th" lang="th">ชม⁠<button aria-label="발음 듣기: ชม" class="play" data-a="a426feb556bf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. 300.- (<span class="th" lang="th">ชม⁠<button aria-label="발음 듣기: ชม" class="play" data-a="a426feb556bf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은 <span class="th" lang="th">ชั่วโมง⁠<button aria-label="발음 듣기: ชั่วโมง" class="play" data-a="0e2837636301" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 줄임, .-는 바트 표시)</p>
+<p>읽기: 가격표 <span class="th" lang="th">นวดไทย⁠<button aria-label="발음 듣기: นวดไทย" class="play" data-a="b5897143b226" data-t="นวดไทย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 <span class="th" lang="th">ชม⁠<button aria-label="발음 듣기: ชม" class="play" data-a="a426feb556bf" data-t="ชม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. 300.- (<span class="th" lang="th">ชม⁠<button aria-label="발음 듣기: ชม" class="play" data-a="a426feb556bf" data-t="ชม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은 <span class="th" lang="th">ชั่วโมง⁠<button aria-label="발음 듣기: ชั่วโมง" class="play" data-a="0e2837636301" data-t="ชั่วโมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 줄임, .-는 바트 표시)</p>
 <ol>
 <li>'좀 약하게요'를 태국어로?</li>
-<li><span class="th" lang="th">นวดเท้า⁠<button aria-label="발음 듣기: นวดเท้า" class="play" data-a="ec68a265f48e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">เจ็บ⁠<button aria-label="발음 듣기: เจ็บ" class="play" data-a="0d7ff26fb3df" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li>가격표의 <span class="th" lang="th">ชม⁠<button aria-label="발음 듣기: ชม" class="play" data-a="a426feb556bf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은?</li>
-<li><span class="th" lang="th">หลัง⁠<button aria-label="발음 듣기: หลัง" class="play" data-a="bc74b11a5ca9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 몸의 어디인가?</li>
+<li><span class="th" lang="th">นวดเท้า⁠<button aria-label="발음 듣기: นวดเท้า" class="play" data-a="ec68a265f48e" data-t="นวดเท้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">เจ็บ⁠<button aria-label="발음 듣기: เจ็บ" class="play" data-a="0d7ff26fb3df" data-t="เจ็บ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li>가격표의 <span class="th" lang="th">ชม⁠<button aria-label="발음 듣기: ชม" class="play" data-a="a426feb556bf" data-t="ชม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.은?</li>
+<li><span class="th" lang="th">หลัง⁠<button aria-label="발음 듣기: หลัง" class="play" data-a="bc74b11a5ca9" data-t="หลัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 몸의 어디인가?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เบาๆ หน่อย⁠<button aria-label="발음 듣기: เบาๆ หน่อย" class="play" data-a="b41783557495" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 발 마사지 3. 아프다 4. <span class="th" lang="th">ชั่วโมง⁠<button aria-label="발음 듣기: ชั่วโมง" class="play" data-a="0e2837636301" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(시간) 5. 등</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เบาๆ หน่อย⁠<button aria-label="발음 듣기: เบาๆ หน่อย" class="play" data-a="b41783557495" data-t="เบาเบา หน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 발 마사지 3. 아프다 4. <span class="th" lang="th">ชั่วโมง⁠<button aria-label="발음 듣기: ชั่วโมง" class="play" data-a="0e2837636301" data-t="ชั่วโมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(시간) 5. 등</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="56">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s55.html"><small>이전</small>제55회 · 사원·왕궁 예절</a><a class="next" href="s57.html"><small>다음</small>제57회 · 이유 말하기: เพราะ / ทำไม + 19주차 통합</a></nav>
 </article>

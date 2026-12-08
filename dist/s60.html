@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -139,7 +136,7 @@
 <p class="eyebrow"><a href="phase5.html">5단계 · 숙소·관광·문제 해결</a></p>
 <h1><span class="h-no">제60회</span>몸 상태와 약국 + 20주차 통합</h1>
 <p><strong>목표</strong>: 아픈 곳을 말하고 약국에서 약을 사며, 복용 라벨을 읽는다.</p>
-<p><strong>① 꺼내기(교차 복습)</strong>: 성조 귀 훈련 5분. 57–59회 카드를 섞는다. 56회 몸 낱말(<span class="th" lang="th">คอ⁠<button aria-label="발음 듣기: คอ" class="play" data-a="09c3284aac93" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">บ่า⁠<button aria-label="발음 듣기: บ่า" class="play" data-a="e0141a798166" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">หลัง⁠<button aria-label="발음 듣기: หลัง" class="play" data-a="bc74b11a5ca9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>).</p>
+<p><strong>① 꺼내기(교차 복습)</strong>: 성조 귀 훈련 5분. 57–59회 카드를 섞는다. 56회 몸 낱말(<span class="th" lang="th">คอ⁠<button aria-label="발음 듣기: คอ" class="play" data-a="09c3284aac93" data-t="คอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">บ่า⁠<button aria-label="발음 듣기: บ่า" class="play" data-a="e0141a798166" data-t="บ่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">หลัง⁠<button aria-label="발음 듣기: หลัง" class="play" data-a="bc74b11a5ca9" data-t="หลัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>).</p>
 <p><strong>② 입력 – 오늘의 장면: 약국</strong></p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
@@ -151,29 +148,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ปวดหัว⁠<button aria-label="발음 듣기: ปวดหัว" class="play" data-a="1f1a8bfb219a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ปวดหัว⁠<button aria-label="발음 듣기: ปวดหัว" class="play" data-a="1f1a8bfb219a" data-t="ปวดหัว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뿌앗후아(↓↗)</td>
 <td>머리가 아파요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ปวดท้อง⁠<button aria-label="발음 듣기: ปวดท้อง" class="play" data-a="a23225d3b731" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ท้องเสีย⁠<button aria-label="발음 듣기: ท้องเสีย" class="play" data-a="8b6e091c53bc" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ปวดท้อง⁠<button aria-label="발음 듣기: ปวดท้อง" class="play" data-a="a23225d3b731" data-t="ปวดท้อง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ท้องเสีย⁠<button aria-label="발음 듣기: ท้องเสีย" class="play" data-a="8b6e091c53bc" data-t="ท้องเสีย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뿌앗텅 / 텅씨아(↓↑ / ↑↗)</td>
 <td>배가 아파요 / 설사해요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เป็นไข้⁠<button aria-label="발음 듣기: เป็นไข้" class="play" data-a="8032b315a241" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เป็นไข้⁠<button aria-label="발음 듣기: เป็นไข้" class="play" data-a="8032b315a241" data-t="เป็นไข้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뻰 카이(→ ↘)</td>
 <td>열이 나요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">มียาแก้⁠<button aria-label="발음 듣기: มียาแก้" class="play" data-a="1e2732c97c6a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มียาแก้⁠<button aria-label="발음 듣기: มียาแก้" class="play" data-a="1e2732c97c6a" data-t="มียาแก้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>미 야 깨 ... 마이</td>
 <td>~약 있어요?</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – <span class="th" lang="th">ปวด⁠<button aria-label="발음 듣기: ปวด" class="play" data-a="70d1de1b2ee6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">เป็น⁠<button aria-label="발음 듣기: เป็น" class="play" data-a="f15d6f0da2ab" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>과 복용 라벨</strong></p>
-<p><span class="th" lang="th">ปวด⁠<button aria-label="발음 듣기: ปวด" class="play" data-a="70d1de1b2ee6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 부위는 '~가 아프다(통증)'다. <span class="th" lang="th">เป็น⁠<button aria-label="발음 듣기: เป็น" class="play" data-a="f15d6f0da2ab" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 증상은 '~에 걸리다'다(<span class="th" lang="th">เป็นหวัด⁠<button aria-label="발음 듣기: เป็นหวัด" class="play" data-a="527e4e57b651" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, 감기에 걸렸다). <span class="th" lang="th">ยาแก้⁠<button aria-label="발음 듣기: ยาแก้" class="play" data-a="7e2e5ac3c6d5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 증상은 '~약'이다(<span class="th" lang="th">ยาแก้ปวด⁠<button aria-label="발음 듣기: ยาแก้ปวด" class="play" data-a="cfc73ff04582" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 진통제, <span class="th" lang="th">ยาแก้ท้องเสีย⁠<button aria-label="발음 듣기: ยาแก้ท้องเสีย" class="play" data-a="a524232cc27a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 지사제).</p>
+<p><strong>③ 형태 – <span class="th" lang="th">ปวด⁠<button aria-label="발음 듣기: ปวด" class="play" data-a="70d1de1b2ee6" data-t="ปวด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>·<span class="th" lang="th">เป็น⁠<button aria-label="발음 듣기: เป็น" class="play" data-a="f15d6f0da2ab" data-t="เป็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>과 복용 라벨</strong></p>
+<p><span class="th" lang="th">ปวด⁠<button aria-label="발음 듣기: ปวด" class="play" data-a="70d1de1b2ee6" data-t="ปวด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 부위는 '~가 아프다(통증)'다. <span class="th" lang="th">เป็น⁠<button aria-label="발음 듣기: เป็น" class="play" data-a="f15d6f0da2ab" data-t="เป็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 증상은 '~에 걸리다'다(<span class="th" lang="th">เป็นหวัด⁠<button aria-label="발음 듣기: เป็นหวัด" class="play" data-a="527e4e57b651" data-t="เป็นหวัด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, 감기에 걸렸다). <span class="th" lang="th">ยาแก้⁠<button aria-label="발음 듣기: ยาแก้" class="play" data-a="7e2e5ac3c6d5" data-t="ยาแก้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 증상은 '~약'이다(<span class="th" lang="th">ยาแก้ปวด⁠<button aria-label="발음 듣기: ยาแก้ปวด" class="play" data-a="cfc73ff04582" data-t="ยาแก้ปวด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 진통제, <span class="th" lang="th">ยาแก้ท้องเสีย⁠<button aria-label="발음 듣기: ยาแก้ท้องเสีย" class="play" data-a="a524232cc27a" data-t="ยาแก้ท้องเสีย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 지사제).</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -184,49 +181,49 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ครั้งละ⁠<button aria-label="발음 듣기: ครั้งละ" class="play" data-a="43ffea0ade52" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 <span class="th" lang="th">เม็ด⁠<button aria-label="발음 듣기: เม็ด" class="play" data-a="1bcb703eb7cf" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ครั้งละ⁠<button aria-label="발음 듣기: ครั้งละ" class="play" data-a="43ffea0ade52" data-t="ครั้งละ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 <span class="th" lang="th">เม็ด⁠<button aria-label="발음 듣기: เม็ด" class="play" data-a="1bcb703eb7cf" data-t="เม็ด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>크랑 라 능 멧(↑ ↑ ↓ ↑)</td>
 <td>1회 1알</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">วันละ⁠<button aria-label="발음 듣기: วันละ" class="play" data-a="cc0bf13d2415" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3 <span class="th" lang="th">ครั้ง⁠<button aria-label="발음 듣기: ครั้ง" class="play" data-a="e39c722e7b06" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">วันละ⁠<button aria-label="발음 듣기: วันละ" class="play" data-a="cc0bf13d2415" data-t="วันละ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3 <span class="th" lang="th">ครั้ง⁠<button aria-label="발음 듣기: ครั้ง" class="play" data-a="e39c722e7b06" data-t="ครั้ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>완 라 쌈 크랑(→ ↑ ↗ ↑)</td>
 <td>하루 3번</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">หลังอาหาร⁠<button aria-label="발음 듣기: หลังอาหาร" class="play" data-a="ff5c9fc8a377" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หลังอาหาร⁠<button aria-label="발음 듣기: หลังอาหาร" class="play" data-a="ff5c9fc8a377" data-t="หลังอาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>랑아한(↗→↗)</td>
 <td>식후</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ก่อนอาหาร⁠<button aria-label="발음 듣기: ก่อนอาหาร" class="play" data-a="0342e9a735e9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ก่อนอาหาร⁠<button aria-label="발음 듣기: ก่อนอาหาร" class="play" data-a="0342e9a735e9" data-t="ก่อนอาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>껀아한(↓→↗)</td>
 <td>식전</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ก่อนนอน⁠<button aria-label="발음 듣기: ก่อนนอน" class="play" data-a="a86b1121b777" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ก่อนนอน⁠<button aria-label="발음 듣기: ก่อนนอน" class="play" data-a="a86b1121b777" data-t="ก่อนนอน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>껀 넌(↓ →)</td>
 <td>자기 전</td>
 </tr>
 </tbody>
 </table></div>
-<p>복용량은 약사의 설명과 라벨을 따른다. 고열이 계속되거나 증상이 심하면 약국보다 병원(<span class="th" lang="th">โรงพยาบาล⁠<button aria-label="발음 듣기: โรงพยาบาล" class="play" data-a="0635f16b796a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)에 가고, 응급이면 1669에 전화한다.</p>
+<p>복용량은 약사의 설명과 라벨을 따른다. 고열이 계속되거나 증상이 심하면 약국보다 병원(<span class="th" lang="th">โรงพยาบาล⁠<button aria-label="발음 듣기: โรงพยาบาล" class="play" data-a="0635f16b796a" data-t="โรงพยาบาล" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)에 가고, 응급이면 1669에 전화한다.</p>
 <p><strong>④ 출력 – 20주차 통합</strong></p>
 <ol>
-<li>바꿔 말하기: <span class="th" lang="th">ปวด⁠<button aria-label="발음 듣기: ปวด" class="play" data-a="70d1de1b2ee6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 부위 5개(<span class="th" lang="th">หัว⁠<button aria-label="발음 듣기: หัว" class="play" data-a="4446b9625963" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">ท้อง⁠<button aria-label="발음 듣기: ท้อง" class="play" data-a="74ac079fdd54" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">ฟัน⁠<button aria-label="발음 듣기: ฟัน" class="play" data-a="1e3ad635239e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">คอ⁠<button aria-label="발음 듣기: คอ" class="play" data-a="09c3284aac93" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">หลัง⁠<button aria-label="발음 듣기: หลัง" class="play" data-a="bc74b11a5ca9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)로 문장을 만든다.</li>
+<li>바꿔 말하기: <span class="th" lang="th">ปวด⁠<button aria-label="발음 듣기: ปวด" class="play" data-a="70d1de1b2ee6" data-t="ปวด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 부위 5개(<span class="th" lang="th">หัว⁠<button aria-label="발음 듣기: หัว" class="play" data-a="4446b9625963" data-t="หัว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">ท้อง⁠<button aria-label="발음 듣기: ท้อง" class="play" data-a="74ac079fdd54" data-t="ท้อง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">ฟัน⁠<button aria-label="발음 듣기: ฟัน" class="play" data-a="1e3ad635239e" data-t="ฟัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">คอ⁠<button aria-label="발음 듣기: คอ" class="play" data-a="09c3284aac93" data-t="คอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, <span class="th" lang="th">หลัง⁠<button aria-label="발음 듣기: หลัง" class="play" data-a="bc74b11a5ca9" data-t="หลัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)로 문장을 만든다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
 <li>역할극: 비 오는 날(58회) 배가 아파 약국에 가서, 증상을 말하고 이유(57회)를 붙이고, 라벨을 소리 내어 읽고 복용법을 확인한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">รับประทานครั้งละ⁠<button aria-label="발음 듣기: รับประทานครั้งละ" class="play" data-a="dca74b655fe4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 <span class="th" lang="th">เม็ด วันละ⁠<button aria-label="발음 듣기: เม็ด วันละ" class="play" data-a="2662b0b00973" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3 <span class="th" lang="th">ครั้ง หลังอาหาร⁠<button aria-label="발음 듣기: ครั้ง หลังอาหาร" class="play" data-a="900b5b1daace" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p>읽기: <span class="th" lang="th">รับประทานครั้งละ⁠<button aria-label="발음 듣기: รับประทานครั้งละ" class="play" data-a="dca74b655fe4" data-t="รับประทานครั้งละ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 <span class="th" lang="th">เม็ด วันละ⁠<button aria-label="발음 듣기: เม็ด วันละ" class="play" data-a="2662b0b00973" data-t="เม็ด วันละ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3 <span class="th" lang="th">ครั้ง หลังอาหาร⁠<button aria-label="발음 듣기: ครั้ง หลังอาหาร" class="play" data-a="900b5b1daace" data-t="ครั้ง หลังอาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <ol>
 <li>'머리가 아파요'를 태국어로?</li>
-<li><span class="th" lang="th">ยาแก้ปวด⁠<button aria-label="발음 듣기: ยาแก้ปวด" class="play" data-a="cfc73ff04582" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">หลังอาหาร⁠<button aria-label="발음 듣기: หลังอาหาร" class="play" data-a="ff5c9fc8a377" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ยาแก้ปวด⁠<button aria-label="발음 듣기: ยาแก้ปวด" class="play" data-a="cfc73ff04582" data-t="ยาแก้ปวด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">หลังอาหาร⁠<button aria-label="발음 듣기: หลังอาหาร" class="play" data-a="ff5c9fc8a377" data-t="หลังอาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>읽기 라벨은 하루 몇 번 먹는가?</li>
-<li><span class="th" lang="th">เป็นไข้⁠<button aria-label="발음 듣기: เป็นไข้" class="play" data-a="8032b315a241" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เป็นไข้⁠<button aria-label="발음 듣기: เป็นไข้" class="play" data-a="8032b315a241" data-t="เป็นไข้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ปวดหัว⁠<button aria-label="발음 듣기: ปวดหัว" class="play" data-a="1f1a8bfb219a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 진통제 3. 식후 4. 3번 5. 열이 나다</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ปวดหัว⁠<button aria-label="발음 듣기: ปวดหัว" class="play" data-a="1f1a8bfb219a" data-t="ปวดหัว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 진통제 3. 식후 4. 3번 5. 열이 나다</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="60">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s59.html"><small>이전</small>제59회 · 분실과 도움 요청</a><a class="next" href="s61.html"><small>다음</small>제61회 · 사이즈·색·교환</a></nav>
 </article>

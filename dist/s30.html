@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,30 +148,30 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ทานที่นี่หรือกลับบ้านคะ⁠<button aria-label="발음 듣기: ทานที่นี่หรือกลับบ้านคะ" class="play" data-a="bbab2b4e3661" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ทานที่นี่หรือกลับบ้านคะ⁠<button aria-label="발음 듣기: ทานที่นี่หรือกลับบ้านคะ" class="play" data-a="bbab2b4e3661" data-t="ทานที่นี่หรือกลับบ้านคะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>탄 티니 르 끌랍반(→ ↘↘ ↗ ↓↘)</td>
 <td>드시고 가세요, 포장이세요? (점원)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">กินที่นี่ครับ/ค่ะ⁠<button aria-label="발음 듣기: กินที่นี่ครับ/ค่ะ" class="play" data-a="aa1dbba50f7c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">กินที่นี่ครับ/ค่ะ⁠<button aria-label="발음 듣기: กินที่นี่ครับ/ค่ะ" class="play" data-a="aa1dbba50f7c" data-t="กินที่นี่ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>낀 티니(→ ↘↘)</td>
 <td>여기서 먹을게요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">กลับบ้านครับ/ค่ะ⁠<button aria-label="발음 듣기: กลับบ้านครับ/ค่ะ" class="play" data-a="a28aa9b77f55" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">กลับบ้านครับ/ค่ะ⁠<button aria-label="발음 듣기: กลับบ้านครับ/ค่ะ" class="play" data-a="a28aa9b77f55" data-t="กลับบ้านครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>끌랍반(↓↘)</td>
 <td>포장이요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เติมเงินสองร้อยบาท⁠<button aria-label="발음 듣기: เติมเงินสองร้อยบาท" class="play" data-a="6f2691e82f04" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เติมเงินสองร้อยบาท⁠<button aria-label="발음 듣기: เติมเงินสองร้อยบาท" class="play" data-a="6f2691e82f04" data-t="เติมเงินสองร้อยบาท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>떰 응언 썽 러이 밧(→ → ↗ ↑ ↓)</td>
 <td>200바트 충전해 주세요</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – <span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 고르기, 푸드코트 카드</strong></p>
-<p>A <span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> B(르어 ↗)는 'A 아니면 B'다. 대답은 고른 쪽 말만 하면 된다. <span class="th" lang="th">กลับบ้าน⁠<button aria-label="발음 듣기: กลับบ้าน" class="play" data-a="fcb856c95e39" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 '집에 돌아가다'인데 식당에서는 '포장'이라는 뜻이 된다.</p>
-<p>푸드코트(<span class="th" lang="th">ศูนย์อาหาร⁠<button aria-label="발음 듣기: ศูนย์อาหาร" class="play" data-a="e0829b75e9f1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)는 보통 최근 카드를 충전해 쓰고, 남은 돈은 당일 창구에서 돌려받는다. 가게마다 방식이 다르므로 창구 위치를 먼저 확인한다.</p>
+<p><strong>③ 형태 – <span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" data-t="หรือ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>로 고르기, 푸드코트 카드</strong></p>
+<p>A <span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" data-t="หรือ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> B(르어 ↗)는 'A 아니면 B'다. 대답은 고른 쪽 말만 하면 된다. <span class="th" lang="th">กลับบ้าน⁠<button aria-label="발음 듣기: กลับบ้าน" class="play" data-a="fcb856c95e39" data-t="กลับบ้าน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 '집에 돌아가다'인데 식당에서는 '포장'이라는 뜻이 된다.</p>
+<p>푸드코트(<span class="th" lang="th">ศูนย์อาหาร⁠<button aria-label="발음 듣기: ศูนย์อาหาร" class="play" data-a="e0829b75e9f1" data-t="ศูนย์อาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)는 보통 최근 카드를 충전해 쓰고, 남은 돈은 당일 창구에서 돌려받는다. 가게마다 방식이 다르므로 창구 위치를 먼저 확인한다.</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -185,17 +182,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เติมเงิน⁠<button aria-label="발음 듣기: เติมเงิน" class="play" data-a="b2b957412504" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เติมเงิน⁠<button aria-label="발음 듣기: เติมเงิน" class="play" data-a="b2b957412504" data-t="เติมเงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>떰 응언(→ →)</td>
 <td>충전하다</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">คืนเงิน⁠<button aria-label="발음 듣기: คืนเงิน" class="play" data-a="e290a77ebfe2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">คืนเงิน⁠<button aria-label="발음 듣기: คืนเงิน" class="play" data-a="e290a77ebfe2" data-t="คืนเงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>큰응언(→→)</td>
 <td>환불하다</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">คืนเงินที่ไหน⁠<button aria-label="발음 듣기: คืนเงินที่ไหน" class="play" data-a="ad8f430abade" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">คืนเงินที่ไหน⁠<button aria-label="발음 듣기: คืนเงินที่ไหน" class="play" data-a="ad8f430abade" data-t="คืนเงินที่ไหน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>큰응언 티나이(→→ ↘↗)</td>
 <td>환불은 어디서 해요?</td>
 </tr>
@@ -203,20 +200,20 @@
 </table></div>
 <p><strong>④ 출력 – 10주차 통합</strong></p>
 <ol>
-<li>역할극(통합): 푸드코트 카드 충전 → 요리 주문과 맵기 조절(26·29회) → <span class="th" lang="th">ทานที่นี่หรือกลับบ้าน⁠<button aria-label="발음 듣기: ทานที่นี่หรือกลับบ้าน" class="play" data-a="e15a97ebfaa1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 답하기 → 남은 돈 환불까지.</li>
+<li>역할극(통합): 푸드코트 카드 충전 → 요리 주문과 맵기 조절(26·29회) → <span class="th" lang="th">ทานที่นี่หรือกลับบ้าน⁠<button aria-label="발음 듣기: ทานที่นี่หรือกลับบ้าน" class="play" data-a="e15a97ebfaa1" data-t="ทานที่นี่หรือกลับบ้าน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 답하기 → 남은 돈 환불까지.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>듣고 고르기: 'A <span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> B' 질문 5개를 듣고 하나를 골라 답한다.</li>
+<li>듣고 고르기: 'A <span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" data-t="หรือ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> B' 질문 5개를 듣고 하나를 골라 답한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">ศูนย์อาหาร⁠<button aria-label="발음 듣기: ศูนย์อาหาร" class="play" data-a="e0829b75e9f1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쑨아한, 푸드코트) · <span class="th" lang="th">จุดคืนเงิน⁠<button aria-label="발음 듣기: จุดคืนเงิน" class="play" data-a="e1a19a0235bc" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쭛 큰응언, 환불처)</p>
+<p>읽기: <span class="th" lang="th">ศูนย์อาหาร⁠<button aria-label="발음 듣기: ศูนย์อาหาร" class="play" data-a="e0829b75e9f1" data-t="ศูนย์อาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쑨아한, 푸드코트) · <span class="th" lang="th">จุดคืนเงิน⁠<button aria-label="발음 듣기: จุดคืนเงิน" class="play" data-a="e1a19a0235bc" data-t="จุดคืนเงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쭛 큰응언, 환불처)</p>
 <ol>
 <li>'포장이요'를 태국어로?</li>
-<li><span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">เติมเงิน⁠<button aria-label="발음 듣기: เติมเงิน" class="play" data-a="b2b957412504" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">หรือ⁠<button aria-label="발음 듣기: หรือ" class="play" data-a="a998ca499bb3" data-t="หรือ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เติมเงิน⁠<button aria-label="발음 듣기: เติมเงิน" class="play" data-a="b2b957412504" data-t="เติมเงิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>'환불은 어디서 해요?'를 태국어로?</li>
-<li><span class="th" lang="th">ศูนย์อาหาร⁠<button aria-label="발음 듣기: ศูนย์อาหาร" class="play" data-a="e0829b75e9f1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ศูนย์อาหาร⁠<button aria-label="발음 듣기: ศูนย์อาหาร" class="play" data-a="e0829b75e9f1" data-t="ศูนย์อาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">กลับบ้านครับ/ค่ะ⁠<button aria-label="발음 듣기: กลับบ้านครับ/ค่ะ" class="play" data-a="a28aa9b77f55" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 아니면, 또는 3. 충전하다 4. <span class="th" lang="th">คืนเงินที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: คืนเงินที่ไหนครับ/คะ" class="play" data-a="f7d0ae011a07" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 푸드코트</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">กลับบ้านครับ/ค่ะ⁠<button aria-label="발음 듣기: กลับบ้านครับ/ค่ะ" class="play" data-a="a28aa9b77f55" data-t="กลับบ้านครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 아니면, 또는 3. 충전하다 4. <span class="th" lang="th">คืนเงินที่ไหนครับ/คะ⁠<button aria-label="발음 듣기: คืนเงินที่ไหนครับ/คะ" class="play" data-a="f7d0ae011a07" data-t="คืนเงินที่ไหนครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 푸드코트</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="30">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s29.html"><small>이전</small>제29회 · 맛과 맵기 조절</a><a class="next" href="s31.html"><small>다음</small>제31회 · 카페·음료 당도</a></nav>
 </article>

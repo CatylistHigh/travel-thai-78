@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,23 +148,23 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ถ่ายรูปได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ถ่ายรูปได้ไหมครับ/คะ" class="play" data-a="d776d9c337aa" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ถ่ายรูปได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ถ่ายรูปได้ไหมครับ/คะ" class="play" data-a="d776d9c337aa" data-t="ถ่ายรูปได้ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>타이 룹 다이 마이(↓ ↘ ↘ ↗)</td>
 <td>사진 찍어도 돼요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ได้ครับ/ค่ะ⁠<button aria-label="발음 듣기: ได้ครับ/ค่ะ" class="play" data-a="fde8fa492d0a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ได้ครับ/ค่ะ⁠<button aria-label="발음 듣기: ได้ครับ/ค่ะ" class="play" data-a="fde8fa492d0a" data-t="ได้ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>다이(↘)</td>
 <td>돼요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่ได้ครับ/ค่ะ⁠<button aria-label="발음 듣기: ไม่ได้ครับ/ค่ะ" class="play" data-a="078034f70649" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่ได้ครับ/ค่ะ⁠<button aria-label="발음 듣기: ไม่ได้ครับ/ค่ะ" class="play" data-a="078034f70649" data-t="ไม่ได้ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 다이(↘↘)</td>
 <td>안 돼요</td>
 </tr>
 </tbody>
 </table></div>
-<p>'동사 + <span class="th" lang="th">ได้ไหม⁠<button aria-label="발음 듣기: ได้ไหม" class="play" data-a="4acd8848ca39" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'은 가능·허가를 묻는 만능 틀이다. 답은 <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ไม่ได้⁠<button aria-label="발음 듣기: ไม่ได้" class="play" data-a="7870ebb563b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 하나면 충분하다.</p>
+<p>'동사 + <span class="th" lang="th">ได้ไหม⁠<button aria-label="발음 듣기: ได้ไหม" class="play" data-a="4acd8848ca39" data-t="ได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'은 가능·허가를 묻는 만능 틀이다. 답은 <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" data-t="ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ไม่ได้⁠<button aria-label="발음 듣기: ไม่ได้" class="play" data-a="7870ebb563b3" data-t="ไม่ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 하나면 충분하다.</p>
 <p><strong>③ 형태 – 성조 기호표</strong></p>
 <p>성조 기호는 자음 위에 작게 쓴다. 기호가 있으면 7회 계산표보다 기호가 우선한다.</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
@@ -182,25 +179,25 @@
 <tbody>
 <tr>
 <td>่ (마이에까)</td>
-<td>저성 ↓ <span class="th" lang="th">ไก่⁠<button aria-label="발음 듣기: ไก่" class="play" data-a="29230e883044" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td>저성 ↓ <span class="th" lang="th">ถ่าย⁠<button aria-label="발음 듣기: ถ่าย" class="play" data-a="8030da222368" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td>하강성 ↘ <span class="th" lang="th">ไม่⁠<button aria-label="발음 듣기: ไม่" class="play" data-a="d73fba748e7c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>저성 ↓ <span class="th" lang="th">ไก่⁠<button aria-label="발음 듣기: ไก่" class="play" data-a="29230e883044" data-t="ไก่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>저성 ↓ <span class="th" lang="th">ถ่าย⁠<button aria-label="발음 듣기: ถ่าย" class="play" data-a="8030da222368" data-t="ถ่าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>하강성 ↘ <span class="th" lang="th">ไม่⁠<button aria-label="발음 듣기: ไม่" class="play" data-a="d73fba748e7c" data-t="ไม่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>้ (마이토)</td>
-<td>하강성 ↘ <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td>하강성 ↘ <span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td>고성 ↑ <span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>하강성 ↘ <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" data-t="ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>하강성 ↘ <span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" data-t="ห้าม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>고성 ↑ <span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" data-t="น้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>๊ (마이뜨리)</td>
-<td>고성 ↑ <span class="th" lang="th">โต๊ะ⁠<button aria-label="발음 듣기: โต๊ะ" class="play" data-a="03829205b81a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>고성 ↑ <span class="th" lang="th">โต๊ะ⁠<button aria-label="발음 듣기: โต๊ะ" class="play" data-a="03829205b81a" data-t="โต๊ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>–</td>
 <td>–</td>
 </tr>
 <tr>
 <td>๋ (마이짱따와)</td>
-<td>상승성 ↗ <span class="th" lang="th">ตั๋ว⁠<button aria-label="발음 듣기: ตั๋ว" class="play" data-a="885ff4ab31ea" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td>상승성 ↗ <span class="th" lang="th">ตั๋ว⁠<button aria-label="발음 듣기: ตั๋ว" class="play" data-a="885ff4ab31ea" data-t="ตั๋ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>–</td>
 <td>–</td>
 </tr>
@@ -217,49 +214,49 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" data-t="น้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>남(↑)</td>
 <td>물</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" data-t="ห้าม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>함(↘)</td>
 <td>금지</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ข้าว⁠<button aria-label="발음 듣기: ข้าว" class="play" data-a="0d256b54d909" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ข้าว⁠<button aria-label="발음 듣기: ข้าว" class="play" data-a="0d256b54d909" data-t="ข้าว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>카오(↘)</td>
 <td>밥, 쌀</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">แม่⁠<button aria-label="발음 듣기: แม่" class="play" data-a="665791fb69c4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แม่⁠<button aria-label="발음 듣기: แม่" class="play" data-a="665791fb69c4" data-t="แม่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>매(↘)</td>
 <td>어머니</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">พ่อ⁠<button aria-label="발음 듣기: พ่อ" class="play" data-a="74b8d3d45335" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">พ่อ⁠<button aria-label="발음 듣기: พ่อ" class="play" data-a="74b8d3d45335" data-t="พ่อ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>퍼(↘)</td>
 <td>아버지</td>
 </tr>
 </tbody>
 </table></div>
-<p><span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 모음 ำ는 '암'이다. <span class="th" lang="th">พ่อ⁠<button aria-label="발음 듣기: พ่อ" class="play" data-a="74b8d3d45335" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 <span class="th" lang="th">อ⁠<button aria-label="발음 듣기: อ" class="play" data-a="26fe038d00a4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 여기서 모음 '어'로 쓰였다. <span class="th" lang="th">อ⁠<button aria-label="발음 듣기: อ" class="play" data-a="26fe038d00a4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 자음 자리에서는 소리 없는 ㅇ, 모음 자리에서는 '어'다.</p>
+<p><span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" data-t="น้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 모음 ำ는 '암'이다. <span class="th" lang="th">พ่อ⁠<button aria-label="발음 듣기: พ่อ" class="play" data-a="74b8d3d45335" data-t="พ่อ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 <span class="th" lang="th">อ⁠<button aria-label="발음 듣기: อ" class="play" data-a="26fe038d00a4" data-t="ออ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 여기서 모음 '어'로 쓰였다. <span class="th" lang="th">อ⁠<button aria-label="발음 듣기: อ" class="play" data-a="26fe038d00a4" data-t="ออ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 자음 자리에서는 소리 없는 ㅇ, 모음 자리에서는 '어'다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>기호 읽기 드릴: <span class="th" lang="th">ไก่⁠<button aria-label="발음 듣기: ไก่" class="play" data-a="29230e883044" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ไม่⁠<button aria-label="발음 듣기: ไม่" class="play" data-a="d73fba748e7c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">พ่อ⁠<button aria-label="발음 듣기: พ่อ" class="play" data-a="74b8d3d45335" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">แม่⁠<button aria-label="발음 듣기: แม่" class="play" data-a="665791fb69c4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 성조를 먼저 계산하고 음성으로 확인한다.</li>
+<li>기호 읽기 드릴: <span class="th" lang="th">ไก่⁠<button aria-label="발음 듣기: ไก่" class="play" data-a="29230e883044" data-t="ไก่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ไม่⁠<button aria-label="발음 듣기: ไม่" class="play" data-a="d73fba748e7c" data-t="ไม่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" data-t="ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" data-t="น้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" data-t="ห้าม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">พ่อ⁠<button aria-label="발음 듣기: พ่อ" class="play" data-a="74b8d3d45335" data-t="พ่อ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">แม่⁠<button aria-label="발음 듣기: แม่" class="play" data-a="665791fb69c4" data-t="แม่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 성조를 먼저 계산하고 음성으로 확인한다.</li>
 <li>섀도잉: 오늘 대화 3줄을 5회 따라 한다.</li>
-<li>역할극: 사원·가게·시장에서 <span class="th" lang="th">ถ่ายรูปได้ไหม⁠<button aria-label="발음 듣기: ถ่ายรูปได้ไหม" class="play" data-a="6e7a0663cbb1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 묻고, <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">ไม่ได้⁠<button aria-label="발음 듣기: ไม่ได้" class="play" data-a="7870ebb563b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 대답에 따라 행동한다.</li>
+<li>역할극: 사원·가게·시장에서 <span class="th" lang="th">ถ่ายรูปได้ไหม⁠<button aria-label="발음 듣기: ถ่ายรูปได้ไหม" class="play" data-a="6e7a0663cbb1" data-t="ถ่ายรูปได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 묻고, <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" data-t="ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">ไม่ได้⁠<button aria-label="발음 듣기: ไม่ได้" class="play" data-a="7870ebb563b3" data-t="ไม่ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 대답에 따라 행동한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽고 뜻 말하기: <span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ข้าว⁠<button aria-label="발음 듣기: ข้าว" class="play" data-a="0d256b54d909" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p>읽고 뜻 말하기: <span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" data-t="ห้าม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">น้ำ⁠<button aria-label="발음 듣기: น้ำ" class="play" data-a="feb5f3f8c3b3" data-t="น้ํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ข้าว⁠<button aria-label="발음 듣기: ข้าว" class="play" data-a="0d256b54d909" data-t="ข้าว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">ได้⁠<button aria-label="발음 듣기: ได้" class="play" data-a="d45e7f861da0" data-t="ได้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <ol>
 <li>저자음에 ้가 붙으면 성조는?</li>
 <li>중자음에 ่가 붙으면?</li>
 <li>'사진 찍어도 돼요?'를 태국어로?</li>
-<li><span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ห้าม⁠<button aria-label="발음 듣기: ห้าม" class="play" data-a="04c5689ea708" data-t="ห้าม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>ำ의 소리는?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 고성(↑) 2. 저성(↓) 3. <span class="th" lang="th">ถ่ายรูปได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ถ่ายรูปได้ไหมครับ/คะ" class="play" data-a="d776d9c337aa" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 금지 5. '암'</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 고성(↑) 2. 저성(↓) 3. <span class="th" lang="th">ถ่ายรูปได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ถ่ายรูปได้ไหมครับ/คะ" class="play" data-a="d776d9c337aa" data-t="ถ่ายรูปได้ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 금지 5. '암'</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="8">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s07.html"><small>이전</small>제7회 · 성조 규칙 1: 성조 기호가 없는 음절</a><a class="next" href="s09.html"><small>다음</small>제9회 · 짧은 모음·이중 모음·숨은 모음·선행 ห + 3주차 통합</a></nav>
 </article>

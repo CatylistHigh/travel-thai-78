@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ไปสุขุมวิทซอยสิบเอ็ดครับ/ค่ะ⁠<button aria-label="발음 듣기: ไปสุขุมวิทซอยสิบเอ็ดครับ/ค่ะ" class="play" data-a="4909a2b105b5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไปสุขุมวิทซอยสิบเอ็ดครับ/ค่ะ⁠<button aria-label="발음 듣기: ไปสุขุมวิทซอยสิบเอ็ดครับ/ค่ะ" class="play" data-a="4909a2b105b5" data-t="ไปสุขุมวิทซอยสิบเอ็ดครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 쑤쿰윗 써이 씹엣(→ ↓↗↑ → ↓↓)</td>
 <td>쑤쿰윗 11번 골목이요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เปิดมิเตอร์ด้วย⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วย" class="play" data-a="2598723023f4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เปิดมิเตอร์ด้วย⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วย" class="play" data-a="2598723023f4" data-t="เปิดมิเตอร์ด้วย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뻣 미떠 두아이(↓ ↑↘ ↘)</td>
 <td>미터기 켜 주세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">จอดตรงนี้⁠<button aria-label="발음 듣기: จอดตรงนี้" class="play" data-a="58a2f876eb5d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">จอดตรงนี้⁠<button aria-label="발음 듣기: จอดตรงนี้" class="play" data-a="58a2f876eb5d" data-t="จอดตรงนี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쩟 뜨롱니(↓ →↑)</td>
 <td>여기 세워 주세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เร็วๆ หน่อย⁠<button aria-label="발음 듣기: เร็วๆ หน่อย" class="play" data-a="3181f198acc5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ช้าๆ หน่อย⁠<button aria-label="발음 듣기: ช้าๆ หน่อย" class="play" data-a="4320026f2465" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เร็วๆ หน่อย⁠<button aria-label="발음 듣기: เร็วๆ หน่อย" class="play" data-a="3181f198acc5" data-t="เร็วเร็ว หน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ช้าๆ หน่อย⁠<button aria-label="발음 듣기: ช้าๆ หน่อย" class="play" data-a="4320026f2465" data-t="ช้าช้า หน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>레우레우 너이 / 차차 너이(→→ ↓ / ↑↑ ↓)</td>
 <td>좀 빨리 / 좀 천천히</td>
 </tr>
@@ -174,26 +171,26 @@
 </table></div>
 <p><strong>③ 형태 – 교통수단별 패턴</strong></p>
 <ul>
-<li><strong>미터 택시</strong>: 차에 타기 전 목적지를 말한다. 미터기를 켜지 않고 요금을 제시하면 <span class="th" lang="th">เปิดมิเตอร์ได้ไหม⁠<button aria-label="발음 듣기: เปิดมิเตอร์ได้ไหม" class="play" data-a="b0cc92289dde" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(미터기 켜 줄 수 있어요?)로 묻는다. 거절하면 다른 차를 탄다.</li>
-<li><strong>허기(<span class="th" lang="th">ตุ๊กๆ⁠<button aria-label="발음 듣기: ตุ๊กๆ" class="play" data-a="56466e478df7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</strong>: 미터기가 없어 타기 전에 요금을 정한다. <span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">เท่าไหร่⁠<button aria-label="발음 듣기: เท่าไหร่" class="play" data-a="e8c762951b22" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(40회), <span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(24회)을 쓴다.</li>
-<li><strong>차량 호출 앱</strong>: 요금과 목적지가 앱에 정해져 있다. 탈 때 <span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...로 목적지를 한 번 확인하고, 내릴 때 <span class="th" lang="th">จอดตรงนี้⁠<button aria-label="발음 듣기: จอดตรงนี้" class="play" data-a="58a2f876eb5d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 쓴다.</li>
+<li><strong>미터 택시</strong>: 차에 타기 전 목적지를 말한다. 미터기를 켜지 않고 요금을 제시하면 <span class="th" lang="th">เปิดมิเตอร์ได้ไหม⁠<button aria-label="발음 듣기: เปิดมิเตอร์ได้ไหม" class="play" data-a="b0cc92289dde" data-t="เปิดมิเตอร์ได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(미터기 켜 줄 수 있어요?)로 묻는다. 거절하면 다른 차를 탄다.</li>
+<li><strong>허기(<span class="th" lang="th">ตุ๊กๆ⁠<button aria-label="발음 듣기: ตุ๊กๆ" class="play" data-a="56466e478df7" data-t="ตุ๊กตุ๊ก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)</strong>: 미터기가 없어 타기 전에 요금을 정한다. <span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" data-t="ไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">เท่าไหร่⁠<button aria-label="발음 듣기: เท่าไหร่" class="play" data-a="e8c762951b22" data-t="เท่าไหร่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(40회), <span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" data-t="ลดได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(24회)을 쓴다.</li>
+<li><strong>차량 호출 앱</strong>: 요금과 목적지가 앱에 정해져 있다. 탈 때 <span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" data-t="ไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...로 목적지를 한 번 확인하고, 내릴 때 <span class="th" lang="th">จอดตรงนี้⁠<button aria-label="발음 듣기: จอดตรงนี้" class="play" data-a="58a2f876eb5d" data-t="จอดตรงนี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 쓴다.</li>
 </ul>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>목적지 카드: 숙소 주소를 '큰길 + <span class="th" lang="th">ซอย⁠<button aria-label="발음 듣기: ซอย" class="play" data-a="a68d10b257ab" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 번호'로 말하는 문장을 만든다(태국어 주소도 함께 적어 둔다).</li>
+<li>목적지 카드: 숙소 주소를 '큰길 + <span class="th" lang="th">ซอย⁠<button aria-label="발음 듣기: ซอย" class="play" data-a="a68d10b257ab" data-t="ซอย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 번호'로 말하는 문장을 만든다(태국어 주소도 함께 적어 둔다).</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
 <li>역할극: 택시·허기 두 상황을 각각 연기한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 택시 앞유리의 <span class="th" lang="th">ว่าง⁠<button aria-label="발음 듣기: ว่าง" class="play" data-a="732c2516a8cb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(왕 ↘, 빈 차) · <span class="th" lang="th">จุดจอดแท็กซี่⁠<button aria-label="발음 듣기: จุดจอดแท็กซี่" class="play" data-a="5b99aeff2585" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쭛쩟 택씨, 택시 승차장)</p>
+<p>읽기: 택시 앞유리의 <span class="th" lang="th">ว่าง⁠<button aria-label="발음 듣기: ว่าง" class="play" data-a="732c2516a8cb" data-t="ว่าง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(왕 ↘, 빈 차) · <span class="th" lang="th">จุดจอดแท็กซี่⁠<button aria-label="발음 듣기: จุดจอดแท็กซี่" class="play" data-a="5b99aeff2585" data-t="จุดจอดแท็กซี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쭛쩟 택씨, 택시 승차장)</p>
 <ol>
 <li>'미터기 켜 주세요'를 태국어로?</li>
 <li>'여기 세워 주세요'를 태국어로?</li>
-<li><span class="th" lang="th">ว่าง⁠<button aria-label="발음 듣기: ว่าง" class="play" data-a="732c2516a8cb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>이 켜진 택시는?</li>
+<li><span class="th" lang="th">ว่าง⁠<button aria-label="발음 듣기: ว่าง" class="play" data-a="732c2516a8cb" data-t="ว่าง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>이 켜진 택시는?</li>
 <li>허기는 언제 요금을 정하는가?</li>
-<li><span class="th" lang="th">จอด⁠<button aria-label="발음 듣기: จอด" class="play" data-a="9bbe12dd1ee2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">จอด⁠<button aria-label="발음 듣기: จอด" class="play" data-a="9bbe12dd1ee2" data-t="จอด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เปิดมิเตอร์ด้วย⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วย" class="play" data-a="2598723023f4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">จอดตรงนี้⁠<button aria-label="발음 듣기: จอดตรงนี้" class="play" data-a="58a2f876eb5d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 빈 차 4. 타기 전 5. 세우다(주차하다)</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เปิดมิเตอร์ด้วย⁠<button aria-label="발음 듣기: เปิดมิเตอร์ด้วย" class="play" data-a="2598723023f4" data-t="เปิดมิเตอร์ด้วย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">จอดตรงนี้⁠<button aria-label="발음 듣기: จอดตรงนี้" class="play" data-a="58a2f876eb5d" data-t="จอดตรงนี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 빈 차 4. 타기 전 5. 세우다(주차하다)</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="43">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s42.html"><small>이전</small>제42회 · 역 안내방송 듣기 + 14주차 통합</a><a class="next" href="s44.html"><small>다음</small>제44회 · 길 안내 알아듣기</a></nav>
 </article>

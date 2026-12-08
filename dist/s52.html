@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -139,7 +136,7 @@
 <p class="eyebrow"><a href="phase5.html">5단계 · 숙소·관광·문제 해결</a></p>
 <h1><span class="h-no">제52회</span>지난 일 말하기</h1>
 <p><strong>목표</strong>: 어제·오늘 아침에 한 일을 짧게 말한다.</p>
-<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 33회 <span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">ยัง⁠<button aria-label="발음 듣기: ยัง" class="play" data-a="567945c6ad4f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카드.</p>
+<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 33회 <span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" data-t="แล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>/<span class="th" lang="th">ยัง⁠<button aria-label="발음 듣기: ยัง" class="play" data-a="567945c6ad4f" data-t="ยัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카드.</p>
 <p><strong>② 입력 – 오늘의 장면: 호텔 직원과 잡담</strong></p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
@@ -151,29 +148,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เมื่อวานไปไหนมา⁠<button aria-label="발음 듣기: เมื่อวานไปไหนมา" class="play" data-a="5ee7a0cdbca6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เมื่อวานไปไหนมา⁠<button aria-label="발음 듣기: เมื่อวานไปไหนมา" class="play" data-a="5ee7a0cdbca6" data-t="เมื่อวานไปไหนมา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>므아완 빠이 나이 마(↘→ → ↗ →)</td>
 <td>어제 어디 다녀왔어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไปวัดพระแก้วมา⁠<button aria-label="발음 듣기: ไปวัดพระแก้วมา" class="play" data-a="d40d969568f2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไปวัดพระแก้วมา⁠<button aria-label="발음 듣기: ไปวัดพระแก้วมา" class="play" data-a="d40d969568f2" data-t="ไปวัดพระแก้วมา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 왓프라깨우 마(→ ↑↑↘ →)</td>
 <td>왓프라깨우에 다녀왔어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สนุกมาก⁠<button aria-label="발음 듣기: สนุกมาก" class="play" data-a="1ae9af7cf0c5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สนุกมาก⁠<button aria-label="발음 듣기: สนุกมาก" class="play" data-a="1ae9af7cf0c5" data-t="สนุกมาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>싸눅 막(↓↓ ↘)</td>
 <td>아주 재밌었어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เมื่อเช้ากินโจ๊ก⁠<button aria-label="발음 듣기: เมื่อเช้ากินโจ๊ก" class="play" data-a="72634c842945" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เมื่อเช้ากินโจ๊ก⁠<button aria-label="발음 듣기: เมื่อเช้ากินโจ๊ก" class="play" data-a="72634c842945" data-t="เมื่อเช้ากินโจ๊ก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>므아차오 낀 쪽(↘↑ → ↑)</td>
 <td>오늘 아침에 죽을 먹었어요</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>③ 형태 – 시간 말이 시제를 대신한다</strong></p>
-<p>태국어는 동사가 바뀌지 않으므로 문장 앞에 시간 말을 두면 과거가 된다. '<span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">มา⁠<button aria-label="발음 듣기: มา" class="play" data-a="648cd43a0584" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'는 '갔다 왔다(다녀왔다)'이다.</p>
+<p>태국어는 동사가 바뀌지 않으므로 문장 앞에 시간 말을 두면 과거가 된다. '<span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" data-t="ไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">มา⁠<button aria-label="발음 듣기: มา" class="play" data-a="648cd43a0584" data-t="มา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'는 '갔다 왔다(다녀왔다)'이다.</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -184,22 +181,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เมื่อวาน⁠<button aria-label="발음 듣기: เมื่อวาน" class="play" data-a="1a824977009d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เมื่อวาน⁠<button aria-label="발음 듣기: เมื่อวาน" class="play" data-a="1a824977009d" data-t="เมื่อวาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>므아완(↘→)</td>
 <td>어제</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เมื่อเช้า⁠<button aria-label="발음 듣기: เมื่อเช้า" class="play" data-a="fb9f1a118551" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เมื่อเช้า⁠<button aria-label="발음 듣기: เมื่อเช้า" class="play" data-a="fb9f1a118551" data-t="เมื่อเช้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>므아차오(↘↑)</td>
 <td>오늘 아침</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เมื่อคืน⁠<button aria-label="발음 듣기: เมื่อคืน" class="play" data-a="c0fcc7f5e82c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เมื่อคืน⁠<button aria-label="발음 듣기: เมื่อคืน" class="play" data-a="c0fcc7f5e82c" data-t="เมื่อคืน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>므아큰(↘→)</td>
 <td>어젯밤</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">พรุ่งนี้⁠<button aria-label="발음 듣기: พรุ่งนี้" class="play" data-a="443675820fd3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">พรุ่งนี้⁠<button aria-label="발음 듣기: พรุ่งนี้" class="play" data-a="443675820fd3" data-t="พรุ่งนี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>프룽니(↘↑)</td>
 <td>내일</td>
 </tr>
@@ -209,18 +206,18 @@
 <ol>
 <li>내 하루 말하기: 어제 간 곳, 먹은 것, 느낌을 세 문장으로 말한다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>역할극: 직원의 <span class="th" lang="th">เมื่อวานไปไหนมา⁠<button aria-label="발음 듣기: เมื่อวานไปไหนมา" class="play" data-a="5ee7a0cdbca6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>에 답하고 <span class="th" lang="th">พรุ่งนี้จะไป⁠<button aria-label="발음 듣기: พรุ่งนี้จะไป" class="play" data-a="03c6391373b1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...(내일은 ~에 갈 거예요)로 마무리한다.</li>
+<li>역할극: 직원의 <span class="th" lang="th">เมื่อวานไปไหนมา⁠<button aria-label="발음 듣기: เมื่อวานไปไหนมา" class="play" data-a="5ee7a0cdbca6" data-t="เมื่อวานไปไหนมา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>에 답하고 <span class="th" lang="th">พรุ่งนี้จะไป⁠<button aria-label="발음 듣기: พรุ่งนี้จะไป" class="play" data-a="03c6391373b1" data-t="พรุ่งนี้จะไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...(내일은 ~에 갈 거예요)로 마무리한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">วัดพระแก้ว⁠<button aria-label="발음 듣기: วัดพระแก้ว" class="play" data-a="016d38bd735a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(왓프라깨우, 에메랄드 사원) · <span class="th" lang="th">พระบรมมหาราชวัง⁠<button aria-label="발음 듣기: พระบรมมหาราชวัง" class="play" data-a="c944e59431dd" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(프라버롬마하랏차왕, 왕궁) · <span class="th" lang="th">วัดอรุณ⁠<button aria-label="발음 듣기: วัดอรุณ" class="play" data-a="d8d3ca498573" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(왓아룬)</p>
+<p>읽기: <span class="th" lang="th">วัดพระแก้ว⁠<button aria-label="발음 듣기: วัดพระแก้ว" class="play" data-a="016d38bd735a" data-t="วัดพระแก้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(왓프라깨우, 에메랄드 사원) · <span class="th" lang="th">พระบรมมหาราชวัง⁠<button aria-label="발음 듣기: พระบรมมหาราชวัง" class="play" data-a="c944e59431dd" data-t="พระบรมมหาราชวัง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(프라버롬마하랏차왕, 왕궁) · <span class="th" lang="th">วัดอรุณ⁠<button aria-label="발음 듣기: วัดอรุณ" class="play" data-a="d8d3ca498573" data-t="วัดอรุณ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(왓아룬)</p>
 <ol>
-<li><span class="th" lang="th">เมื่อวาน⁠<button aria-label="발음 듣기: เมื่อวาน" class="play" data-a="1a824977009d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เมื่อวาน⁠<button aria-label="발음 듣기: เมื่อวาน" class="play" data-a="1a824977009d" data-t="เมื่อวาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>'다녀왔다'의 틀은?</li>
 <li>'아주 재밌었어요'를 태국어로?</li>
-<li><span class="th" lang="th">พรุ่งนี้⁠<button aria-label="발음 듣기: พรุ่งนี้" class="play" data-a="443675820fd3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">วัด⁠<button aria-label="발음 듣기: วัด" class="play" data-a="89bb0b4f283f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">พรุ่งนี้⁠<button aria-label="발음 듣기: พรุ่งนี้" class="play" data-a="443675820fd3" data-t="พรุ่งนี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">วัด⁠<button aria-label="발음 듣기: วัด" class="play" data-a="89bb0b4f283f" data-t="วัด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 어제 2. <span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">มา⁠<button aria-label="발음 듣기: มา" class="play" data-a="648cd43a0584" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. <span class="th" lang="th">สนุกมาก⁠<button aria-label="발음 듣기: สนุกมาก" class="play" data-a="1ae9af7cf0c5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 내일 5. 사원(절)</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. 어제 2. <span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" data-t="ไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">มา⁠<button aria-label="발음 듣기: มา" class="play" data-a="648cd43a0584" data-t="มา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. <span class="th" lang="th">สนุกมาก⁠<button aria-label="발음 듣기: สนุกมาก" class="play" data-a="1ae9af7cf0c5" data-t="สนุกมาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 내일 5. 사원(절)</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="52">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s51.html"><small>이전</small>제51회 · 요청과 고장 알리기 + 17주차 통합</a><a class="next" href="s53.html"><small>다음</small>제53회 · 운영 시간·입장료 묻기</a></nav>
 </article>

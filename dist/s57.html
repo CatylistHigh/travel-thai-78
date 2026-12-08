@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,29 +148,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ทำไมปิดครับ/คะ⁠<button aria-label="발음 듣기: ทำไมปิดครับ/คะ" class="play" data-a="65f33683e9e8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ทำไมปิดครับ/คะ⁠<button aria-label="발음 듣기: ทำไมปิดครับ/คะ" class="play" data-a="65f33683e9e8" data-t="ทําไมปิดครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>탐마이 삣(→→ ↓)</td>
 <td>왜 닫았어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เพราะวันนี้วันหยุด⁠<button aria-label="발음 듣기: เพราะวันนี้วันหยุด" class="play" data-a="c64a99776efb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เพราะวันนี้วันหยุด⁠<button aria-label="발음 듣기: เพราะวันนี้วันหยุด" class="play" data-a="c64a99776efb" data-t="เพราะวันนี้วันหยุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>프러 완니 완윳(↑ →↑ →↓)</td>
 <td>오늘이 휴일이라서요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่ไปแล้ว เพราะฝนตก⁠<button aria-label="발음 듣기: ไม่ไปแล้ว เพราะฝนตก" class="play" data-a="f0d181fe51ed" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่ไปแล้ว เพราะฝนตก⁠<button aria-label="발음 듣기: ไม่ไปแล้ว เพราะฝนตก" class="play" data-a="f0d181fe51ed" data-t="ไม่ไปแล้ว เพราะฝนตก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 빠이 래우, 프러 폰똑(↘ → ↑, ↑ ↗↓)</td>
 <td>안 갈래요, 비가 와서요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ขอเปลี่ยนเป็นพรุ่งนี้ได้ไหม⁠<button aria-label="발음 듣기: ขอเปลี่ยนเป็นพรุ่งนี้ได้ไหม" class="play" data-a="1b974768c4c0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ขอเปลี่ยนเป็นพรุ่งนี้ได้ไหม⁠<button aria-label="발음 듣기: ขอเปลี่ยนเป็นพรุ่งนี้ได้ไหม" class="play" data-a="1b974768c4c0" data-t="ขอเปลี่ยนเป็นพรุ่งนี้ได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>커 쁠리안뻰 프룽니 다이 마이(↗ ↓→ ↘↑ ↘ ↗)</td>
 <td>내일로 바꿔도 돼요?</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – <span class="th" lang="th">ทำไม⁠<button aria-label="발음 듣기: ทำไม" class="play" data-a="21fe13f24644" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
-<p><span class="th" lang="th">ทำไม⁠<button aria-label="발음 듣기: ทำไม" class="play" data-a="21fe13f24644" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(탐마이)는 '왜'로, 문장 끝에 두는 것이 보통이다(<span class="th" lang="th">ปิดทำไม⁠<button aria-label="발음 듣기: ปิดทำไม" class="play" data-a="4e4a9fc00cc1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>). 문장 앞에 두면 따지는 느낌이 강해지므로 여행자는 문장 끝을 쓴다. 대답은 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(프러 ↑) + 이유다. 이유를 먼저 말하고 결과를 이을 때는 <span class="th" lang="th">ก็เลย⁠<button aria-label="발음 듣기: ก็เลย" class="play" data-a="a3a95a0a010f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(꺼러이, 그래서)를 쓴다.</p>
+<p><strong>③ 형태 – <span class="th" lang="th">ทำไม⁠<button aria-label="발음 듣기: ทำไม" class="play" data-a="21fe13f24644" data-t="ทําไม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" data-t="เพราะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
+<p><span class="th" lang="th">ทำไม⁠<button aria-label="발음 듣기: ทำไม" class="play" data-a="21fe13f24644" data-t="ทําไม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(탐마이)는 '왜'로, 문장 끝에 두는 것이 보통이다(<span class="th" lang="th">ปิดทำไม⁠<button aria-label="발음 듣기: ปิดทำไม" class="play" data-a="4e4a9fc00cc1" data-t="ปิดทําไม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>). 문장 앞에 두면 따지는 느낌이 강해지므로 여행자는 문장 끝을 쓴다. 대답은 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" data-t="เพราะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(프러 ↑) + 이유다. 이유를 먼저 말하고 결과를 이을 때는 <span class="th" lang="th">ก็เลย⁠<button aria-label="발음 듣기: ก็เลย" class="play" data-a="a3a95a0a010f" data-t="ก็เลย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(꺼러이, 그래서)를 쓴다.</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -184,38 +181,38 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ร้อนมาก⁠<button aria-label="발음 듣기: ร้อนมาก" class="play" data-a="b4a4450330c1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ร้อนมาก⁠<button aria-label="발음 듣기: ร้อนมาก" class="play" data-a="b4a4450330c1" data-t="ร้อนมาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>안 걷는다</td>
-<td><span class="th" lang="th">ร้อนมาก ก็เลยนั่งแท็กซี่⁠<button aria-label="발음 듣기: ร้อนมาก ก็เลยนั่งแท็กซี่" class="play" data-a="8d05669cd567" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ร้อนมาก ก็เลยนั่งแท็กซี่⁠<button aria-label="발음 듣기: ร้อนมาก ก็เลยนั่งแท็กซี่" class="play" data-a="8d05669cd567" data-t="ร้อนมาก ก็เลยนั่งแท็กซี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
-<td><span class="th" lang="th">แพง⁠<button aria-label="발음 듣기: แพง" class="play" data-a="0f8da0e4d226" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แพง⁠<button aria-label="발음 듣기: แพง" class="play" data-a="0f8da0e4d226" data-t="แพง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>안 산다</td>
-<td><span class="th" lang="th">แพงไป ก็เลยไม่ซื้อ⁠<button aria-label="발음 듣기: แพงไป ก็เลยไม่ซื้อ" class="play" data-a="97e17682617c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แพงไป ก็เลยไม่ซื้อ⁠<button aria-label="발음 듣기: แพงไป ก็เลยไม่ซื้อ" class="play" data-a="97e17682617c" data-t="แพงไป ก็เลยไม่ซื้อ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เหนื่อย⁠<button aria-label="발음 듣기: เหนื่อย" class="play" data-a="dda93d4b63d1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เหนื่อย⁠<button aria-label="발음 듣기: เหนื่อย" class="play" data-a="dda93d4b63d1" data-t="เหนื่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쉰다</td>
-<td><span class="th" lang="th">เหนื่อย ก็เลยพักที่โรงแรม⁠<button aria-label="발음 듣기: เหนื่อย ก็เลยพักที่โรงแรม" class="play" data-a="538fe4c16ff5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เหนื่อย ก็เลยพักที่โรงแรม⁠<button aria-label="발음 듣기: เหนื่อย ก็เลยพักที่โรงแรม" class="play" data-a="538fe4c16ff5" data-t="เหนื่อย ก็เลยพักที่โรงแรม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>④ 출력 – 19주차 통합</strong></p>
 <ol>
-<li>바꿔 말하기: 위 표의 문장을 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 순서(결과 + <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 이유)로 다시 만든다.</li>
+<li>바꿔 말하기: 위 표의 문장을 <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" data-t="เพราะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 순서(결과 + <span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" data-t="เพราะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 이유)로 다시 만든다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
 <li>역할극: 투어 예약 날짜를 이유를 대며 바꾸고(57회), 사원 입장료와 복장(53·55회)을 묻고, 마사지 강도(56회)를 조절한다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">วันนี้ปิด เพราะวันหยุดราชการ⁠<button aria-label="발음 듣기: วันนี้ปิด เพราะวันหยุดราชการ" class="play" data-a="e5c1937434e3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(오늘 휴무, 공휴일이라서)</p>
+<p>읽기: <span class="th" lang="th">วันนี้ปิด เพราะวันหยุดราชการ⁠<button aria-label="발음 듣기: วันนี้ปิด เพราะวันหยุดราชการ" class="play" data-a="e5c1937434e3" data-t="วันนี้ปิด เพราะวันหยุดราชการ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(오늘 휴무, 공휴일이라서)</p>
 <ol>
 <li>'왜 닫았어요?'를 태국어로?</li>
-<li><span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ก็เลย⁠<button aria-label="발음 듣기: ก็เลย" class="play" data-a="a3a95a0a010f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ทำไม⁠<button aria-label="발음 듣기: ทำไม" class="play" data-a="21fe13f24644" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 보통 문장 어디에 두는가?</li>
-<li><span class="th" lang="th">วันหยุด⁠<button aria-label="발음 듣기: วันหยุด" class="play" data-a="c39aff5d798c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เพราะ⁠<button aria-label="발음 듣기: เพราะ" class="play" data-a="9f759ed34c1b" data-t="เพราะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ก็เลย⁠<button aria-label="발음 듣기: ก็เลย" class="play" data-a="a3a95a0a010f" data-t="ก็เลย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ทำไม⁠<button aria-label="발음 듣기: ทำไม" class="play" data-a="21fe13f24644" data-t="ทําไม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 보통 문장 어디에 두는가?</li>
+<li><span class="th" lang="th">วันหยุด⁠<button aria-label="발음 듣기: วันหยุด" class="play" data-a="c39aff5d798c" data-t="วันหยุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ทำไมปิดครับ/คะ⁠<button aria-label="발음 듣기: ทำไมปิดครับ/คะ" class="play" data-a="65f33683e9e8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(또는 <span class="th" lang="th">ปิดทำไม⁠<button aria-label="발음 듣기: ปิดทำไม" class="play" data-a="4e4a9fc00cc1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) 2. ~때문에, ~라서 3. 그래서 4. 끝 5. 휴일</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ทำไมปิดครับ/คะ⁠<button aria-label="발음 듣기: ทำไมปิดครับ/คะ" class="play" data-a="65f33683e9e8" data-t="ทําไมปิดครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(또는 <span class="th" lang="th">ปิดทำไม⁠<button aria-label="발음 듣기: ปิดทำไม" class="play" data-a="4e4a9fc00cc1" data-t="ปิดทําไม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>) 2. ~때문에, ~라서 3. 그래서 4. 끝 5. 휴일</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="57">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s56.html"><small>이전</small>제56회 · 마사지</a><a class="next" href="s58.html"><small>다음</small>제58회 · 날씨</a></nav>
 </article>

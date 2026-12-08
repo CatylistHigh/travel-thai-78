@@ -139,10 +139,9 @@ def normalize_for_tts(t):
 
 
 OVERRIDE = {}
-try:
-    KNOWN_MISSING = set(json.load(open(os.path.join(DIST, "missing.json"))))
-except Exception:
-    KNOWN_MISSING = set()
+# 2026-12-08 전수 검사 결과 MMS 합성음은 성조·발음 오류가 많아 음원 파일을 쓰지 않는다.
+# 모든 재생은 기기의 태국어 음성(Web Speech API)으로 한다.
+KNOWN_MISSING = set()
 
 
 def audio_id(t):
@@ -173,7 +172,7 @@ def wrap_thai(soup, bucket):
             label = html.escape(f"발음 듣기: {run}")
             parts.append(
                 f'<span class="th" lang="th">{html.escape(run)}'
-                f'\u2060<button class="play" type="button" data-a="{aid}" aria-label="{label}" title="발음 듣기">'
+                f'\u2060<button class="play" type="button" data-a="{aid}" data-t="{html.escape(t)}" aria-label="{label}" title="발음 듣기">'
                 f'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7.5-4.5z"/></svg></button></span>'
             )
             pos = m.end()
@@ -310,10 +309,6 @@ def page(title, body, nav, desc=None, extra_head=""):
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">{SITE_TITLE}</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -321,6 +316,7 @@ def page(title, body, nav, desc=None, extra_head=""):
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 {nav}
 <main class="main" id="main">
@@ -462,8 +458,11 @@ def build(do_audio=True):
                            nav_html(phases, "")))
 
     print(f"페이지 생성 완료: 회차 {len(all_sessions)}개, 태국어 구간 {len(bucket)}개")
-    if not do_audio:
-        return
+    if os.path.isdir(AUDIO):
+        shutil.rmtree(AUDIO)
+    if os.path.exists(os.path.join(DIST, "missing.json")):
+        os.remove(os.path.join(DIST, "missing.json"))
+    return
     make_audio(bucket)
     missing = [k for k in bucket if not os.path.exists(os.path.join(AUDIO, k + ".mp3"))]
     write("missing.json", json.dumps(sorted(KNOWN_MISSING | set(missing))))

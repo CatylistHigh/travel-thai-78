@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -141,7 +138,7 @@
 <p>1단계가 끝나면 다섯 성조를 듣고 구별하고, 자주 쓰는 자음 32자와 기본 모음·성조 규칙으로 짧은 단어를 소리 내어 읽을 수 있다. 생존 표현 20여 개를 말할 수 있고, 화장실·입구·출구 같은 표지판 12개를 알아본다. 각 회차는 3장의 ①~⑤ 블록 순서를 그대로 따른다.</p>
 <p><strong>이 단계의 사용 규칙</strong></p>
 <ul>
-<li>표현의 <span class="th" lang="th">ครับ/ค่ะ⁠<button aria-label="발음 듣기: ครับ/ค่ะ" class="play" data-a="2dce0151d656" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 자신의 성별에 맞는 하나만 쓴다(3.3). 의문문에서 여성은 <span class="th" lang="th">คะ⁠<button aria-label="발음 듣기: คะ" class="play" data-a="e8945e760d45" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(↑)를 쓴다.</li>
+<li>표현의 <span class="th" lang="th">ครับ/ค่ะ⁠<button aria-label="발음 듣기: ครับ/ค่ะ" class="play" data-a="2dce0151d656" data-t="ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 자신의 성별에 맞는 하나만 쓴다(3.3). 의문문에서 여성은 <span class="th" lang="th">คะ⁠<button aria-label="발음 듣기: คะ" class="play" data-a="e8945e760d45" data-t="คะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(↑)를 쓴다.</li>
 <li>글자 표의 '연상'은 처음 2~3번 볼 때만 쓰는 임시 발판이다. 글자를 보자마자 소리가 떠오르면 연상은 버린다.</li>
 <li>'덩어리 표현'에 아직 배우지 않은 글자가 섞여 있어도 괜찮다. 소리로 먼저 익히고, 글자는 나중에 따라온다.</li>
 <li>한글 발음과 화살표는 근사치다. 정확한 소리는 반드시 음성으로 확인한다.</li>

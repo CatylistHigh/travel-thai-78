@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">อยากไปตลาดนัดจตุจักร⁠<button aria-label="발음 듣기: อยากไปตลาดนัดจตุจักร" class="play" data-a="259566fae82a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อยากไปตลาดนัดจตุจักร⁠<button aria-label="발음 듣기: อยากไปตลาดนัดจตุจักร" class="play" data-a="259566fae82a" data-t="อยากไปตลาดนัดจตุจักร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>약 빠이 따랏낫 짜뚜짝(↓ → ↓↓↑ ↓↓↓)</td>
 <td>짜뚜짝 시장에 가고 싶어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไกลไหมครับ/คะ⁠<button aria-label="발음 듣기: ไกลไหมครับ/คะ" class="play" data-a="8fa74d7b118b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไกลไหมครับ/คะ⁠<button aria-label="발음 듣기: ไกลไหมครับ/คะ" class="play" data-a="8fa74d7b118b" data-t="ไกลไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>끌라이 마이(→ ↗)</td>
 <td>멀어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เดินไปได้ไหม⁠<button aria-label="발음 듣기: เดินไปได้ไหม" class="play" data-a="a9a13ef57020" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เดินไปได้ไหม⁠<button aria-label="발음 듣기: เดินไปได้ไหม" class="play" data-a="a9a13ef57020" data-t="เดินไปได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>던 빠이 다이 마이(→ → ↘ ↗)</td>
 <td>걸어서 갈 수 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่ไกล เดินสิบนาที⁠<button aria-label="발음 듣기: ไม่ไกล เดินสิบนาที" class="play" data-a="7b5fd7173741" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่ไกล เดินสิบนาที⁠<button aria-label="발음 듣기: ไม่ไกล เดินสิบนาที" class="play" data-a="7b5fd7173741" data-t="ไม่ไกล เดินสิบนาที" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 끌라이, 던 씹 나티(↘ →, → ↓ →→)</td>
 <td>안 멀어요, 걸어서 10분이에요</td>
 </tr>
@@ -183,44 +180,44 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">มา⁠<button aria-label="발음 듣기: มา" class="play" data-a="648cd43a0584" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" data-t="ไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">มา⁠<button aria-label="발음 듣기: มา" class="play" data-a="648cd43a0584" data-t="มา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 / 마(→ / →)</td>
 <td>가다 / 오다</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เดิน⁠<button aria-label="발음 듣기: เดิน" class="play" data-a="abc3015b17ae" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เดิน⁠<button aria-label="발음 듣기: เดิน" class="play" data-a="abc3015b17ae" data-t="เดิน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>던(→)</td>
 <td>걷다</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" data-t="ไกล" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" data-t="ใกล้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>끌라이(→) / 끌라이(↘)</td>
 <td>멀다 / 가깝다</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ชั่วโมง⁠<button aria-label="발음 듣기: ชั่วโมง" class="play" data-a="0e2837636301" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" data-t="นาที" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ชั่วโมง⁠<button aria-label="발음 듣기: ชั่วโมง" class="play" data-a="0e2837636301" data-t="ชั่วโมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>나티 / 추아몽(→→ / ↘→)</td>
 <td>분 / 시간</td>
 </tr>
 </tbody>
 </table></div>
-<p><span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(멀다)와 <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(가깝다)는 성조만 다르다. 평성이면 멀고, 하강성이면 가깝다. 성조가 뜻을 바꾸는 대표 예이다.</p>
+<p><span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" data-t="ไกล" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(멀다)와 <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" data-t="ใกล้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(가깝다)는 성조만 다르다. 평성이면 멀고, 하강성이면 가깝다. 성조가 뜻을 바꾸는 대표 예이다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>바꿔 말하기: <span class="th" lang="th">อยากไป⁠<button aria-label="발음 듣기: อยากไป" class="play" data-a="e32dca2e9b1c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>... 뒤에 가고 싶은 곳 5곳을 넣는다(지명은 지도 앱의 태국어 표기를 보고 읽는다).</li>
-<li>성조 쌍: <span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(→)/<span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(↘)를 듣고 고른다.</li>
+<li>바꿔 말하기: <span class="th" lang="th">อยากไป⁠<button aria-label="발음 듣기: อยากไป" class="play" data-a="e32dca2e9b1c" data-t="อยากไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>... 뒤에 가고 싶은 곳 5곳을 넣는다(지명은 지도 앱의 태국어 표기를 보고 읽는다).</li>
+<li>성조 쌍: <span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" data-t="ไกล" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(→)/<span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" data-t="ใกล้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(↘)를 듣고 고른다.</li>
 <li>역할극: 호텔 직원에게 목적지를 말하고 걸어서 갈 수 있는지 묻는다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">สถานี⁠<button aria-label="발음 듣기: สถานี" class="play" data-a="69c0dcc02ba7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">สยาม⁠<button aria-label="발음 듣기: สยาม" class="play" data-a="cedeb606b0e9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">อโศก⁠<button aria-label="발음 듣기: อโศก" class="play" data-a="32eb29082158" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">สุขุมวิท⁠<button aria-label="발음 듣기: สุขุมวิท" class="play" data-a="61cb156c6be8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쑤쿰윗, Sukhumvit)</p>
+<p>읽기: <span class="th" lang="th">สถานี⁠<button aria-label="발음 듣기: สถานี" class="play" data-a="69c0dcc02ba7" data-t="สถานี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">สยาม⁠<button aria-label="발음 듣기: สยาม" class="play" data-a="cedeb606b0e9" data-t="สยาม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">อโศก⁠<button aria-label="발음 듣기: อโศก" class="play" data-a="32eb29082158" data-t="อโศก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> · <span class="th" lang="th">สุขุมวิท⁠<button aria-label="발음 듣기: สุขุมวิท" class="play" data-a="61cb156c6be8" data-t="สุขุมวิท" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(쑤쿰윗, Sukhumvit)</p>
 <ol>
 <li>'걸어서 갈 수 있어요?'를 태국어로?</li>
-<li><span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 차이는?</li>
-<li><span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" data-t="ไกล" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" data-t="ใกล้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 차이는?</li>
+<li><span class="th" lang="th">นาที⁠<button aria-label="발음 듣기: นาที" class="play" data-a="b1ac4c44befe" data-t="นาที" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>'멀어요?'를 태국어로?</li>
-<li><span class="th" lang="th">อโศก⁠<button aria-label="발음 듣기: อโศก" class="play" data-a="32eb29082158" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 태국어 소리로 읽으면?</li>
+<li><span class="th" lang="th">อโศก⁠<button aria-label="발음 듣기: อโศก" class="play" data-a="32eb29082158" data-t="อโศก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>을 태국어 소리로 읽으면?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เดินไปได้ไหม⁠<button aria-label="발음 듣기: เดินไปได้ไหม" class="play" data-a="a9a13ef57020" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 평성 = 멀다, <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 하강성 = 가깝다 3. 분 4. <span class="th" lang="th">ไกลไหมครับ/คะ⁠<button aria-label="발음 듣기: ไกลไหมครับ/คะ" class="play" data-a="8fa74d7b118b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 아쏙</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เดินไปได้ไหม⁠<button aria-label="발음 듣기: เดินไปได้ไหม" class="play" data-a="a9a13ef57020" data-t="เดินไปได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">ไกล⁠<button aria-label="발음 듣기: ไกล" class="play" data-a="04a8a6e58b0e" data-t="ไกล" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 평성 = 멀다, <span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" data-t="ใกล้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 하강성 = 가깝다 3. 분 4. <span class="th" lang="th">ไกลไหมครับ/คะ⁠<button aria-label="발음 듣기: ไกลไหมครับ/คะ" class="play" data-a="8fa74d7b118b" data-t="ไกลไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. 아쏙</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="37">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s36.html"><small>이전</small>제36회 · 식당 역할극 + 3단계 평가</a><a class="next" href="s38.html"><small>다음</small>제38회 · 가는 방법 묻기 ...ยังไง</a></nav>
 </article>

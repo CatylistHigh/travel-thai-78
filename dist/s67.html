@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -139,7 +136,7 @@
 <p class="eyebrow"><a href="phase6.html">6단계 · 통합·대화 확장·여행 리허설</a></p>
 <h1><span class="h-no">제67회</span>비교: กว่า / ที่สุด</h1>
 <p><strong>목표</strong>: 두 가지를 비교하고 '가장 ~한 것'을 고른다.</p>
-<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 61회 <span class="th" lang="th">ใหญ่กว่านี้⁠<button aria-label="발음 듣기: ใหญ่กว่านี้" class="play" data-a="f88369f737b5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 65회 <span class="th" lang="th">ที่สุด⁠<button aria-label="발음 듣기: ที่สุด" class="play" data-a="edb9f5914b04" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.</p>
+<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 61회 <span class="th" lang="th">ใหญ่กว่านี้⁠<button aria-label="발음 듣기: ใหญ่กว่านี้" class="play" data-a="f88369f737b5" data-t="ใหญ่กว่านี้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>와 65회 <span class="th" lang="th">ที่สุด⁠<button aria-label="발음 듣기: ที่สุด" class="play" data-a="edb9f5914b04" data-t="ที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.</p>
 <p><strong>② 입력 – 오늘의 장면: 어디로 갈지 고르기</strong></p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
@@ -151,29 +148,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">อันไหนดีกว่า⁠<button aria-label="발음 듣기: อันไหนดีกว่า" class="play" data-a="4468c0a0342c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อันไหนดีกว่า⁠<button aria-label="발음 듣기: อันไหนดีกว่า" class="play" data-a="4468c0a0342c" data-t="อันไหนดีกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>안 나이 디꽈(→ ↗ →↓)</td>
 <td>어느 게 더 나아요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไปรถไฟฟ้าเร็วกว่าแท็กซี่⁠<button aria-label="발음 듣기: ไปรถไฟฟ้าเร็วกว่าแท็กซี่" class="play" data-a="d1bd3b690dc6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไปรถไฟฟ้าเร็วกว่าแท็กซี่⁠<button aria-label="발음 듣기: ไปรถไฟฟ้าเร็วกว่าแท็กซี่" class="play" data-a="d1bd3b690dc6" data-t="ไปรถไฟฟ้าเร็วกว่าแท็กซี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 롯파이파 레우 꽈 택씨(→ ↑→↑ → ↓ ↑↘)</td>
 <td>지상철이 택시보다 빨라요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ร้านนี้อร่อยที่สุด⁠<button aria-label="발음 듣기: ร้านนี้อร่อยที่สุด" class="play" data-a="09025df84097" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ร้านนี้อร่อยที่สุด⁠<button aria-label="발음 듣기: ร้านนี้อร่อยที่สุด" class="play" data-a="09025df84097" data-t="ร้านนี้อร่อยที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>란 니 아러이 티쑷(↑ ↑ ↓↓ ↘↓)</td>
 <td>이 가게가 제일 맛있어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ถูกกว่านี้มีไหม⁠<button aria-label="발음 듣기: ถูกกว่านี้มีไหม" class="play" data-a="832705e19a94" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ถูกกว่านี้มีไหม⁠<button aria-label="발음 듣기: ถูกกว่านี้มีไหม" class="play" data-a="832705e19a94" data-t="ถูกกว่านี้มีไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>툭 꽈 니 미 마이(↓ ↓ ↑ → ↗)</td>
 <td>이보다 싼 거 있어요?</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – A + 형용사 + <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + B</strong></p>
-<p>형용사 + <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(꽈 ↓)는 '더 ~하다', 형용사 + <span class="th" lang="th">ที่สุด⁠<button aria-label="발음 듣기: ที่สุด" class="play" data-a="edb9f5914b04" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 '가장 ~하다'다. 비교 대상 B는 <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 뒤에 온다. <span class="th" lang="th">ดีกว่า⁠<button aria-label="발음 듣기: ดีกว่า" class="play" data-a="8c78351cf8e3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '더 낫다'로, 권유할 때도 쓴다(<span class="th" lang="th">ไปพรุ่งนี้ดีกว่า⁠<button aria-label="발음 듣기: ไปพรุ่งนี้ดีกว่า" class="play" data-a="afaade6c1fee" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 내일 가는 게 낫겠어요).</p>
+<p><strong>③ 형태 – A + 형용사 + <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" data-t="กว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + B</strong></p>
+<p>형용사 + <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" data-t="กว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(꽈 ↓)는 '더 ~하다', 형용사 + <span class="th" lang="th">ที่สุด⁠<button aria-label="발음 듣기: ที่สุด" class="play" data-a="edb9f5914b04" data-t="ที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은 '가장 ~하다'다. 비교 대상 B는 <span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" data-t="กว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 뒤에 온다. <span class="th" lang="th">ดีกว่า⁠<button aria-label="발음 듣기: ดีกว่า" class="play" data-a="8c78351cf8e3" data-t="ดีกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '더 낫다'로, 권유할 때도 쓴다(<span class="th" lang="th">ไปพรุ่งนี้ดีกว่า⁠<button aria-label="발음 듣기: ไปพรุ่งนี้ดีกว่า" class="play" data-a="afaade6c1fee" data-t="ไปพรุ่งนี้ดีกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 내일 가는 게 낫겠어요).</p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -184,24 +181,24 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ถูก⁠<button aria-label="발음 듣기: ถูก" class="play" data-a="ec3a29b05722" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(싸다)</td>
-<td><span class="th" lang="th">ถูกกว่า⁠<button aria-label="발음 듣기: ถูกกว่า" class="play" data-a="2073c980ceff" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">ถูกที่สุด⁠<button aria-label="발음 듣기: ถูกที่สุด" class="play" data-a="fa5e3eb1b290" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ถูก⁠<button aria-label="발음 듣기: ถูก" class="play" data-a="ec3a29b05722" data-t="ถูก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(싸다)</td>
+<td><span class="th" lang="th">ถูกกว่า⁠<button aria-label="발음 듣기: ถูกกว่า" class="play" data-a="2073c980ceff" data-t="ถูกกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ถูกที่สุด⁠<button aria-label="발음 듣기: ถูกที่สุด" class="play" data-a="fa5e3eb1b290" data-t="ถูกที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(가깝다)</td>
-<td><span class="th" lang="th">ใกล้กว่า⁠<button aria-label="발음 듣기: ใกล้กว่า" class="play" data-a="4804fce98902" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">ใกล้ที่สุด⁠<button aria-label="발음 듣기: ใกล้ที่สุด" class="play" data-a="5b14204022d6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ใกล้⁠<button aria-label="발음 듣기: ใกล้" class="play" data-a="15e149be49e5" data-t="ใกล้" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(가깝다)</td>
+<td><span class="th" lang="th">ใกล้กว่า⁠<button aria-label="발음 듣기: ใกล้กว่า" class="play" data-a="4804fce98902" data-t="ใกล้กว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ใกล้ที่สุด⁠<button aria-label="발음 듣기: ใกล้ที่สุด" class="play" data-a="5b14204022d6" data-t="ใกล้ที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เร็ว⁠<button aria-label="발음 듣기: เร็ว" class="play" data-a="6ad168d93057" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(빠르다)</td>
-<td><span class="th" lang="th">เร็วกว่า⁠<button aria-label="발음 듣기: เร็วกว่า" class="play" data-a="59639a2445f4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">เร็วที่สุด⁠<button aria-label="발음 듣기: เร็วที่สุด" class="play" data-a="d8a957d41210" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เร็ว⁠<button aria-label="발음 듣기: เร็ว" class="play" data-a="6ad168d93057" data-t="เร็ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(빠르다)</td>
+<td><span class="th" lang="th">เร็วกว่า⁠<button aria-label="발음 듣기: เร็วกว่า" class="play" data-a="59639a2445f4" data-t="เร็วกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เร็วที่สุด⁠<button aria-label="발음 듣기: เร็วที่สุด" class="play" data-a="d8a957d41210" data-t="เร็วที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
-<td><span class="th" lang="th">อร่อย⁠<button aria-label="발음 듣기: อร่อย" class="play" data-a="b0aa12723eb1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(맛있다)</td>
-<td><span class="th" lang="th">อร่อยกว่า⁠<button aria-label="발음 듣기: อร่อยกว่า" class="play" data-a="8366d5a76526" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">อร่อยที่สุด⁠<button aria-label="발음 듣기: อร่อยที่สุด" class="play" data-a="64f41601f5f0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อร่อย⁠<button aria-label="발음 듣기: อร่อย" class="play" data-a="b0aa12723eb1" data-t="อร่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(맛있다)</td>
+<td><span class="th" lang="th">อร่อยกว่า⁠<button aria-label="발음 듣기: อร่อยกว่า" class="play" data-a="8366d5a76526" data-t="อร่อยกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อร่อยที่สุด⁠<button aria-label="발음 듣기: อร่อยที่สุด" class="play" data-a="64f41601f5f0" data-t="อร่อยที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 </tbody>
 </table></div>
@@ -209,18 +206,18 @@
 <ol>
 <li>바꿔 말하기: 교통수단 셋(지상철·택시·버스)을 시간과 값으로 비교하는 문장 4개를 만든다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>역할극: 숙소 직원에게 <span class="th" lang="th">ใกล้ที่สุด⁠<button aria-label="발음 듣기: ใกล้ที่สุด" class="play" data-a="5b14204022d6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 가장 가까운 편의점·역·약국을 묻는다.</li>
+<li>역할극: 숙소 직원에게 <span class="th" lang="th">ใกล้ที่สุด⁠<button aria-label="발음 듣기: ใกล้ที่สุด" class="play" data-a="5b14204022d6" data-t="ใกล้ที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 가장 가까운 편의점·역·약국을 묻는다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 광고 <span class="th" lang="th">ราคาถูกที่สุด⁠<button aria-label="발음 듣기: ราคาถูกที่สุด" class="play" data-a="36e6f63e216b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(최저가) · <span class="th" lang="th">ขายดีที่สุด⁠<button aria-label="발음 듣기: ขายดีที่สุด" class="play" data-a="1a264aec5f1f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(베스트셀러)</p>
+<p>읽기: 광고 <span class="th" lang="th">ราคาถูกที่สุด⁠<button aria-label="발음 듣기: ราคาถูกที่สุด" class="play" data-a="36e6f63e216b" data-t="ราคาถูกที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(최저가) · <span class="th" lang="th">ขายดีที่สุด⁠<button aria-label="발음 듣기: ขายดีที่สุด" class="play" data-a="1a264aec5f1f" data-t="ขายดีที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(베스트셀러)</p>
 <ol>
 <li>'어느 게 더 나아요?'를 태국어로?</li>
-<li><span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ใกล้ที่สุด⁠<button aria-label="발음 듣기: ใกล้ที่สุด" class="play" data-a="5b14204022d6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
-<li><span class="th" lang="th">ราคาถูกที่สุด⁠<button aria-label="발음 듣기: ราคาถูกที่สุด" class="play" data-a="36e6f63e216b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">ไปพรุ่งนี้ดีกว่า⁠<button aria-label="발음 듣기: ไปพรุ่งนี้ดีกว่า" class="play" data-a="afaade6c1fee" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">กว่า⁠<button aria-label="발음 듣기: กว่า" class="play" data-a="7c77faa2a99d" data-t="กว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ใกล้ที่สุด⁠<button aria-label="발음 듣기: ใกล้ที่สุด" class="play" data-a="5b14204022d6" data-t="ใกล้ที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
+<li><span class="th" lang="th">ราคาถูกที่สุด⁠<button aria-label="발음 듣기: ราคาถูกที่สุด" class="play" data-a="36e6f63e216b" data-t="ราคาถูกที่สุด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">ไปพรุ่งนี้ดีกว่า⁠<button aria-label="발음 듣기: ไปพรุ่งนี้ดีกว่า" class="play" data-a="afaade6c1fee" data-t="ไปพรุ่งนี้ดีกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">อันไหนดีกว่า⁠<button aria-label="발음 듣기: อันไหนดีกว่า" class="play" data-a="4468c0a0342c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 더 ~하다(~보다) 3. 가장 가깝다 4. 최저가 5. 내일 가는 게 낫겠어요</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">อันไหนดีกว่า⁠<button aria-label="발음 듣기: อันไหนดีกว่า" class="play" data-a="4468c0a0342c" data-t="อันไหนดีกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 더 ~하다(~보다) 3. 가장 가깝다 4. 최저가 5. 내일 가는 게 낫겠어요</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="67">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s66.html"><small>이전</small>제66회 · 경험: เคย + 22주차 통합</a><a class="next" href="s68.html"><small>다음</small>제68회 · 못 알아들었을 때</a></nav>
 </article>

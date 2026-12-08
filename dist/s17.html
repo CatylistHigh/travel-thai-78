@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -139,7 +136,7 @@
 <p class="eyebrow"><a href="phase2.html">2단계 · 숫자·돈·시장 쇼핑</a></p>
 <h1><span class="h-no">제17회</span>있다·없다 มี / ไม่มี</h1>
 <p><strong>목표</strong>: 사이즈·색이 있는지 묻고, '다 팔렸어요'를 알아듣는다.</p>
-<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 7회 <span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카드와 16회 <span class="th" lang="th">เป็น⁠<button aria-label="발음 듣기: เป็น" class="play" data-a="f15d6f0da2ab" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카드를 섞는다.</p>
+<p><strong>① 꺼내기</strong>: 성조 귀 훈련 5분. 7회 <span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" data-t="มี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카드와 16회 <span class="th" lang="th">เป็น⁠<button aria-label="발음 듣기: เป็น" class="play" data-a="f15d6f0da2ab" data-t="เป็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카드를 섞는다.</p>
 <p><strong>② 입력 – 오늘의 장면: 옷가게</strong></p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
@@ -151,28 +148,28 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">มีไซส์ใหญ่ไหมครับ/คะ⁠<button aria-label="발음 듣기: มีไซส์ใหญ่ไหมครับ/คะ" class="play" data-a="2cc504e40559" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มีไซส์ใหญ่ไหมครับ/คะ⁠<button aria-label="발음 듣기: มีไซส์ใหญ่ไหมครับ/คะ" class="play" data-a="2cc504e40559" data-t="มีไซส์ใหญ่ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>미 싸이 야이 마이(→ → ↓ ↗)</td>
 <td>큰 사이즈 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">มีสีดำไหมครับ/คะ⁠<button aria-label="발음 듣기: มีสีดำไหมครับ/คะ" class="play" data-a="41eb87fe0135" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มีสีดำไหมครับ/คะ⁠<button aria-label="발음 듣기: มีสีดำไหมครับ/คะ" class="play" data-a="41eb87fe0135" data-t="มีสีดําไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>미 씨 담 마이(→ ↗ → ↗)</td>
 <td>검은색 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">หมดแล้วค่ะ⁠<button aria-label="발음 듣기: หมดแล้วค่ะ" class="play" data-a="014553b875a8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หมดแล้วค่ะ⁠<button aria-label="발음 듣기: หมดแล้วค่ะ" class="play" data-a="014553b875a8" data-t="หมดแล้วค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>못 래우(↓ ↑)</td>
 <td>다 팔렸어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">มีแต่สีขาวค่ะ⁠<button aria-label="발음 듣기: มีแต่สีขาวค่ะ" class="play" data-a="5d7c0016240e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มีแต่สีขาวค่ะ⁠<button aria-label="발음 듣기: มีแต่สีขาวค่ะ" class="play" data-a="5d7c0016240e" data-t="มีแต่สีขาวค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>미 때 씨 카오(→ ↓ ↗ ↗)</td>
 <td>흰색만 있어요</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>③ 형태 – <span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 명사 + <span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
+<p><strong>③ 형태 – <span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" data-t="มี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 명사 + <span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></strong></p>
 <button class="play-all" type="button">▶ 표 전체 연속 듣기</button><div class="table-wrap"><table>
 <thead>
 <tr>
@@ -183,29 +180,29 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(있어요)</td>
-<td><span class="th" lang="th">ไม่มี⁠<button aria-label="발음 듣기: ไม่มี" class="play" data-a="82b7cd9adb0b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(없어요) / <span class="th" lang="th">หมดแล้ว⁠<button aria-label="발음 듣기: หมดแล้ว" class="play" data-a="13efb164659a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(다 팔렸어요)</td>
+<td><span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" data-t="มี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" data-t="มี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(있어요)</td>
+<td><span class="th" lang="th">ไม่มี⁠<button aria-label="발음 듣기: ไม่มี" class="play" data-a="82b7cd9adb0b" data-t="ไม่มี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(없어요) / <span class="th" lang="th">หมดแล้ว⁠<button aria-label="발음 듣기: หมดแล้ว" class="play" data-a="13efb164659a" data-t="หมดแล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(다 팔렸어요)</td>
 </tr>
 </tbody>
 </table></div>
-<p>자주 쓰는 말: <span class="th" lang="th">ใหญ่⁠<button aria-label="발음 듣기: ใหญ่" class="play" data-a="33bd1fdb7fa9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 야이(↓) 크다 · <span class="th" lang="th">เล็ก⁠<button aria-label="발음 듣기: เล็ก" class="play" data-a="998bc0c1ca45" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 렉(↑) 작다 · <span class="th" lang="th">กลาง⁠<button aria-label="발음 듣기: กลาง" class="play" data-a="b0e70823cd56" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 끌랑(→) 중간 · <span class="th" lang="th">ดำ⁠<button aria-label="발음 듣기: ดำ" class="play" data-a="80865800a119" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 담(→) 검다 · <span class="th" lang="th">ขาว⁠<button aria-label="발음 듣기: ขาว" class="play" data-a="a35ba0106268" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카오(↗) 희다 · <span class="th" lang="th">แดง⁠<button aria-label="발음 듣기: แดง" class="play" data-a="7fbbc773855a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 댕(→) 빨갛다. <span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '이미 ~했다'는 완료 표시다(33회).</p>
+<p>자주 쓰는 말: <span class="th" lang="th">ใหญ่⁠<button aria-label="발음 듣기: ใหญ่" class="play" data-a="33bd1fdb7fa9" data-t="ใหญ่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 야이(↓) 크다 · <span class="th" lang="th">เล็ก⁠<button aria-label="발음 듣기: เล็ก" class="play" data-a="998bc0c1ca45" data-t="เล็ก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 렉(↑) 작다 · <span class="th" lang="th">กลาง⁠<button aria-label="발음 듣기: กลาง" class="play" data-a="b0e70823cd56" data-t="กลาง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 끌랑(→) 중간 · <span class="th" lang="th">ดำ⁠<button aria-label="발음 듣기: ดำ" class="play" data-a="80865800a119" data-t="ดํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 담(→) 검다 · <span class="th" lang="th">ขาว⁠<button aria-label="발음 듣기: ขาว" class="play" data-a="a35ba0106268" data-t="ขาว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 카오(↗) 희다 · <span class="th" lang="th">แดง⁠<button aria-label="발음 듣기: แดง" class="play" data-a="7fbbc773855a" data-t="แดง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 댕(→) 빨갛다. <span class="th" lang="th">แล้ว⁠<button aria-label="발음 듣기: แล้ว" class="play" data-a="354ea34dd510" data-t="แล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는 '이미 ~했다'는 완료 표시다(33회).</p>
 <p><strong>④ 출력</strong></p>
 <ol>
-<li>바꿔 말하기: <span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>에 사이즈 3개, 색 3개를 넣어 묻는다.</li>
+<li>바꿔 말하기: <span class="th" lang="th">มี⁠<button aria-label="발음 듣기: มี" class="play" data-a="5e79e325bad4" data-t="มี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...<span class="th" lang="th">ไหม⁠<button aria-label="발음 듣기: ไหม" class="play" data-a="4a80f2d01629" data-t="ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>에 사이즈 3개, 색 3개를 넣어 묻는다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>역할극: 원하는 사이즈를 묻고, <span class="th" lang="th">หมดแล้ว⁠<button aria-label="발음 듣기: หมดแล้ว" class="play" data-a="13efb164659a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 듣고 다른 색이 있는지 다시 묻는다.</li>
+<li>역할극: 원하는 사이즈를 묻고, <span class="th" lang="th">หมดแล้ว⁠<button aria-label="발음 듣기: หมดแล้ว" class="play" data-a="13efb164659a" data-t="หมดแล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>를 듣고 다른 색이 있는지 다시 묻는다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">สินค้าหมด⁠<button aria-label="발음 듣기: สินค้าหมด" class="play" data-a="7ee8bbc0460d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(씬카 못, 품절) · <span class="th" lang="th">ไซส์⁠<button aria-label="발음 듣기: ไซส์" class="play" data-a="6e665b4d7a45" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> S M L</p>
+<p>읽기: <span class="th" lang="th">สินค้าหมด⁠<button aria-label="발음 듣기: สินค้าหมด" class="play" data-a="7ee8bbc0460d" data-t="สินค้าหมด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(씬카 못, 품절) · <span class="th" lang="th">ไซส์⁠<button aria-label="발음 듣기: ไซส์" class="play" data-a="6e665b4d7a45" data-t="ไซส์" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> S M L</p>
 <ol>
 <li>'큰 사이즈 있어요?'를 태국어로?</li>
-<li><span class="th" lang="th">หมดแล้ว⁠<button aria-label="발음 듣기: หมดแล้ว" class="play" data-a="13efb164659a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">เล็ก⁠<button aria-label="발음 듣기: เล็ก" class="play" data-a="998bc0c1ca45" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 성조와 이유는?</li>
+<li><span class="th" lang="th">หมดแล้ว⁠<button aria-label="발음 듣기: หมดแล้ว" class="play" data-a="13efb164659a" data-t="หมดแล้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เล็ก⁠<button aria-label="발음 듣기: เล็ก" class="play" data-a="998bc0c1ca45" data-t="เล็ก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 성조와 이유는?</li>
 <li>'흰색'을 태국어로?</li>
-<li><span class="th" lang="th">มีแต่⁠<button aria-label="발음 듣기: มีแต่" class="play" data-a="af08473588fb" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...의 뜻은?</li>
+<li><span class="th" lang="th">มีแต่⁠<button aria-label="발음 듣기: มีแต่" class="play" data-a="af08473588fb" data-t="มีแต่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">มีไซส์ใหญ่ไหมครับ/คะ⁠<button aria-label="발음 듣기: มีไซส์ใหญ่ไหมครับ/คะ" class="play" data-a="2cc504e40559" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 다 팔렸어요 3. 고성(↑), 저자음 + 짧은 모음 + ㄱ받침 4. <span class="th" lang="th">สีขาว⁠<button aria-label="발음 듣기: สีขาว" class="play" data-a="e84ce625f0d3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. ~만 있다</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">มีไซส์ใหญ่ไหมครับ/คะ⁠<button aria-label="발음 듣기: มีไซส์ใหญ่ไหมครับ/คะ" class="play" data-a="2cc504e40559" data-t="มีไซส์ใหญ่ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 다 팔렸어요 3. 고성(↑), 저자음 + 짧은 모음 + ㄱ받침 4. <span class="th" lang="th">สีขาว⁠<button aria-label="발음 듣기: สีขาว" class="play" data-a="e84ce625f0d3" data-t="สีขาว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. ~만 있다</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="17">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s16.html"><small>이전</small>제16회 · ~이다 เป็น / คือ, 부정 ไม่ใช่</a><a class="next" href="s18.html"><small>다음</small>제18회 · 편의점 계산대 응대 듣기 + 6주차 통합</a></nav>
 </article>

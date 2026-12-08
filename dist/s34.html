@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">เช็คบิลด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: เช็คบิลด้วยครับ/ค่ะ" class="play" data-a="ef0f6320adfe" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เช็คบิลด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: เช็คบิลด้วยครับ/ค่ะ" class="play" data-a="ef0f6320adfe" data-t="เช็คบิลด้วยครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>첵빈 두아이(↑→ ↘)</td>
 <td>계산해 주세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">เก็บเงินด้วย⁠<button aria-label="발음 듣기: เก็บเงินด้วย" class="play" data-a="f5cf7d776a0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">เก็บเงินด้วย⁠<button aria-label="발음 듣기: เก็บเงินด้วย" class="play" data-a="f5cf7d776a0e" data-t="เก็บเงินด้วย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>껩 응언 두아이(↓ → ↘)</td>
 <td>계산해 주세요(노점에서)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">แยกจ่ายได้ไหม⁠<button aria-label="발음 듣기: แยกจ่ายได้ไหม" class="play" data-a="3976b04d4a87" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แยกจ่ายได้ไหม⁠<button aria-label="발음 듣기: แยกจ่ายได้ไหม" class="play" data-a="3976b04d4a87" data-t="แยกจ่ายได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>얙 짜이 다이 마이(↘ ↓ ↘ ↗)</td>
 <td>따로 낼 수 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">จ่ายรวม⁠<button aria-label="발음 듣기: จ่ายรวม" class="play" data-a="89d165d2300c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">จ่ายรวม⁠<button aria-label="발음 듣기: จ่ายรวม" class="play" data-a="89d165d2300c" data-t="จ่ายรวม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>짜이 루암(↓ →)</td>
 <td>같이 낼게요</td>
 </tr>
@@ -183,22 +180,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ค่าอาหาร⁠<button aria-label="발음 듣기: ค่าอาหาร" class="play" data-a="6110d57b1caa" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ค่าอาหาร⁠<button aria-label="발음 듣기: ค่าอาหาร" class="play" data-a="6110d57b1caa" data-t="ค่าอาหาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>카 아한(↘ →↗)</td>
 <td>음식값</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ค่าบริการ⁠<button aria-label="발음 듣기: ค่าบริการ" class="play" data-a="a00f4be1b6ee" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ค่าบริการ⁠<button aria-label="발음 듣기: ค่าบริการ" class="play" data-a="a00f4be1b6ee" data-t="ค่าบริการ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>카버리깐(↘→↑→)</td>
 <td>봉사료(서비스 차지)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ภาษีมูลค่าเพิ่ม⁠<button aria-label="발음 듣기: ภาษีมูลค่าเพิ่ม" class="play" data-a="3d3b966f3104" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ภาษีมูลค่าเพิ่ม⁠<button aria-label="발음 듣기: ภาษีมูลค่าเพิ่ม" class="play" data-a="3d3b966f3104" data-t="ภาษีมูลค่าเพิ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>파씨문카펌(→↗→↘↘)</td>
 <td>부가가치세(VAT)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">รวมทั้งหมด⁠<button aria-label="발음 듣기: รวมทั้งหมด" class="play" data-a="5f2e3c302001" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">รวมทั้งหมด⁠<button aria-label="발음 듣기: รวมทั้งหมด" class="play" data-a="5f2e3c302001" data-t="รวมทั้งหมด" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>루암 탕못(→ ↑↓)</td>
 <td>총액</td>
 </tr>
@@ -212,15 +209,15 @@
 <li>역할극: 세 명이 식사한 뒤 계산을 요청하고 따로 낼 수 있는지 묻는다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 메뉴판의 ++ 표시 · <span class="th" lang="th">ราคารวม⁠<button aria-label="발음 듣기: ราคารวม" class="play" data-a="0d7b96f2eb14" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> VAT 이미 포함된 가격</p>
+<p>읽기: 메뉴판의 ++ 표시 · <span class="th" lang="th">ราคารวม⁠<button aria-label="발음 듣기: ราคารวม" class="play" data-a="0d7b96f2eb14" data-t="ราคารวม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> VAT 이미 포함된 가격</p>
 <ol>
 <li>'계산해 주세요'를 태국어로 두 가지?</li>
-<li><span class="th" lang="th">แยกจ่าย⁠<button aria-label="발음 듣기: แยกจ่าย" class="play" data-a="f10f01803829" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">ค่าบริการ⁠<button aria-label="발음 듣기: ค่าบริการ" class="play" data-a="a00f4be1b6ee" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">แยกจ่าย⁠<button aria-label="발음 듣기: แยกจ่าย" class="play" data-a="f10f01803829" data-t="แยกจ่าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ค่าบริการ⁠<button aria-label="발음 듣기: ค่าบริการ" class="play" data-a="a00f4be1b6ee" data-t="ค่าบริการ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
 <li>메뉴판의 ++는?</li>
 <li>'같이 낼게요'를 태국어로?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เช็คบิลด้วย⁠<button aria-label="발음 듣기: เช็คบิลด้วย" class="play" data-a="63e334dca187" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เก็บเงินด้วย⁠<button aria-label="발음 듣기: เก็บเงินด้วย" class="play" data-a="f5cf7d776a0e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 따로 내다 3. 봉사료 4. 봉사료와 VAT가 따로 붙는다 5. <span class="th" lang="th">จ่ายรวม⁠<button aria-label="발음 듣기: จ่ายรวม" class="play" data-a="89d165d2300c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">เช็คบิลด้วย⁠<button aria-label="발음 듣기: เช็คบิลด้วย" class="play" data-a="63e334dca187" data-t="เช็คบิลด้วย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เก็บเงินด้วย⁠<button aria-label="발음 듣기: เก็บเงินด้วย" class="play" data-a="f5cf7d776a0e" data-t="เก็บเงินด้วย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 따로 내다 3. 봉사료 4. 봉사료와 VAT가 따로 붙는다 5. <span class="th" lang="th">จ่ายรวม⁠<button aria-label="발음 듣기: จ่ายรวม" class="play" data-a="89d165d2300c" data-t="จ่ายรวม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="34">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s33.html"><small>이전</small>제33회 · 완료 แล้ว / 아직 ยัง + 11주차 통합</a><a class="next" href="s35.html"><small>다음</small>제35회 · 처음 보는 간판 단어 읽기 규칙</a></nav>
 </article>

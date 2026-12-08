@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ไปสยามเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ไปสยามเท่าไหร่ครับ/คะ" class="play" data-a="180e68a33ae8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไปสยามเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ไปสยามเท่าไหร่ครับ/คะ" class="play" data-a="180e68a33ae8" data-t="ไปสยามเท่าไหร่ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>빠이 싸얌 타오라이(→ ↓↗ ↘↓)</td>
 <td>시암까지 얼마예요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สามสิบบาทค่ะ⁠<button aria-label="발음 듣기: สามสิบบาทค่ะ" class="play" data-a="7d47e8b7c775" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สามสิบบาทค่ะ⁠<button aria-label="발음 듣기: สามสิบบาทค่ะ" class="play" data-a="7d47e8b7c775" data-t="สามสิบบาทค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쌈씹 밧(↗↓ ↓)</td>
 <td>30바트예요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตั๋วเที่ยวเดียวสองใบ⁠<button aria-label="발음 듣기: ตั๋วเที่ยวเดียวสองใบ" class="play" data-a="c0f4cca131d0" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตั๋วเที่ยวเดียวสองใบ⁠<button aria-label="발음 듣기: ตั๋วเที่ยวเดียวสองใบ" class="play" data-a="c0f4cca131d0" data-t="ตั๋วเที่ยวเดียวสองใบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뚜아 티아우 디아우 썽 바이(↗ ↘ → ↗ →)</td>
 <td>편도 표 두 장이요</td>
 </tr>
@@ -178,44 +175,44 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ค่าโดยสาร⁠<button aria-label="발음 듣기: ค่าโดยสาร" class="play" data-a="4c07e51bb1a9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ค่าโดยสาร⁠<button aria-label="발음 듣기: ค่าโดยสาร" class="play" data-a="4c07e51bb1a9" data-t="ค่าโดยสาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>카도이싼(↘→↗)</td>
 <td>요금(운임)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตั๋วเที่ยวเดียว⁠<button aria-label="발음 듣기: ตั๋วเที่ยวเดียว" class="play" data-a="746b3a0d34e7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตั๋วเที่ยวเดียว⁠<button aria-label="발음 듣기: ตั๋วเที่ยวเดียว" class="play" data-a="746b3a0d34e7" data-t="ตั๋วเที่ยวเดียว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뚜아 티아우 디아우(↗ ↘ →)</td>
 <td>편도 표(1회권)</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ผู้ใหญ่⁠<button aria-label="발음 듣기: ผู้ใหญ่" class="play" data-a="009e93d21b63" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เด็ก⁠<button aria-label="발음 듣기: เด็ก" class="play" data-a="ff9a904d372f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ผู้ใหญ่⁠<button aria-label="발음 듣기: ผู้ใหญ่" class="play" data-a="009e93d21b63" data-t="ผู้ใหญ่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เด็ก⁠<button aria-label="발음 듣기: เด็ก" class="play" data-a="ff9a904d372f" data-t="เด็ก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>푸야이 / 덱(↘↓ / ↓)</td>
 <td>어른 / 어린이</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">บัตรโดยสาร⁠<button aria-label="발음 듣기: บัตรโดยสาร" class="play" data-a="aedeaecd91e7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">บัตรโดยสาร⁠<button aria-label="발음 듣기: บัตรโดยสาร" class="play" data-a="aedeaecd91e7" data-t="บัตรโดยสาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>밧 도이싼(↓ →↗)</td>
 <td>교통카드</td>
 </tr>
 </tbody>
 </table></div>
-<p>'<span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 목적지 + <span class="th" lang="th">เท่าไหร่⁠<button aria-label="발음 듣기: เท่าไหร่" class="play" data-a="e8c762951b22" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'는 역·택시·배 어디서나 쓸 수 있다. 방콕 도시철도 요금은 거리에 따라 달라지니 답에서 숫자를 정확히 잡는다.</p>
+<p>'<span class="th" lang="th">ไป⁠<button aria-label="발음 듣기: ไป" class="play" data-a="ed56a62b357b" data-t="ไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> + 목적지 + <span class="th" lang="th">เท่าไหร่⁠<button aria-label="발음 듣기: เท่าไหร่" class="play" data-a="e8c762951b22" data-t="เท่าไหร่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>'는 역·택시·배 어디서나 쓸 수 있다. 방콕 도시철도 요금은 거리에 따라 달라지니 답에서 숫자를 정확히 잡는다.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
 <li>듣고 적기: 요금 대답 문장 5개를 듣고 금액만 적는다.</li>
 <li>섀도잉: 오늘 대화 3줄을 5회 따라 한다.</li>
-<li>역할극: 매표소에서 목적지와 인원을 말하고 표를 산다(분류사 <span class="th" lang="th">ใบ⁠<button aria-label="발음 듣기: ใบ" class="play" data-a="a88807c8b588" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, 21회).</li>
+<li>역할극: 매표소에서 목적지와 인원을 말하고 표를 산다(분류사 <span class="th" lang="th">ใบ⁠<button aria-label="발음 듣기: ใบ" class="play" data-a="a88807c8b588" data-t="ใบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>, 21회).</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">อัตราค่าโดยสาร⁠<button aria-label="발음 듣기: อัตราค่าโดยสาร" class="play" data-a="2af7ade2c613" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(앗뜨라 카도이싼, 요금표)</p>
+<p>읽기: <span class="th" lang="th">อัตราค่าโดยสาร⁠<button aria-label="발음 듣기: อัตราค่าโดยสาร" class="play" data-a="2af7ade2c613" data-t="อัตราค่าโดยสาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(앗뜨라 카도이싼, 요금표)</p>
 <ol>
 <li>'시암까지 얼마예요?'를 태국어로?</li>
-<li><span class="th" lang="th">ค่าโดยสาร⁠<button aria-label="발음 듣기: ค่าโดยสาร" class="play" data-a="4c07e51bb1a9" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ค่าโดยสาร⁠<button aria-label="발음 듣기: ค่าโดยสาร" class="play" data-a="4c07e51bb1a9" data-t="ค่าโดยสาร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>편도 표는?</li>
-<li><span class="th" lang="th">ผู้ใหญ่⁠<button aria-label="발음 듣기: ผู้ใหญ่" class="play" data-a="009e93d21b63" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ผู้ใหญ่⁠<button aria-label="발음 듣기: ผู้ใหญ่" class="play" data-a="009e93d21b63" data-t="ผู้ใหญ่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>표를 세는 분류사는?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ไปสยามเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ไปสยามเท่าไหร่ครับ/คะ" class="play" data-a="180e68a33ae8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 요금 3. <span class="th" lang="th">ตั๋วเที่ยวเดียว⁠<button aria-label="발음 듣기: ตั๋วเที่ยวเดียว" class="play" data-a="746b3a0d34e7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 어른 5. <span class="th" lang="th">ใบ⁠<button aria-label="발음 듣기: ใบ" class="play" data-a="a88807c8b588" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ไปสยามเท่าไหร่ครับ/คะ⁠<button aria-label="발음 듣기: ไปสยามเท่าไหร่ครับ/คะ" class="play" data-a="180e68a33ae8" data-t="ไปสยามเท่าไหร่ครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 요금 3. <span class="th" lang="th">ตั๋วเที่ยวเดียว⁠<button aria-label="발음 듣기: ตั๋วเที่ยวเดียว" class="play" data-a="746b3a0d34e7" data-t="ตั๋วเที่ยวเดียว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 4. 어른 5. <span class="th" lang="th">ใบ⁠<button aria-label="발음 듣기: ใบ" class="play" data-a="a88807c8b588" data-t="ใบ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="40">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s39.html"><small>이전</small>제39회 · 노선·환승 + 13주차 통합</a><a class="next" href="s41.html"><small>다음</small>제41회 · 방향·위치</a></nav>
 </article>

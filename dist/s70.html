@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">วันแรก⁠<button aria-label="발음 듣기: วันแรก" class="play" data-a="3a9f79c794e1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">วันสุดท้าย⁠<button aria-label="발음 듣기: วันสุดท้าย" class="play" data-a="ca58afe79c8d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">วันแรก⁠<button aria-label="발음 듣기: วันแรก" class="play" data-a="3a9f79c794e1" data-t="วันแรก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">วันสุดท้าย⁠<button aria-label="발음 듣기: วันสุดท้าย" class="play" data-a="ca58afe79c8d" data-t="วันสุดท้าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>완 랙 / 완쑷타이(→ ↘ / →↓↑)</td>
 <td>첫날 / 마지막 날</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตอนเช้า⁠<button aria-label="발음 듣기: ตอนเช้า" class="play" data-a="d9b8148fc6ca" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ตอนบ่าย⁠<button aria-label="발음 듣기: ตอนบ่าย" class="play" data-a="2b52766b25f2" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ตอนเย็น⁠<button aria-label="발음 듣기: ตอนเย็น" class="play" data-a="e7f00ee79915" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตอนเช้า⁠<button aria-label="발음 듣기: ตอนเช้า" class="play" data-a="d9b8148fc6ca" data-t="ตอนเช้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ตอนบ่าย⁠<button aria-label="발음 듣기: ตอนบ่าย" class="play" data-a="2b52766b25f2" data-t="ตอนบ่าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ตอนเย็น⁠<button aria-label="발음 듣기: ตอนเย็น" class="play" data-a="e7f00ee79915" data-t="ตอนเย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>떤차오 / 떤바이 / 떤옌(→↑ / →↓ / →→)</td>
 <td>아침 / 오후 / 저녁</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">พรุ่งนี้จะไป⁠<button aria-label="발음 듣기: พรุ่งนี้จะไป" class="play" data-a="03c6391373b1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...</td>
+<td><span class="th" lang="th">พรุ่งนี้จะไป⁠<button aria-label="발음 듣기: พรุ่งนี้จะไป" class="play" data-a="03c6391373b1" data-t="พรุ่งนี้จะไป" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...</td>
 <td>프룽니 짜 빠이 …(↘↑ ↓ →)</td>
 <td>내일 ~에 갈 거예요</td>
 </tr>
@@ -212,15 +209,15 @@
 <li>녹음: 첫날 장면을 대본 없이 말해 본다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 투어 일정표 <span class="th" lang="th">วันที่⁠<button aria-label="발음 듣기: วันที่" class="play" data-a="4ac5b419712b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 · 08.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. <span class="th" lang="th">รับที่โรงแรม⁠<button aria-label="발음 듣기: รับที่โรงแรม" class="play" data-a="c3e6ac5b7021" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(호텔 픽업)</p>
+<p>읽기: 투어 일정표 <span class="th" lang="th">วันที่⁠<button aria-label="발음 듣기: วันที่" class="play" data-a="4ac5b419712b" data-t="วันที่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 1 · 08.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>. <span class="th" lang="th">รับที่โรงแรม⁠<button aria-label="발음 듣기: รับที่โรงแรม" class="play" data-a="c3e6ac5b7021" data-t="รับที่โรงแรม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(호텔 픽업)</p>
 <ol>
 <li>'첫날'은 태국어로?</li>
-<li><span class="th" lang="th">ตอนเย็น⁠<button aria-label="발음 듣기: ตอนเย็น" class="play" data-a="e7f00ee79915" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">รับที่โรงแรม⁠<button aria-label="발음 듣기: รับที่โรงแรม" class="play" data-a="c3e6ac5b7021" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
-<li><span class="th" lang="th">วันสุดท้าย⁠<button aria-label="발음 듣기: วันสุดท้าย" class="play" data-a="ca58afe79c8d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">ตอนเย็น⁠<button aria-label="발음 듣기: ตอนเย็น" class="play" data-a="e7f00ee79915" data-t="ตอนเย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">รับที่โรงแรม⁠<button aria-label="발음 듣기: รับที่โรงแรม" class="play" data-a="c3e6ac5b7021" data-t="รับที่โรงแรม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>은?</li>
+<li><span class="th" lang="th">วันสุดท้าย⁠<button aria-label="발음 듣기: วันสุดท้าย" class="play" data-a="ca58afe79c8d" data-t="วันสุดท้าย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
 <li>장면 하나에 핵심 문장을 몇 개 적는가?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">วันแรก⁠<button aria-label="발음 듣기: วันแรก" class="play" data-a="3a9f79c794e1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 저녁 3. 호텔 픽업 4. 마지막 날 5. 3개</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">วันแรก⁠<button aria-label="발음 듣기: วันแรก" class="play" data-a="3a9f79c794e1" data-t="วันแรก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 저녁 3. 호텔 픽업 4. 마지막 날 5. 3개</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="70">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s69.html"><small>이전</small>제69회 · 맞장구와 대화 잇기 + 23주차 통합</a><a class="next" href="s71.html"><small>다음</small>제71회 · 리허설 1: 출국과 도착</a></nav>
 </article>

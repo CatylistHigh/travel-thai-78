@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ชาเย็นหวานน้อยครับ/ค่ะ⁠<button aria-label="발음 듣기: ชาเย็นหวานน้อยครับ/ค่ะ" class="play" data-a="21e05c3805f8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ชาเย็นหวานน้อยครับ/ค่ะ⁠<button aria-label="발음 듣기: ชาเย็นหวานน้อยครับ/ค่ะ" class="play" data-a="21e05c3805f8" data-t="ชาเย็นหวานน้อยครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>차옌 완 너이(→→ ↗ ↑)</td>
 <td>타이 아이스티, 덜 달게요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่ใส่น้ำแข็ง⁠<button aria-label="발음 듣기: ไม่ใส่น้ำแข็ง" class="play" data-a="81bb7438bc1a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่ใส่น้ำแข็ง⁠<button aria-label="발음 듣기: ไม่ใส่น้ำแข็ง" class="play" data-a="81bb7438bc1a" data-t="ไม่ใส่น้ําแข็ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 싸이 남캥(↘ ↓ ↑↗)</td>
 <td>얼음 넣지 마세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">แก้วใหญ่⁠<button aria-label="발음 듣기: แก้วใหญ่" class="play" data-a="85427d2c2e25" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">แก้วใหญ่⁠<button aria-label="발음 듣기: แก้วใหญ่" class="play" data-a="85427d2c2e25" data-t="แก้วใหญ่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>깨우 야이(↘ ↓)</td>
 <td>큰 컵으로요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่หวาน⁠<button aria-label="발음 듣기: ไม่หวาน" class="play" data-a="e8f2e8d0d8de" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่หวาน⁠<button aria-label="발음 듣기: ไม่หวาน" class="play" data-a="e8f2e8d0d8de" data-t="ไม่หวาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 완(↘ ↗)</td>
 <td>달지 않게(무가당)</td>
 </tr>
@@ -185,43 +182,43 @@
 <tbody>
 <tr>
 <td>달지 않게</td>
-<td><span class="th" lang="th">ไม่หวาน⁠<button aria-label="발음 듣기: ไม่หวาน" class="play" data-a="e8f2e8d0d8de" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่หวาน⁠<button aria-label="발음 듣기: ไม่หวาน" class="play" data-a="e8f2e8d0d8de" data-t="ไม่หวาน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이 완(↘ ↗)</td>
 </tr>
 <tr>
 <td>조금만 달게</td>
-<td><span class="th" lang="th">หวานน้อย⁠<button aria-label="발음 듣기: หวานน้อย" class="play" data-a="7b38af7aa630" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หวานน้อย⁠<button aria-label="발음 듣기: หวานน้อย" class="play" data-a="7b38af7aa630" data-t="หวานน้อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>완 너이(↗ ↑)</td>
 </tr>
 <tr>
 <td>보통</td>
-<td><span class="th" lang="th">หวานปกติ⁠<button aria-label="발음 듣기: หวานปกติ" class="play" data-a="3d7cea48f64e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หวานปกติ⁠<button aria-label="발음 듣기: หวานปกติ" class="play" data-a="3d7cea48f64e" data-t="หวานปกติ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>완 뽁까띠(↗ ↓↓↓)</td>
 </tr>
 <tr>
 <td>더 달게</td>
-<td><span class="th" lang="th">หวานมาก⁠<button aria-label="발음 듣기: หวานมาก" class="play" data-a="5e29f92621c5" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หวานมาก⁠<button aria-label="발음 듣기: หวานมาก" class="play" data-a="5e29f92621c5" data-t="หวานมาก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>완 막(↗ ↘)</td>
 </tr>
 </tbody>
 </table></div>
-<p>음료: <span class="th" lang="th">ชาเย็น⁠<button aria-label="발음 듣기: ชาเย็น" class="play" data-a="adacb9acf4b8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 차옌 타이 아이스티 · <span class="th" lang="th">กาแฟเย็น⁠<button aria-label="발음 듣기: กาแฟเย็น" class="play" data-a="f0c11daaf20b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 까패옌 아이스커피 · <span class="th" lang="th">ชาเขียว⁠<button aria-label="발음 듣기: ชาเขียว" class="play" data-a="ba1dc055a842" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 차키얀 녹차 · <span class="th" lang="th">น้ำเปล่า⁠<button aria-label="발음 듣기: น้ำเปล่า" class="play" data-a="aeafd6a88284" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 남플라오 생수. <span class="th" lang="th">เย็น⁠<button aria-label="발음 듣기: เย็น" class="play" data-a="e80f54ef8a77" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(옌)은 '차갑다', <span class="th" lang="th">ร้อน⁠<button aria-label="발음 듣기: ร้อน" class="play" data-a="06a82846fd8b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(런 ↑)은 '뜨겁다'.</p>
+<p>음료: <span class="th" lang="th">ชาเย็น⁠<button aria-label="발음 듣기: ชาเย็น" class="play" data-a="adacb9acf4b8" data-t="ชาเย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 차옌 타이 아이스티 · <span class="th" lang="th">กาแฟเย็น⁠<button aria-label="발음 듣기: กาแฟเย็น" class="play" data-a="f0c11daaf20b" data-t="กาแฟเย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 까패옌 아이스커피 · <span class="th" lang="th">ชาเขียว⁠<button aria-label="발음 듣기: ชาเขียว" class="play" data-a="ba1dc055a842" data-t="ชาเขียว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 차키얀 녹차 · <span class="th" lang="th">น้ำเปล่า⁠<button aria-label="발음 듣기: น้ำเปล่า" class="play" data-a="aeafd6a88284" data-t="น้ําเปล่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 남플라오 생수. <span class="th" lang="th">เย็น⁠<button aria-label="발음 듣기: เย็น" class="play" data-a="e80f54ef8a77" data-t="เย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(옌)은 '차갑다', <span class="th" lang="th">ร้อน⁠<button aria-label="발음 듣기: ร้อน" class="play" data-a="06a82846fd8b" data-t="ร้อน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(런 ↑)은 '뜨겁다'.</p>
 <p><strong>④ 출력</strong></p>
 <ol>
 <li>바꿔 말하기: 음료 4개 × 당도 4단계를 조합해 주문한다.</li>
 <li>섀도잉: 오늘 대화 4줄을 5회 따라 한다.</li>
-<li>역할극: 두 명의 음료를 각각 다른 당도·얼음·크기로 주문하고 분류사(<span class="th" lang="th">แก้ว⁠<button aria-label="발음 듣기: แก้ว" class="play" data-a="9b621855aef8" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)를 붙인다.</li>
+<li>역할극: 두 명의 음료를 각각 다른 당도·얼음·크기로 주문하고 분류사(<span class="th" lang="th">แก้ว⁠<button aria-label="발음 듣기: แก้ว" class="play" data-a="9b621855aef8" data-t="แก้ว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>)를 붙인다.</li>
 </ol>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: 카페 메뉴의 <span class="th" lang="th">ร้อน⁠<button aria-label="발음 듣기: ร้อน" class="play" data-a="06a82846fd8b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เย็น⁠<button aria-label="발음 듣기: เย็น" class="play" data-a="e80f54ef8a77" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ปั่น⁠<button aria-label="발음 듣기: ปั่น" class="play" data-a="6ae525c5262a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(빤, 스무디) · <span class="th" lang="th">เมนูแนะนำ⁠<button aria-label="발음 듣기: เมนูแนะนำ" class="play" data-a="2d6812dc8045" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(메누 내남, 추천 메뉴)</p>
+<p>읽기: 카페 메뉴의 <span class="th" lang="th">ร้อน⁠<button aria-label="발음 듣기: ร้อน" class="play" data-a="06a82846fd8b" data-t="ร้อน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">เย็น⁠<button aria-label="발음 듣기: เย็น" class="play" data-a="e80f54ef8a77" data-t="เย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> / <span class="th" lang="th">ปั่น⁠<button aria-label="발음 듣기: ปั่น" class="play" data-a="6ae525c5262a" data-t="ปั่น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(빤, 스무디) · <span class="th" lang="th">เมนูแนะนำ⁠<button aria-label="발음 듣기: เมนูแนะนำ" class="play" data-a="2d6812dc8045" data-t="เมนูแนะนํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(메누 내남, 추천 메뉴)</p>
 <ol>
 <li>'덜 달게요'를 태국어로?</li>
 <li>'얼음 넣지 마세요'를 태국어로?</li>
-<li><span class="th" lang="th">เย็น⁠<button aria-label="발음 듣기: เย็น" class="play" data-a="e80f54ef8a77" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>과 <span class="th" lang="th">ร้อน⁠<button aria-label="발음 듣기: ร้อน" class="play" data-a="06a82846fd8b" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">น้ำเปล่า⁠<button aria-label="발음 듣기: น้ำเปล่า" class="play" data-a="aeafd6a88284" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
-<li><span class="th" lang="th">เมนูแนะนำ⁠<button aria-label="발음 듣기: เมนูแนะนำ" class="play" data-a="2d6812dc8045" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">เย็น⁠<button aria-label="발음 듣기: เย็น" class="play" data-a="e80f54ef8a77" data-t="เย็น" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>과 <span class="th" lang="th">ร้อน⁠<button aria-label="발음 듣기: ร้อน" class="play" data-a="06a82846fd8b" data-t="ร้อน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">น้ำเปล่า⁠<button aria-label="발음 듣기: น้ำเปล่า" class="play" data-a="aeafd6a88284" data-t="น้ําเปล่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">เมนูแนะนำ⁠<button aria-label="발음 듣기: เมนูแนะนำ" class="play" data-a="2d6812dc8045" data-t="เมนูแนะนํา" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">หวานน้อยครับ/ค่ะ⁠<button aria-label="발음 듣기: หวานน้อยครับ/ค่ะ" class="play" data-a="b19cc90af748" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">ไม่ใส่น้ำแข็ง⁠<button aria-label="발음 듣기: ไม่ใส่น้ำแข็ง" class="play" data-a="81bb7438bc1a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 차갑다 / 뜨겁다 4. 생수 5. 추천 메뉴</p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">หวานน้อยครับ/ค่ะ⁠<button aria-label="발음 듣기: หวานน้อยครับ/ค่ะ" class="play" data-a="b19cc90af748" data-t="หวานน้อยครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. <span class="th" lang="th">ไม่ใส่น้ำแข็ง⁠<button aria-label="발음 듣기: ไม่ใส่น้ำแข็ง" class="play" data-a="81bb7438bc1a" data-t="ไม่ใส่น้ําแข็ง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 3. 차갑다 / 뜨겁다 4. 생수 5. 추천 메뉴</p>
 <div class="done-row"><button class="done-btn" type="button" data-done="31">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s30.html"><small>이전</small>제30회 · 노점·푸드코트 + 10주차 통합</a><a class="next" href="s32.html"><small>다음</small>제32회 · 제안하기 ...กันไหม</a></nav>
 </article>

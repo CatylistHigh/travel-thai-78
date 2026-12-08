@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ" class="play" data-a="6169e44133be" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ" class="play" data-a="6169e44133be" data-t="ขอแบบฟอร์มคืนภาษีด้วยครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>커 뱁펌 큰 파씨 두아이(↗ ↓→ → →↗ ↘)</td>
 <td>세금 환급 서류 주세요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ต้องใช้พาสปอร์ตไหม⁠<button aria-label="발음 듣기: ต้องใช้พาสปอร์ตไหม" class="play" data-a="35ab72826f81" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ต้องใช้พาสปอร์ตไหม⁠<button aria-label="발음 듣기: ต้องใช้พาสปอร์ตไหม" class="play" data-a="35ab72826f81" data-t="ต้องใช้พาสปอร์ตไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>떵 차이 팟뻣 마이(↘ ↑ ↘↓ ↗)</td>
 <td>여권이 필요해요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" data-t="ลดได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>롯 다이 마이(↑ ↘ ↗)</td>
 <td>깎아 줄 수 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ซื้อสองชิ้นลดไหม⁠<button aria-label="발음 듣기: ซื้อสองชิ้นลดไหม" class="play" data-a="f8d3fcbe33e6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ซื้อสองชิ้นลดไหม⁠<button aria-label="발음 듣기: ซื้อสองชิ้นลดไหม" class="play" data-a="f8d3fcbe33e6" data-t="ซื้อสองชิ้นลดไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쓰 썽 친 롯 마이(↑ ↗ ↑ ↑ ↗)</td>
 <td>두 개 사면 깎아 줘요?</td>
 </tr>
@@ -185,37 +182,37 @@
 <tr>
 <td>1</td>
 <td>VAT REFUND FOR TOURISTS 표지가 있는 가게에서 산다</td>
-<td><span class="th" lang="th">ภาษีมูลค่าเพิ่ม⁠<button aria-label="발음 듣기: ภาษีมูลค่าเพิ่ม" class="play" data-a="3d3b966f3104" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(부가가치세)</td>
+<td><span class="th" lang="th">ภาษีมูลค่าเพิ่ม⁠<button aria-label="발음 듣기: ภาษีมูลค่าเพิ่ม" class="play" data-a="3d3b966f3104" data-t="ภาษีมูลค่าเพิ่ม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(부가가치세)</td>
 </tr>
 <tr>
 <td>2</td>
 <td>한 가게에서 하루 2,000바트 이상이면 여권을 보여 주고 서류(P.P.10)를 받는다</td>
-<td><span class="th" lang="th">แบบ ภ⁠<button aria-label="발음 듣기: แบบ ภ" class="play" data-a="38c0da39396c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.<span class="th" lang="th">พ⁠<button aria-label="발음 듣기: พ" class="play" data-a="54434e58e349" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.10</td>
+<td><span class="th" lang="th">แบบ ภ⁠<button aria-label="발음 듣기: แบบ ภ" class="play" data-a="38c0da39396c" data-t="แบบ ภ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.<span class="th" lang="th">พ⁠<button aria-label="발음 듣기: พ" class="play" data-a="54434e58e349" data-t="พอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.10</td>
 </tr>
 <tr>
 <td>3</td>
 <td>출국 공항에서 짐 부치기 전에 세관 확인을 받는다</td>
-<td><span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" data-t="ศุลกากร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>4</td>
 <td>출국 심사 뒤 환급 창구에서 돈을 받는다</td>
-<td><span class="th" lang="th">คืนภาษี⁠<button aria-label="발음 듣기: คืนภาษี" class="play" data-a="8bd5396baded" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">คืนภาษี⁠<button aria-label="발음 듣기: คืนภาษี" class="play" data-a="8bd5396baded" data-t="คืนภาษี" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 </tbody>
 </table></div>
 <p>태국 부가세율은 7%이며, 환급 수수료를 빼고 돌려받는다. 최소 금액과 절차는 바뀔 수 있으니 출발 전에 태국 국세청 안내를 다시 본다.</p>
 <p><strong>④ 출력</strong>: 시장 장면(흥정 → 두 개 사면 할인 → 현금 결제)과 백화점 장면(사이즈 → 결제 → 환급 서류 요청)을 각각 2분씩 연기한다.</p>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: VAT REFUND FOR TOURISTS · <span class="th" lang="th">คืนภาษีนักท่องเที่ยว⁠<button aria-label="발음 듣기: คืนภาษีนักท่องเที่ยว" class="play" data-a="2e2655f01b2c" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p>읽기: VAT REFUND FOR TOURISTS · <span class="th" lang="th">คืนภาษีนักท่องเที่ยว⁠<button aria-label="발음 듣기: คืนภาษีนักท่องเที่ยว" class="play" data-a="2e2655f01b2c" data-t="คืนภาษีนักท่องเที่ยว" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <ol>
 <li>'세금 환급 서류 주세요'를 태국어로?</li>
 <li>태국 부가세율은?</li>
 <li>환급 서류를 받으려면 한 가게에서 하루 얼마 이상 사야 하는가?</li>
-<li><span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">ศุลกากร⁠<button aria-label="발음 듣기: ศุลกากร" class="play" data-a="821bb1d15295" data-t="ศุลกากร" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
 <li>'깎아 줄 수 있어요?'를 태국어로?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ" class="play" data-a="6169e44133be" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 7% 3. 2,000바트 4. 세관 5. <span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ⁠<button aria-label="발음 듣기: ขอแบบฟอร์มคืนภาษีด้วยครับ/ค่ะ" class="play" data-a="6169e44133be" data-t="ขอแบบฟอร์มคืนภาษีด้วยครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 7% 3. 2,000바트 4. 세관 5. <span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" data-t="ลดได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="74">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s73.html"><small>이전</small>제73회 · 리허설 3: 식당과 노점</a><a class="next" href="s75.html"><small>다음</small>제75회 · 리허설 5: 관광과 문제 해결 + 25주차 통합</a></nav>
 </article>

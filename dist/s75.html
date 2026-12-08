@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,17 +148,17 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ฝนตก ไปพิพิธภัณฑ์ดีกว่า⁠<button aria-label="발음 듣기: ฝนตก ไปพิพิธภัณฑ์ดีกว่า" class="play" data-a="205246dbe41e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ฝนตก ไปพิพิธภัณฑ์ดีกว่า⁠<button aria-label="발음 듣기: ฝนตก ไปพิพิธภัณฑ์ดีกว่า" class="play" data-a="205246dbe41e" data-t="ฝนตก ไปพิพิธภัณฑ์ดีกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>폰똑, 빠이 피핏타판 디꽈(↗↓, → ↑↑↑→ →↓)</td>
 <td>비가 오니 박물관 가는 게 낫겠어요</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ตั๋วนี้ใช้ได้ถึงกี่โมง⁠<button aria-label="발음 듣기: ตั๋วนี้ใช้ได้ถึงกี่โมง" class="play" data-a="1395b5fb88d7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ตั๋วนี้ใช้ได้ถึงกี่โมง⁠<button aria-label="발음 듣기: ตั๋วนี้ใช้ได้ถึงกี่โมง" class="play" data-a="1395b5fb88d7" data-t="ตั๋วนี้ใช้ได้ถึงกี่โมง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>뚜아 니 차이다이 틍 끼 몽(↗ ↑ ↑↘ ↗ ↓ →)</td>
 <td>이 표는 몇 시까지 써요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">หลงทาง ช่วยดูแผนที่หน่อย⁠<button aria-label="발음 듣기: หลงทาง ช่วยดูแผนที่หน่อย" class="play" data-a="41fc138ea3d7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หลงทาง ช่วยดูแผนที่หน่อย⁠<button aria-label="발음 듣기: หลงทาง ช่วยดูแผนที่หน่อย" class="play" data-a="41fc138ea3d7" data-t="หลงทาง ช่วยดูแผนที่หน่อย" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>롱탕, 추아이 두 패앤티 너이(↗→, ↘ → ↗↘ ↓)</td>
 <td>길을 잃었어요, 지도 좀 봐 주세요</td>
 </tr>
@@ -206,15 +203,15 @@
 </table></div>
 <p><strong>④ 출력 – 25주차 통합</strong>: 카드 다섯 장면을 순서대로 10분 안에 연기한다. 돌발 카드는 동행자가 아무 때나 끼워 넣는다. 녹음하고 막힌 곳을 76회 약점 목록에 적는다.</p>
 <p><strong>⑤ 실물 읽기 + 자가 퀴즈</strong></p>
-<p>읽기: <span class="th" lang="th">พิพิธภัณฑ์⁠<button aria-label="발음 듣기: พิพิธภัณฑ์" class="play" data-a="1c8010cab7e1" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(박물관) · <span class="th" lang="th">แผนที่⁠<button aria-label="발음 듣기: แผนที่" class="play" data-a="e52fb3e21f3a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(지도) · <span class="th" lang="th">คุณอยู่ที่นี่⁠<button aria-label="발음 듣기: คุณอยู่ที่นี่" class="play" data-a="28137b7cfc76" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(현재 위치)</p>
+<p>읽기: <span class="th" lang="th">พิพิธภัณฑ์⁠<button aria-label="발음 듣기: พิพิธภัณฑ์" class="play" data-a="1c8010cab7e1" data-t="พิพิธภัณฑ์" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(박물관) · <span class="th" lang="th">แผนที่⁠<button aria-label="발음 듣기: แผนที่" class="play" data-a="e52fb3e21f3a" data-t="แผนที่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(지도) · <span class="th" lang="th">คุณอยู่ที่นี่⁠<button aria-label="발음 듣기: คุณอยู่ที่นี่" class="play" data-a="28137b7cfc76" data-t="คุณอยู่ที่นี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>(현재 위치)</p>
 <ol>
 <li>'길을 잃었어요'를 태국어로?</li>
-<li><span class="th" lang="th">ดีกว่า⁠<button aria-label="발음 듣기: ดีกว่า" class="play" data-a="8c78351cf8e3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
-<li><span class="th" lang="th">คุณอยู่ที่นี่⁠<button aria-label="발음 듣기: คุณอยู่ที่นี่" class="play" data-a="28137b7cfc76" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
+<li><span class="th" lang="th">ดีกว่า⁠<button aria-label="발음 듣기: ดีกว่า" class="play" data-a="8c78351cf8e3" data-t="ดีกว่า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">คุณอยู่ที่นี่⁠<button aria-label="발음 듣기: คุณอยู่ที่นี่" class="play" data-a="28137b7cfc76" data-t="คุณอยู่ที่นี่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>는?</li>
 <li>비 오는 날 일정을 바꿀 때 쓰는 이유 표현은?</li>
 <li>복통이 나면 쓰는 표현은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">หลงทาง⁠<button aria-label="발음 듣기: หลงทาง" class="play" data-a="2dfc1b5cea11" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 더 낫다 3. 현재 위치 4. <span class="th" lang="th">เพราะฝนตก⁠<button aria-label="발음 듣기: เพราะฝนตก" class="play" data-a="55750b80c200" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. <span class="th" lang="th">ปวดท้อง⁠<button aria-label="발음 듣기: ปวดท้อง" class="play" data-a="a23225d3b731" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">หลงทาง⁠<button aria-label="발음 듣기: หลงทาง" class="play" data-a="2dfc1b5cea11" data-t="หลงทาง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 더 낫다 3. 현재 위치 4. <span class="th" lang="th">เพราะฝนตก⁠<button aria-label="발음 듣기: เพราะฝนตก" class="play" data-a="55750b80c200" data-t="เพราะฝนตก" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 5. <span class="th" lang="th">ปวดท้อง⁠<button aria-label="발음 듣기: ปวดท้อง" class="play" data-a="a23225d3b731" data-t="ปวดท้อง" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="75">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s74.html"><small>이전</small>제74회 · 리허설 4: 쇼핑과 VAT 환급</a><a class="next" href="s76.html"><small>다음</small>제76회 · 약점 보완</a></nav>
 </article>

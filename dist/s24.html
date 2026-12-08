@@ -20,10 +20,6 @@
   <button class="menu" id="menuBtn" type="button" aria-label="목차 열기" aria-controls="side" aria-expanded="false">
     <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
   <a class="brand" href="index.html"><span class="seal" aria-hidden="true">ก</span><span class="brand-t">6개월 여행 태국어</span></a>
-  <div class="voice" role="group" aria-label="음성">
-    <button type="button" data-voice="device" title="기기에 설치된 태국어 음성(성조 정확)">기기<span class="lg"> 음성</span></button>
-    <button type="button" data-voice="file" title="미리 만든 합성음 파일(성조가 틀릴 수 있음)">파일</button>
-  </div>
   <div class="speed" role="group" aria-label="재생 속도">
     <span class="speed-l">속도</span>
     <button type="button" data-rate="0.7">느리게</button>
@@ -31,6 +27,7 @@
     <button type="button" data-rate="1">보통</button>
   </div>
 </header>
+<div class="novoice" id="novoice" hidden>이 기기에서는 태국어 음성을 찾지 못해 발음을 들을 수 없습니다. <a href="about.html#voice">태국어 음성 설치 방법</a></div>
 <div class="layout">
 <nav class="side" id="side" aria-label="교재 목차"><div class="side-inner">
 <a class="side-link" href="index.html">홈</a>
@@ -151,22 +148,22 @@
 </thead>
 <tbody>
 <tr>
-<td><span class="th" lang="th">ลดได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ลดได้ไหมครับ/คะ" class="play" data-a="6c6dfb40c372" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ลดได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ลดได้ไหมครับ/คะ" class="play" data-a="6c6dfb40c372" data-t="ลดได้ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>롯 다이 마이(↑ ↘ ↗)</td>
 <td>깎아 주실 수 있어요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">สามร้อยได้ไหม⁠<button aria-label="발음 듣기: สามร้อยได้ไหม" class="play" data-a="8550543dce25" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สามร้อยได้ไหม⁠<button aria-label="발음 듣기: สามร้อยได้ไหม" class="play" data-a="8550543dce25" data-t="สามร้อยได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>쌈 러이 다이 마이(↗ ↑ ↘ ↗)</td>
 <td>300바트 돼요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ถ้าซื้อสองอัน ลดได้ไหม⁠<button aria-label="발음 듣기: ถ้าซื้อสองอัน ลดได้ไหม" class="play" data-a="a43ebab60bd7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ถ้าซื้อสองอัน ลดได้ไหม⁠<button aria-label="발음 듣기: ถ้าซื้อสองอัน ลดได้ไหม" class="play" data-a="a43ebab60bd7" data-t="ถ้าซื้อสองอัน ลดได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>타 쓰 썽 안 롯 다이 마이(↘ ↑ ↗ → ↑ ↘ ↗)</td>
 <td>두 개 사면 깎아 줘요?</td>
 </tr>
 <tr>
-<td><span class="th" lang="th">ไม่เป็นไรครับ/ค่ะ ขอบคุณ⁠<button aria-label="발음 듣기: ไม่เป็นไรครับ/ค่ะ ขอบคุณ" class="play" data-a="081ff6234b15" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ไม่เป็นไรครับ/ค่ะ ขอบคุณ⁠<button aria-label="발음 듣기: ไม่เป็นไรครับ/ค่ะ ขอบคุณ" class="play" data-a="081ff6234b15" data-t="ไม่เป็นไรครับ ขอบคุณ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 <td>마이뻰라이, 컵쿤(↘→→, ↓→)</td>
 <td>괜찮아요, 고마워요(사양하고 떠날 때)</td>
 </tr>
@@ -176,8 +173,8 @@
 <ul>
 <li>흥정은 웃으며 짧게 한다. 처음 부른 값의 10–20% 정도를 깎는 것이 보통이다.</li>
 <li>정찰제 가게(쇼핑몰, 편의점)에서는 흥정하지 않는다.</li>
-<li>거절당하면 <span class="th" lang="th">ไม่เป็นไร ขอบคุณ⁠<button aria-label="발음 듣기: ไม่เป็นไร ขอบคุณ" class="play" data-a="5491abedc862" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 부드럽게 끝낸다.</li>
-<li><span class="th" lang="th">ถ้า⁠<button aria-label="발음 듣기: ถ้า" class="play" data-a="4b82a1bc78b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...는 '만약 ~하면'이다.</li>
+<li>거절당하면 <span class="th" lang="th">ไม่เป็นไร ขอบคุณ⁠<button aria-label="발음 듣기: ไม่เป็นไร ขอบคุณ" class="play" data-a="5491abedc862" data-t="ไม่เป็นไร ขอบคุณ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>으로 부드럽게 끝낸다.</li>
+<li><span class="th" lang="th">ถ้า⁠<button aria-label="발음 듣기: ถ้า" class="play" data-a="4b82a1bc78b3" data-t="ถ้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>...는 '만약 ~하면'이다.</li>
 </ul>
 <p><strong>VAT 환급 표지</strong>: 쇼핑몰 등에서 VAT REFUND FOR TOURISTS 표지가 붙은 가게에서는 관광객이 부가가치세(7%) 일부를 돌려받을 수 있다. 같은 가게에서 같은 날 2,000바트 이상 사면 여권을 보여 주고 환급 신청서(P.P.10)를 받는다. 조건은 바뀔 수 있으니 출국 전에 다시 확인한다(74회).</p>
 <p><strong>④ 출력 – 2단계 통합 역할극: 야시장</strong></p>
@@ -192,28 +189,28 @@
 <tbody>
 <tr>
 <td>1</td>
-<td><span class="th" lang="th">สวัสดีค่ะ⁠<button aria-label="발음 듣기: สวัสดีค่ะ" class="play" data-a="8bb5cd7fbc00" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">นี่อะไรครับ/คะ⁠<button aria-label="발음 듣기: นี่อะไรครับ/คะ" class="play" data-a="db8d5f3d20a6" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สวัสดีค่ะ⁠<button aria-label="발음 듣기: สวัสดีค่ะ" class="play" data-a="8bb5cd7fbc00" data-t="สวัสดีค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">นี่อะไรครับ/คะ⁠<button aria-label="발음 듣기: นี่อะไรครับ/คะ" class="play" data-a="db8d5f3d20a6" data-t="นี่อะไรครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>2</td>
 <td>(물건 이름)</td>
-<td><span class="th" lang="th">อันนี้เท่าไหร่⁠<button aria-label="발음 듣기: อันนี้เท่าไหร่" class="play" data-a="8ceb4e56e02d" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">อันนี้เท่าไหร่⁠<button aria-label="발음 듣기: อันนี้เท่าไหร่" class="play" data-a="8ceb4e56e02d" data-t="อันนี้เท่าไหร่" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>3</td>
-<td><span class="th" lang="th">สี่ร้อยบาทค่ะ⁠<button aria-label="발음 듣기: สี่ร้อยบาทค่ะ" class="play" data-a="c176fc1e11db" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สี่ร้อยบาทค่ะ⁠<button aria-label="발음 듣기: สี่ร้อยบาทค่ะ" class="play" data-a="c176fc1e11db" data-t="สี่ร้อยบาทค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ลดได้ไหม⁠<button aria-label="발음 듣기: ลดได้ไหม" class="play" data-a="8b9304dab318" data-t="ลดได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>4</td>
-<td><span class="th" lang="th">สามร้อยห้าสิบค่ะ⁠<button aria-label="발음 듣기: สามร้อยห้าสิบค่ะ" class="play" data-a="6bd53a5f652e" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">ถ้าซื้อสองอัน ลดได้ไหม⁠<button aria-label="발음 듣기: ถ้าซื้อสองอัน ลดได้ไหม" class="play" data-a="a43ebab60bd7" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">สามร้อยห้าสิบค่ะ⁠<button aria-label="발음 듣기: สามร้อยห้าสิบค่ะ" class="play" data-a="6bd53a5f652e" data-t="สามร้อยห้าสิบค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">ถ้าซื้อสองอัน ลดได้ไหม⁠<button aria-label="발음 듣기: ถ้าซื้อสองอัน ลดได้ไหม" class="play" data-a="a43ebab60bd7" data-t="ถ้าซื้อสองอัน ลดได้ไหม" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 <tr>
 <td>5</td>
-<td><span class="th" lang="th">หกร้อยค่ะ⁠<button aria-label="발음 듣기: หกร้อยค่ะ" class="play" data-a="4352caa1f75a" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
-<td><span class="th" lang="th">โอเค เอาสองอัน⁠<button aria-label="발음 듣기: โอเค เอาสองอัน" class="play" data-a="5a8040578859" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">หกร้อยค่ะ⁠<button aria-label="발음 듣기: หกร้อยค่ะ" class="play" data-a="4352caa1f75a" data-t="หกร้อยค่ะ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
+<td><span class="th" lang="th">โอเค เอาสองอัน⁠<button aria-label="발음 듣기: โอเค เอาสองอัน" class="play" data-a="5a8040578859" data-t="โอเค เอาสองอัน" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></td>
 </tr>
 </tbody>
 </table></div>
@@ -221,19 +218,19 @@
 <ul>
 <li>[ ] 가격 10개 듣고 적기(8개 이상)</li>
 <li>[ ] 태국 숫자 ๐–๙가 섞인 가격표 5개 읽기</li>
-<li>[ ] 영업시간 표지(10.00–22.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.)와 요일 읽기</li>
+<li>[ ] 영업시간 표지(10.00–22.00 <span class="th" lang="th">น⁠<button aria-label="발음 듣기: น" class="play" data-a="133c056b308f" data-t="นอ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>.)와 요일 읽기</li>
 <li>[ ] 분류사 8개로 수량 주문하기</li>
 <li>[ ] 야시장 흥정 역할극을 표를 보지 않고 완주</li>
 </ul>
 <p><strong>자가 퀴즈</strong></p>
 <ol>
 <li>'깎아 주실 수 있어요?'를 태국어로?</li>
-<li><span class="th" lang="th">ถ้า⁠<button aria-label="발음 듣기: ถ้า" class="play" data-a="4b82a1bc78b3" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
+<li><span class="th" lang="th">ถ้า⁠<button aria-label="발음 듣기: ถ้า" class="play" data-a="4b82a1bc78b3" data-t="ถ้า" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span>의 뜻은?</li>
 <li>흥정하지 않는 곳은?</li>
 <li>VAT 환급 신청서 이름은?</li>
 <li>거절당했을 때 끝내는 말은?</li>
 </ol>
-<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ลดได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ลดได้ไหมครับ/คะ" class="play" data-a="6c6dfb40c372" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 만약 ~하면 3. 정찰제 가게(쇼핑몰, 편의점) 4. P.P.10 5. <span class="th" lang="th">ไม่เป็นไร ขอบคุณ⁠<button aria-label="발음 듣기: ไม่เป็นไร ขอบคุณ" class="play" data-a="5491abedc862" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
+<p class="answer" tabindex="0" title="눌러서 정답 보기">정답: 1. <span class="th" lang="th">ลดได้ไหมครับ/คะ⁠<button aria-label="발음 듣기: ลดได้ไหมครับ/คะ" class="play" data-a="6c6dfb40c372" data-t="ลดได้ไหมครับ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span> 2. 만약 ~하면 3. 정찰제 가게(쇼핑몰, 편의점) 4. P.P.10 5. <span class="th" lang="th">ไม่เป็นไร ขอบคุณ⁠<button aria-label="발음 듣기: ไม่เป็นไร ขอบคุณ" class="play" data-a="5491abedc862" data-t="ไม่เป็นไร ขอบคุณ" title="발음 듣기" type="button"><svg aria-hidden="true" viewbox="0 0 16 16"><path d="M5 3.5v9l7.5-4.5z"></path></svg></button></span></p>
 <div class="done-row"><button class="done-btn" type="button" data-done="24">이 회차 완료로 표시</button></div>
 <nav class="pager" aria-label="회차 이동"><a class="prev" href="s23.html"><small>이전</small>제23회 · 형용사로 말하기, 정도 표현</a><a class="next" href="s25.html"><small>다음</small>제25회 · 입장·인원</a></nav>
 </article>

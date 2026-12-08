@@ -19,12 +19,10 @@ a{color:var(--accent2)}
 .seal{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--accent);color:#fff;font-family:var(--th);font-size:16px}
 .menu{display:none;border:0;background:none;padding:6px;color:var(--ink);cursor:pointer}
 .menu svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round}
-.voice{margin-left:auto;display:flex;gap:4px;font-size:13px}
-.voice button,.speed button{white-space:nowrap}
-.voice button{border:1px solid var(--line);background:var(--paper);color:var(--ink2);border-radius:999px;padding:3px 10px;font:inherit;cursor:pointer}
-.voice button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-.voice button:disabled{opacity:.4;cursor:not-allowed}
-.speed{margin-left:8px;display:flex;align-items:center;gap:4px;font-size:13px}
+.speed button{white-space:nowrap}
+.novoice{position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -2px 10px rgba(0,0,0,.12);background:#fdecea;color:#8a1c12;border-top:1px solid #f3c2bb;padding:12px 16px;font-size:14px;text-align:center}
+.novoice a{color:inherit;font-weight:700}
+.speed{margin-left:auto;display:flex;align-items:center;gap:4px;font-size:13px}
 .speed-l{color:var(--ink2);margin-right:4px}
 .speed button{border:1px solid var(--line);background:var(--paper);color:var(--ink2);border-radius:999px;padding:3px 10px;font:inherit;cursor:pointer}
 .speed button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
@@ -134,9 +132,8 @@ td:first-child{min-width:7em}
   .menu{display:block}
   .side{position:fixed;left:0;top:56px;z-index:25;background:var(--paper);transform:translateX(-102%);transition:transform .2s;box-shadow:0 0 30px rgba(0,0,0,.15);width:min(86vw,var(--side))}
   body.nav-open .side{transform:none}
-  .speed-l,.speed button[data-rate="0.85"],.voice .lg{display:none}
-  .voice button,.speed button{padding:3px 8px}
-  .brand-t{display:none}
+  .speed-l,.speed button[data-rate="0.85"]{display:none}
+  .speed button{padding:3px 8px}
   .brand{font-size:15.5px}
   body{font-size:16.5px}
   .pager{grid-template-columns:1fr}
