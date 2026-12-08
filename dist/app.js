@@ -22,11 +22,43 @@
     if (current){ current.classList.remove("playing"); if (current.parentNode) current.parentNode.classList.remove("speaking"); }
     current = null;
   }
+  /* 기기 태국어 음성(Web Speech API): 성조가 정확한 OS 음성(iOS Kanya 등) */
+  var synth = window.speechSynthesis || null, thVoice = null;
+  var voiceMode = store.get("th-voice", "device");
+  function pickVoice(){
+    if (!synth) return;
+    var vs = synth.getVoices().filter(function(v){ return /^th([-_]|$)/i.test(v.lang); });
+    vs.sort(function(a,b){ return (b.localService?1:0)-(a.localService?1:0); });
+    thVoice = vs[0] || null;
+    syncVoiceButtons();
+  }
+  function useDevice(){ return voiceMode === "device" && thVoice; }
+  function syncVoiceButtons(){
+    var dev = document.querySelector('.voice button[data-voice="device"]');
+    if (dev){ dev.disabled = !thVoice; dev.title = thVoice ? ("기기 음성: " + thVoice.name) : "이 기기에는 태국어 음성이 없습니다"; }
+    var eff = useDevice() ? "device" : "file";
+    document.querySelectorAll(".voice button").forEach(function(b){
+      b.classList.toggle("on", b.dataset.voice === eff);
+      b.setAttribute("aria-pressed", b.dataset.voice === eff ? "true" : "false");
+    });
+  }
+  if (synth){ pickVoice(); if ("onvoiceschanged" in synth) synth.onvoiceschanged = pickVoice; setTimeout(pickVoice, 800); }
+  function textOf(btn){ var l = btn.getAttribute("aria-label") || ""; return l.replace(/^발음 듣기:\s*/, ""); }
+  function stopAll(){ audio.pause(); if (synth) synth.cancel(); }
   function play(btn, onEnd){
     clearPlaying();
     current = btn;
     btn.classList.add("playing");
     btn.parentNode.classList.add("speaking");
+    if (useDevice()){
+      synth.cancel();
+      var u = new SpeechSynthesisUtterance(textOf(btn));
+      u.voice = thVoice; u.lang = thVoice.lang; u.rate = rate;
+      u.onend = function(){ if (current === btn) clearPlaying(); if (onEnd) setTimeout(onEnd, 450); };
+      u.onerror = function(){ if (current === btn) clearPlaying(); };
+      synth.speak(u);
+      return;
+    }
     audio.src = "audio/" + btn.dataset.a + ".mp3";
     audio.playbackRate = rate;
     if ("preservesPitch" in audio) audio.preservesPitch = true;
@@ -50,12 +82,12 @@
     var b = e.target.closest(".play");
     if (b){
       e.preventDefault();
-      if (current === b && !audio.paused){ audio.pause(); clearPlaying(); stopQueue(); return; }
+      if (current === b && (!audio.paused || (synth && synth.speaking))){ stopAll(); clearPlaying(); stopQueue(); return; }
       stopQueue(); play(b); return;
     }
     var all = e.target.closest(".play-all");
     if (all){
-      if (queueBtn === all){ audio.pause(); clearPlaying(); stopQueue(); return; }
+      if (queueBtn === all){ stopAll(); clearPlaying(); stopQueue(); return; }
       stopQueue();
       var wrap = all.nextElementSibling;
       // 각 행의 첫 번째 태국어(대개 '태국어' 열)만 차례로 재생
@@ -67,6 +99,8 @@
       queueBtn = all; all.classList.add("on"); all.textContent = "■ 연속 듣기 멈추기";
       next(); return;
     }
+    var vb = e.target.closest(".voice button");
+    if (vb){ if (vb.disabled) return; stopAll(); clearPlaying(); stopQueue(); voiceMode = vb.dataset.voice; store.set("th-voice", voiceMode); syncVoiceButtons(); return; }
     var sp = e.target.closest(".speed button");
     if (sp){ setRate(parseFloat(sp.dataset.rate)); audio.playbackRate = rate; return; }
     var ans = e.target.closest(".answer");
